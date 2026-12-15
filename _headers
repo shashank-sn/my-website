@@ -7,6 +7,13 @@
   Content-Type: text/markdown; charset=utf-8
   X-Robots-Tag: noindex, follow
 
+/thoughts/*.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+
+/old-pages/*
+  X-Robots-Tag: noindex, follow
+
 /roast*
   X-Robots-Tag: noindex, nofollow
 

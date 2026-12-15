@@ -1,145 +1,96 @@
-# the scar that started dodo payments
+# the scar that started dodo payments: choosing a game giants ignore
 
 source: https://shashanksn.xyz/thoughts/the-scar-that-started-dodo-payments/
 canonical: https://shashanksn.xyz/thoughts/the-scar-that-started-dodo-payments/
-last updated: 2026-08-18
+markdown: https://shashanksn.xyz/thoughts/the-scar-that-started-dodo-payments.md
+last updated: 2026-12-15
 
-a case study of a payments company built from the revenue its founder could not collect.
+> ayush agarwal watched forty percent of tournafest demand die at checkout. turning that scar into a cross-border monetisation engine made competing with stripe irrelevant.
 
-## page content
+## content
 
-[skip to article](#article)
-[shashank sn](https://shashanksn.xyz/index.html)[← thoughts](https://shashanksn.xyz/thoughts/index.html)
+[← back to the stupid corner](https://shashanksn.xyz/thoughts/)
 
 case study
 
-# the scar that started dodo payments.
+# the scar that started dodo payments: choosing a game giants ignore
 
-a payments company built from the revenue its founder was unable to collect.
+ayush agarwal watched forty percent of tournafest demand die at checkout. turning that scar into a cross-border monetisation engine made competing with stripe irrelevant.
 
-december 9, 2025by shashank sn·12 min read
+by [shashank sn](https://shashanksn.xyz/)
+·
+4 min read
 
-ayush agarwal had a million users on his gaming platform, tournafest. forty percent were outside india. none of that demand could become revenue.
+ayush agarwal had a million users on his gaming platform tournafest, and roughly forty percent sat outside india with cards ready in hand. none of that international demand ever turned into clean collected revenue.
 
-users in bangladesh, europe, and the middle east had cards in hand. gaming was a restricted category in several of those markets. the gateways said no. the tax and compliance work was too much for a small team.
+players in bangladesh, europe, and the middle east wanted in. global gateways tagged gaming as a restricted vertical and walked away immediately, while managing patchwork local methods like apple pay, pix, and alipay alongside foreign sales tax compliance would have crushed a small product team overnight.
 
-so they gave up on forty percent of the market.
+so tournafest surrendered forty percent of its demand. most teams file that away as "bad timing." ayush turned the scar into an infrastructure company.
 
-## the scar became the company
+## why a live scar beats a market gap slide
 
-in 2023 ayush teamed up with rishabh goel, who had worked in payments at wise and prodigy finance. ayush had lived the problem from the founder side. rishabh had seen it from the infrastructure side.
+in 2023 ayush teamed up with rishabh goel, who brought cross-border payments scars from the infrastructure side at wise and prodigy finance. one founder had bled from the checkout rejection; the other knew exactly why banking rails behaved that way underneath.
 
-that combination is stronger than a market gap. a market gap is a slide. a scar is a memory of exactly where the system failed.
+40%international tournafest demand lost pre-dodo
 
-in early 2025 dodo payments raised a $1.1m pre-seed round from antler, 9unicorns, venture catalysts, and angels from companies including payu, oyo, flipkart, and a16z. the signal went beyond money. it was a group of people betting that the founders understood the problem from closer than anyone else.
+$1.1Mpre-seed led by antler, 9unicorns & angels
 
-## a name that lowers the temperature
+20+countries reached inside a solo builder’s launch week
 
-fintech companies often sound like they were named by a committee trying to reassure a bank. globaltrust payments. securecore. apex financial solutions.
+by early 2025, bengaluru-based dodo payments closed a $1.1m pre-seed round backed by antler, 9unicorns, venture catalysts, and operators from payu, oyo, flipkart, and a16z. investors didn't back a neat fintech deck. they backed two founders who knew the friction closer than anyone reading quarterly reports.
 
-dodo is an extinct bird. it is odd, memorable, and a little funny. that is useful when the customer is a solo developer who built an ai tool in their bedroom and wants to charge for it by tuesday.
+## a name that lowers the room temperature
 
-the name tells the customer how the relationship might feel: less intimidating, less ceremonial, and easier to understand.
+most payment companies name themselves like vault manufacturers rehearsing for bank auditors: globaltrust, securecore, apex financial solutions. every syllable screams paperwork and compliance meetings.
 
-different customer, different brand energy.
+calling a cross-border merchant of record after an extinct flightless bird sounds odd until you picture the customer: a solo developer who finished an ai tool in a bedroom and wants to charge users across twenty countries by tuesday evening. dodo lowers emotional tension before documentation even loads, and choosing digital and ai-native merchants narrowed every product and messaging choice from day one instead of compromising for every store on earth.
 
-## specificity is a release valve
+> a market gap lives on a pitch slide. a scar is an exact map of where existing systems failed real builders.
 
-dodo chose a smaller group of merchants: digital and ai-native products and the people behind them.
+## changing the game instead of chasing stripe
 
-that choice shows up in the messaging, the product, the partnerships, and the content. when you know exactly who you serve, decisions get smaller. when you try to serve everyone, every decision becomes a compromise.
+stripe, razorpay, paypal, and adyen already own the universal version of online payments. trying to become a five-percent cheaper clone is a losing match for any seed-stage startup. a giant platform must build workflows safe for millions of legacy merchants.
 
-specificity gives a small team room to be good.
+dodo reframed the category entirely: not "payment processor," but a complete monetisation engine and merchant of record built specifically for digital, saas, and ai-native founders who need to ship globally inside forty-eight hours. payments jargon like interchange fees, merchant acquiring, and pci-dss compliance disappears behind a single promise: sell worldwide without turning into a tax accountant.
 
-## talk about outcomes
+## ux, consistency, and community as infrastructure
 
-payments has a jargon problem. payment rails, merchant acquiring, pci-dss compliance, settlement windows, interchange fees. the average founder rarely wakes up wanting to learn those nouns.
+many startups nail the homepage headline and lose trust everywhere else: support docs contradict sales decks, pricing pages use foreign vocabulary, or onboarding spans forty-seven exhausting forms. dodo kept every surface inside one clear system. when a dashboard feels calm, onboarding proves the brand claim better than ad spend. one solo ai developer who struggled with cross-border tax went live in under a week and sold across twenty-plus countries without hiring finance help.
 
-the useful message is the outcome: sell to customers in more countries without becoming a tax and compliance expert.
+any funded competitor can eventually replicate billing endpoints. real moats gather around predictability, transparent fees, zero hidden surprises, and close builder communities where everyday developer bottlenecks directly shape the next shipping cycle. teaching founders the messy mechanics of global revenue earns durable authority long before paid traffic touches them.
 
-one truth can have many expressions, but the truth has to stay visible. lead with the founder’s desired future, then explain the machinery only as far as it helps.
+## eight checks before locking your brand positioning
 
-## consistency is infrastructure
+dodo works because origin story, company name, tight audience slice, plain language, and dashboard experience all reinforce one exact angle. audit your own business across the same eight checkpoints:
 
-many startups nail the homepage and lose the thread everywhere else. support docs sound different. the sales deck uses another vocabulary. the dashboard asks customers to do the opposite of what the marketing promised.
+- did you live through the frustration directly, or merely copy an opportunity off a trend thread?
 
-dodo’s brand has to travel through its messaging guide, visual library, user experience, docs, support, and social content. consistency is a system that keeps every touchpoint telling the same story.
+- does your company name match the customer’s mood rather than mimicking timid incumbents?
 
-## the product is the proof
+- can your mission survive one plain sentence without payments or category jargon?
 
-you can claim simplicity in a headline. the dashboard gets the final vote.
+- does your homepage describe concrete outcomes ahead of backend machinery?
 
-if onboarding takes forty-seven steps, the real brand is complicated. if documentation reads like a stereo manual, the promise is already broken.
+- does dashboard onboarding prove your promise clearly without burying users?
 
-ux is proof.
+- have you chosen a focused game where legacy competitors move slowly by default?
 
-every screen can confirm the customer’s decision or make them regret it. the best brand work is often invisible because it removes one more reason to hesitate.
+- are policies, fees, and edge cases clear enough for skeptical buyers to audit fast?
 
-## choose a different game from stripe
+- are you listening to a live community of builders, or only exporting broadcast lists?
 
-stripe, razorpay, paypal, and adyen own the obvious version of the category. a young company cannot win by becoming a slightly faster version of the same thing.
+when your positioning and product experience tell the exact same truth from first tweet to payout receipt, small teams move faster than giants can reprice.
 
-dodo reframed the job from payment processor to monetisation engine. it narrowed the customer to builders who need to go live across borders quickly.
+[← previous essay everything looks polished now. almost nothing sounds true.](https://shashanksn.xyz/thoughts/ai-made-average-free/)
+[next essay → amazon gives $1b away every year. the free thing is only the wedge.](https://shashanksn.xyz/thoughts/the-product-is-the-possibility/)
 
-when you are small, focus is a feature. a giant has to build for millions of merchants. dodo can build for the solo ai developer who needs to ship in forty-eight hours.
+p.s. building something honest? write directly at [human@shashanksn.xyz](mailto:human@shashanksn.xyz?subject=the%20scar%20that%20started%20dodo%20payments%3A%20choosing%20a%20game%20giants%20ignore) or return to [the letter](https://shashanksn.xyz/).
 
-## story makes complexity bearable
+say something obvious. then build it.
 
-founders care about getting a product into people’s hands and keeping the money flowing. payment rails are only useful when they help that happen.
-
-the simplest editorial frame is problem, stakes, speed. start with the founder’s struggle, make the cost of staying stuck clear, then show the path forward.
-
-that is empathy made operational. the technology arrives after the reader understands why it matters.
-
-## community is a product input
-
-any competitor with enough engineering talent can eventually build a payment feature. community, relationships, and trust take years.
-
-partnerships create reach while community creates relevance. a young company needs both. the useful community is a group that changes what you build next, rather than a list of people to broadcast at.
-
-dodo’s closeness to digital builders gives it better questions. the product can respond to the exact moment a solo founder gets stuck, rather than a generic merchant persona created in a workshop.
-
-## marketing that earns attention
-
-the strongest channels in the story were founder-led content, product-led launches, and educational work. paid ads can buy a visit. they cannot buy the authority that comes from teaching someone how to solve a hard problem.
-
-real value is slower than a campaign and more durable than one. a founder who explains the messy part of going global becomes useful before the reader is ready to buy.
-
-## a customer story is the proof
-
-one solo ai developer had a niche product and struggled to sell globally because compliance and tax work sat outside his skill set. with dodo, he went live in less than a week and reached customers in more than twenty countries. dodo handled the payment, tax, and currency workflows around the product so he could stay focused on the product itself.
-
-that story is stronger than a feature list because it shows the promise in motion. a customer can picture the before and after.
-
-## trust compounds
-
-payments touches revenue, livelihoods, and businesses. trust is the main product around the main product.
-
-dodo’s useful trust pillars are predictability, transparency, and compliance. no surprises. nothing hidden. no shortcuts that create a bigger problem later.
-
-trust is built through hundreds of small moments where the company does what it said it would do. eventually those moments become an advantage that cannot be bought with another engineering hire.
-
-## the part worth stealing
-
-dodo payments left “better stripe” behind and defined a different game.
-
-the shift was from payment processor to monetisation engine, from everyone to digital and ai-native products, and from scale to agility and closeness to the founder’s problem.
-
-the lesson is useful whether you sell software, coffee, or strategy. find the scar. choose the customer who feels it. make the experience prove the promise. then stay focused long enough for the pattern to become a brand.
-
-### a short audit for your own company
-
-01. did you personally experience the problem, or did you only notice a market gap?
-02. does the name match the customer’s emotional state?
-03. can the mission be said in one plain sentence?
-04. does the homepage describe outcomes instead of machinery?
-05. does the product experience prove the promise?
-06. have you defined a game where the giants’ advantages matter less?
-07. are your fees, policies, and changes easy to audit?
-08. are you building a community, or only collecting a customer list?
-
-dodo payments is interesting because the answers line up. the origin, name, audience, language, product, and trust system are all pointing in the same direction. that is what a brand looks like when it is built as a system.
-
-adapted from a newsletter first published on december 9, 2025. promotional material and unsupported claims were removed; the argument and reported details were rebuilt for this site.
-
-say something obvious. then build it.[all thoughts →](https://shashanksn.xyz/thoughts/index.html)
+[home](https://shashanksn.xyz/)
+[work](https://shashanksn.xyz/websites-and-apps/)
+[all essays](https://shashanksn.xyz/thoughts/)
+[ellora](https://getellora.com/)
+[x](https://x.com/istupidpreneur)
+[github](https://github.com/shashank-sn)

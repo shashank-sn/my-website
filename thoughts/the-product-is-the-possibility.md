@@ -1,96 +1,86 @@
-# amazon gives $1b away every year
+# amazon gives $1b away every year. the free thing is only the wedge
 
 source: https://shashanksn.xyz/thoughts/the-product-is-the-possibility/
 canonical: https://shashanksn.xyz/thoughts/the-product-is-the-possibility/
-last updated: 2026-08-18
+markdown: https://shashanksn.xyz/thoughts/the-product-is-the-possibility.md
+last updated: 2026-12-15
 
-why the deliverable, free credit, or template is often only the wedge for a larger customer possibility.
+> companies keep pricing and explaining the deliverable instead of what the customer becomes once the first constraint disappears.
 
-## page content
+## content
 
-[skip to article](#article)
-[shashank sn](https://shashanksn.xyz/index.html)[← thoughts](https://shashanksn.xyz/thoughts/index.html)
+[← back to the stupid corner](https://shashanksn.xyz/thoughts/)
 
 product strategy
 
-# amazon gives $1b away every year.
+# amazon gives $1b away every year. the free thing is only the wedge.
 
-the free thing is often only the wedge. the real product is what it lets people become.
+companies keep pricing and explaining the deliverable instead of what the customer becomes once the first constraint disappears.
 
-december 15, 2025by shashank sn·8 min read
+by [shashank sn](https://shashanksn.xyz/)
+·
+4 min read
 
-every business thinks it is selling a product. most of the time, it is selling a future.
+almost every founder describes what they sell as an object: the software license, the strategy deck, the weekly call, the custom template. almost every customer buys something fundamentally different: a future state they could not reach alone.
 
-the product is the artifact. the receipt. the thing that sits in a folder somewhere while the real value compounds in the customer’s life.
+the deliverable is only the artifact resting inside a browser tab or google drive folder. the actual product compounds in the customer’s work months after onboarding ends. realizing that split changed how i build offers and run client strategy.
 
-that distinction changed how i think about strategy work.
+## the document nobody kept opening
 
-## the document nobody opened
+a few years ago, an edtech company hired me to lead brand strategy right before making two risky market bets they wanted anchored properly. i delivered clean positioning, message hierarchy, and an execution roadmap across dozens of structured pages.
 
-a few years ago, an edtech company hired me for brand strategy. they were about to take some huge risks and wanted the foundation in place first.
+three months later, i checked back and asked the founder where the team kept the master strategy deck for weekly campaigns. "i don't know," he laughed honestly. "maybe somewhere in google drive?"
 
-i built the positioning, the framework, and the campaign roadmap. three months later i asked the founder where the strategy document was being used.
+yet the engagement had succeeded decisively. the new positioning shipped, revenue risks paid off, and the brand moved sharply forward. at first i felt slightly useless learning nobody cracked open my polished pdf past month two. then clarity landed hard: they hadn't hired a document. they bought having one calm strategist in the room backing them while making an uncomfortable call.
 
-“i don’t know,” he said. “maybe google drive?”
+> sell the future state your buyer steps into, not the file folder left behind after kickoff.
 
-the engagement had worked. the risks worked. the brand moved. the document had gathered dust since the second month.
+## why amazon gives away close to a billion a year
 
-at first i felt like i had made something disposable. then i realised they were using me, rather than the deliverable. the document was the excuse. the actual product was having one sane person in the room while they took an unreasonable risk.
+look at how amazon web services runs aws activate at global scale. since 2013, aws has distributed more than $8 billion in promotional cloud credits to startups, routinely allocating close to $1 billion every single year. bootstrapped builders in the founders tier receive up to $1,000 (and select cohorts up to $5,000), while backed teams in the portfolio tier unlock up to $200,000 across over 200 services including compute, storage, databases, and foundation models on amazon bedrock.
 
-they were buying the possibility of confident action.
+~$1Bstartup cloud credits issued annually via aws
 
-## amazon’s free wedge
+$200Kportfolio startup tier unlocking early scale
 
-amazon web services gives away close to a billion dollars in cloud credits every year. the credits function as a wedge, with real value for the startup receiving them.
+$0upfront fear needed to test real infrastructure
 
-a startup gets infrastructure beyond its budget, builds on it, finds customers, and grows. if it becomes one of the companies people talk about, the infrastructure bill grows with it.
+those credits aren't charity, and raw compute hours aren't the ultimate product. aws is removing day-one financial friction so an ambitious builder can test an idea beyond their personal bank balance. when early products find product-market fit, those teams keep scaling on that exact infrastructure for years. the credit stays an opening wedge; the long-term company becomes the product.
 
-the free credits are the artifact. the possibility is an entire company that can exist because the first constraint was removed.
+## canva sold permission before software
 
-the clever part is that aws can start by making the next step possible, without asking a founder to buy everything on day one.
+canva reached hundreds of millions of everyday operators using that exact structure. it never won attention by listing bezier vector curves or color gamut specs against legacy desktop suites. it helped a bakery owner or early operator step across a mental barrier: "i can ship visuals worth sharing tonight" without waiting two weeks for specialist scheduling or complex software training.
 
-## canva sells confidence
+every strong starter template, diagnostic audit, interactive calculator, or initial discovery call plays the same functional role. the artifact only carries value when it expands what the user can accomplish on the other side of finishing it.
 
-canva began with people who never called themselves designers. it made “i am learning design” feel possible.
+## sell the state waiting on the other side
 
-the template is only the visible part. the possibility is a small business owner publishing something they are proud to show, without waiting for a specialist to become available.
+service firms constantly market objects because objects look tidy inside proposals: strategy deck, brand guidelines book, copy audit, research report. executives write checks for what moves internally once those deliverables land: plain language to align product and growth in one meeting, confidence to turn down mismatched enterprise contracts, or permission to drop outdated market assumptions.
 
-the same pattern appears everywhere. a free plan, a sample, an audit, a calculator, a first call. the thing you give away is valuable only when it opens a door to a larger change.
+free wedges collapse trust rapidly only when built as disguised sales ambushes. an audit designed strictly to corner buyers on an awkward sales pitch breeds immediate skepticism. when a first free experience solves one genuine constraint honestly while showing the next real step clearly, nobody feels pitched.
 
-## sell the state after the work
+before designing another landing page, pricing tier, or consulting scope, test your copy through four grounded checks:
 
-consultants often describe the artifact because it is easier to list. strategy deck. brand book. workshop. report.
+- instead of "what file are we shipping," what becomes possible if the work goes well?
 
-the customer is usually buying something less tidy: the confidence to make a decision, the language to get a team aligned, or the feeling that a hard problem has a shape now.
+- what concrete action can the buyer complete independently after working with you that felt blocked beforehand?
 
-the artifact matters. it carries the thinking. the highest-value part sits above it.
+- which weekly internal team decision turns effortless or faster as a direct side effect?
 
-ask three questions before you write the offer:
+- if a stranger never saw your feature bullets, would the unlocked future state alone justify the fee?
 
-01. what will the customer be able to do after this?
-02. what decision becomes easier?
-03. what possibility was unavailable before?
+strategy decks fade out of recent tabs quickly. infrastructure credits eventually expire. the right possibility permanently changes what a customer believes they can ship next monday morning.
 
-if the answer is only a file, the offer is still sitting at the surface.
+[← previous essay the scar that started dodo payments: choosing a game giants ignore](https://shashanksn.xyz/thoughts/the-scar-that-started-dodo-payments/)
+[next essay → the scroll test: making a company publication worth reading on its own](https://shashanksn.xyz/thoughts/the-scroll-test/)
 
-## the wedge should lead somewhere
+p.s. building something honest? write directly at [human@shashanksn.xyz](mailto:human@shashanksn.xyz?subject=amazon%20gives%20%241b%20away%20every%20year.%20the%20free%20thing%20is%20only%20the%20wedge.) or return to [the letter](https://shashanksn.xyz/).
 
-free works when the first experience is connected to a future you can actually deliver.
+say something obvious. then build it.
 
-an audit that leads to a vague pitch creates suspicion. a free tool that creates a problem nobody can solve creates frustration. the wedge has to be useful on its own and honest about what comes next.
-
-the best companies show the business model clearly. the next step feels obvious because the first step created real value.
-
-## a better product question
-
-when i review a new offer now, i start with “what becomes possible if this works?” rather than “what are we making?”
-
-that question changes the positioning, the onboarding, the pricing, and the proof.
-
-the strategy document can be forgotten. the confidence it creates cannot be. the cloud credits can expire. the company built with them keeps paying.
-
-the product is the possibility.
-
-adapted from a newsletter first published on december 15, 2025. promotional material and unsupported claims were removed; the argument and reported details were rebuilt for this site.
-
-say something obvious. then build it.[all thoughts →](https://shashanksn.xyz/thoughts/index.html)
+[home](https://shashanksn.xyz/)
+[work](https://shashanksn.xyz/websites-and-apps/)
+[all essays](https://shashanksn.xyz/thoughts/)
+[ellora](https://getellora.com/)
+[x](https://x.com/istupidpreneur)
+[github](https://github.com/shashank-sn)
