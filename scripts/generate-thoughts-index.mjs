@@ -61,7 +61,7 @@ const html = `<!doctype html>
   <meta name="twitter:description" content="12 essays, case studies, and field notes on positioning, trust, and product craft." />
   <meta name="twitter:image" content="${siteUrl}/thumbnail.png" />
   <link rel="preload" href="../fonts/AlloVariable.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="../styles.css?v=7" />
+  <link rel="stylesheet" href="../styles.css?v=8" />
   <link rel="stylesheet" href="essay.css?v=5" />
 </head>
 <body>
