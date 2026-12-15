@@ -2,13 +2,12 @@
 
 source: https://shashanksn.xyz/cbo/
 canonical: https://shashanksn.xyz/cbo/
-last updated: 2026-08-18
+markdown: https://shashanksn.xyz/cbo.md
+last updated: 2026-12-15
 
-fractional chief brand officer offer for post-pmf startups, scaling d2c brands, and b2b companies with positioning problems that cost revenue.
+> fractional chief brand officer offer for post-pmf startups, scaling d2c brands, and b2b companies with positioning problems that cost revenue.
 
-## page content
-
-[skip to content](#main)
+## content
 
 [](https://shashanksn.xyz/index.html)
 

@@ -2,33 +2,30 @@
 
 source: https://shashanksn.xyz/signal-engine/
 canonical: https://shashanksn.xyz/signal-engine/
-last updated: 2026-08-18
+markdown: https://shashanksn.xyz/signal-engine.md
+last updated: 2026-12-15
 
-a high-leverage writing framework for creators and founders who want sharper, more specific public ideas.
+> a high-leverage writing framework for creators and founders who want sharper, more specific public ideas.
 
-## page content
+## content
 
 the signal engine
 [buy now — $497](#pricing)
 
 high-leverage writing for the modern internet
 
-#
-the internet is
-a shitshow.
+# the internet is a shitshow.
 
 but i'll give it to you. you may have good ideas, but you are invisible because you sound like everyone else.
 
 and that's exactly why i built the signal engine, which is a 6-step writing framework that transforms your prose from background noise into the destination. made for creators who are done waiting to be discovered.
 
 [get instant access — $497](#pricing)
-one-time payment  ·  instant access  ·  no subscription
+one-time payment · instant access · no subscription
 
 the problem
 
-##
-you're writing
-into a void.
+## you're writing into a void.
 
 the feed is infinite. attention spans are not. every day, ten thousand people post something that sounds almost exactly like what you just wrote. and nobody — not even the algorithm — can tell the difference.
 
@@ -38,9 +35,7 @@ the writers who win aren't necessarily smarter. they're not working harder. they
 
 the outcome
 
-##
-three things change
-when you master signal.
+## three things change when you master signal.
 
 ### reach
 
@@ -56,9 +51,7 @@ connect your ideas directly to income. the signal engine teaches you to embed in
 
 the system
 
-##
-six moves. one engine.
-from "yeah yeah" to hell yeah.
+## six moves. one engine. from "yeah yeah" to hell yeah.
 
 this isn't a list of tips. it's a sequence — a repeatable system for writing that actually works on the modern internet, whether you're writing a 15-word hook or a 1,500-word deep dive.
 
@@ -142,9 +135,7 @@ authority posts
 
 what you get
 
-##
-everything you need.
-nothing you don't.
+## everything you need. nothing you don't.
 
 no fluff modules. no filler videos. no "mindset work" before you're allowed to learn the craft. the signal engine is a complete written system — designed for people who prefer to learn by reading, not watching.
 
@@ -170,15 +161,13 @@ a minimalist system for batching your creative output in focused blocks. stop wr
 
 the investment
 
-##
-one price.
-everything inside.
+## one price. everything inside.
 
 the signal engine
 
 $497
 
-one-time investment  ·  lifetime access
+one-time investment · lifetime access
 
 - the complete 6-step signal engine framework
 
@@ -200,10 +189,7 @@ one-time investment  ·  lifetime access
 
 if you go through the full framework and decide it wasn't worth $497, email me. i'll refund every cent. no forms. no questions. just a reply. that's how confident i am you'll use this.
 
-##
-the noise isn't
-going away.
-your signal is.
+## the noise isn't going away. your signal is.
 
 every day you write the same way is another day you're invisible. the signal engine changes that — not with hacks, not with templates alone, but with a genuine craft upgrade that compounds the longer you use it.
 

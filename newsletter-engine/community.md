@@ -2,19 +2,19 @@
 
 source: https://shashanksn.xyz/newsletter-engine/community/
 canonical: https://shashanksn.xyz/newsletter-engine/community/
-last updated: 2026-08-18
+markdown: https://shashanksn.xyz/newsletter-engine/community.md
+last updated: 2026-12-15
 
-the community companion to newsletter engine, with practical notes for building a newsletter readers return to.
+> the community companion to newsletter engine, with practical notes for building a newsletter readers return to.
 
-## page content
+## content
 
 [newsletter builders community](#)
 [apply to join →](#apply)
 
 free community · application-only
 
-# most newsletters suck;
-yours doesn't have to.
+# most newsletters suck; yours doesn't have to.
 
 a private space for newsletter operators, freelancers, and founders who are serious about building a newsletter that actually makes money. no fluff. no "hustle culture." just operators sharing what works.
 
@@ -22,8 +22,7 @@ a private space for newsletter operators, freelancers, and founders who are seri
 
 why this exists
 
-## building a newsletter
-is lonely. and expensive.
+## building a newsletter is lonely. and expensive.
 
 consultants charge $5,000/month. courses promise results but leave you executing alone. most communities are dead channels full of people "thinking about starting." this is different.
 
@@ -72,9 +71,7 @@ career open rate
 
 free when you join
 
-## the 7-day email course:
-"build a newsletter that
-actually makes money"
+## the 7-day email course: "build a newsletter that actually makes money"
 
 no zoom calls. no upsells. just 7 daily emails, 15 minutes each, that take you from "i have an idea" to "i have a revenue plan."
 
@@ -136,8 +133,7 @@ social proof, distribution, and your first paying subscribers. you finish with a
 
 inside the community
 
-## more than a course.
-it's an operating system.
+## more than a course. it's an operating system.
 
 📬
 
@@ -177,8 +173,7 @@ shashank is active in the community. real answers, not automated responses. ask 
 
 is this for you?
 
-## let's be honest
-about who belongs here
+## let's be honest about who belongs here
 
 ✅ you belong here
 
@@ -247,8 +242,7 @@ no. you can be at the idea stage. but you need to be serious about launching. th
 
 ready?
 
-## most newsletters suck.
-yours doesn't have to.
+## most newsletters suck. yours doesn't have to.
 
 the community is free. the course is free. the only thing you need to bring is the willingness to build something real.
 

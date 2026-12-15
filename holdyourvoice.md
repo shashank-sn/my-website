@@ -2,14 +2,16 @@
 
 source: https://shashanksn.xyz/holdyourvoice/
 canonical: https://shashanksn.xyz/holdyourvoice/
-last updated: 2026-08-09
+markdown: https://shashanksn.xyz/holdyourvoice.md
+last updated: 2026-12-15
 
-a local-first, mit-licensed writing tool that helps writers keep their voice when they work with ai.
+> a local-first, mit-licensed writing tool that helps writers keep their voice when they work with ai.
 
-## page content
+## content
 
 [skip to content](#main)
-[shashank sn](https://shashanksn.xyz/index.html)[features](#features)[how it works](#how)[open source](#open-source)[faq](#faq)[github](https://github.com/shashank-sn/holdyourvoice)
+[shashank sn](https://shashanksn.xyz/index.html)[features](#features)[how it works](#how)[open source](#open-source)[faq](#faq)
+[github](https://github.com/shashank-sn/holdyourvoice)
 
 # your readers know it was chatgpt.
 hold your voice scans a draft, flags ai writing patterns, and helps you rewrite in your voice. it runs locally. your drafts stay on your machine.
@@ -146,12 +148,8 @@ community
 ## founders and writers use it daily.
 
 > “i used to spend 30 minutes per post untangling chatgpt's voice. now i run one command, accept the rewrites that fit, and ship.”
-gs thina
-community builder
 
 > “before hyv every draft sounded like the same template. after two months the profile knows our style better than our new hires do.”
-hameed raha
-b2b saas founder
 
 automations
 

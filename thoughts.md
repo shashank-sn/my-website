@@ -1,95 +1,50 @@
-# thoughts - shashank sn
+# from the stupid corner - shashank sn
 
 source: https://shashanksn.xyz/thoughts/
 canonical: https://shashanksn.xyz/thoughts/
-last updated: 2026-08-18
+markdown: https://shashanksn.xyz/thoughts.md
+last updated: 2026-12-15
 
-notes on brand, business, and the work behind the work by shashank sn.
+> twelve long-form essays, case studies, and field notes on positioning, trust, product craft, and building honest brands.
 
-## page content
+## content
 
-[skip to content](#main)
+[← back to the letter](https://shashanksn.xyz/)
 
-[shashank sn](https://shashanksn.xyz/index.html)
-[← home](https://shashanksn.xyz/index.html)
+# essays, case studies & field notes
 
-# notes from
-the inside.
+long-form notes on positioning, trust, product craft, and building honest brands at [ellora](https://getellora.com/) and beyond.
 
-brand work gets cleaner when you stop talking about it from a distance. these are the rooms, bets, and decisions behind the headline.
+- [case study 4 min read proof over ad spend: how guvi won two guinness world records when forty-seven startups run the same python ad, nobody reads the headline. guvi proved its bet at national scale instead.](https://shashanksn.xyz/thoughts/proof-over-ad-spend/)
 
-[march 20, 2026·case study·12 min
-inside GUVI’s two guinness world records strategy.
-what a vernacular edtech company proved about making a category position hard to argue with.
-read the case study →](https://shashanksn.xyz/thoughts/inside-guvis-two-guinness-world-records-strategy/)
-[december 23, 2025·strategy·6 min
-the trust ladder.
-a purchase risks money. a referral risks reputation. most businesses ignore the rung between them.
-read the essay →](https://shashanksn.xyz/thoughts/the-trust-ladder/)
-[june 25, 2025·founder story·5 min
-how scissors and feedback built our brand.
-happy beginnings got better when we stopped printing every idea and started cutting rough samples by hand.
-read the story →](https://shashanksn.xyz/thoughts/how-scissors-and-feedback-built-our-brand/)
-[december 29, 2025·field guide·4 min
-simple guide to naming your company.
-i have named three companies and broken most of the naming rules people treat as law.
-read the guide →](https://shashanksn.xyz/thoughts/simple-guide-to-naming-your-company/)
-[june 13, 2025·personal essay·5 min
-the day a client fired me politely.
-we delivered every request on time. the client left because we had stopped bringing judgment to the work.
-read the essay →](https://shashanksn.xyz/thoughts/the-day-a-client-fired-me-politely/)
-[december 22, 2025·writing essay·6 min
-the death of storytelling.
-we learned to copy the outline of a story while removing the part that makes one worth telling.
-read the essay →](https://shashanksn.xyz/thoughts/the-death-of-storytelling/)
-[march 31, 2026·strategy·5 min
-best practices are a trap.
-a shared default can remove a disadvantage. it rarely gives you an advantage everybody else can copy.
-read the essay →](https://shashanksn.xyz/thoughts/best-practices-are-a-trap/)
-[november 10, 2025·personal essay·5 min
-what my parents knew about trust.
-thirty-five years inside a printing press taught me what recommendation really costs.
-read the essay →](https://shashanksn.xyz/thoughts/what-my-parents-knew-about-trust/)
-[december 16, 2025·case study·12 min
-the scar that started dodo payments.
-a payments company built from the revenue its founder could not collect.
-read the case study →](https://shashanksn.xyz/thoughts/the-scar-that-started-dodo-payments/)
-[january 24, 2026·interview notes·10 min
-the scroll test.
-what francis zierer taught me about making a company publication worth reading.
-read the notes →](https://shashanksn.xyz/thoughts/the-scroll-test/)
-[december 15, 2025·product strategy·8 min read
-amazon gives $1b away every year.
-the free thing is often only the wedge. the real product is what it lets people become.
-read the essay →](https://shashanksn.xyz/thoughts/the-product-is-the-possibility/)
-[december 22, 2025·brand principles·9 min read
-the naval doctrine.
-ten ideas from naval ravikant about building a brand nobody can copy.
-read the principles →](https://shashanksn.xyz/thoughts/the-naval-doctrine/)
-[december 10, 2025·field notes·8 min read
-twenty-five lessons.
-twenty-five things that changed how i think about business, personal work, and brand.
-read the notes →](https://shashanksn.xyz/thoughts/twenty-five-lessons/)
-[january 2, 2026·positioning·8 min read
-you don’t know your real competition.
-the thing stealing the decision is usually not another company.
-read the essay →](https://shashanksn.xyz/thoughts/you-dont-know-your-real-competition/)
-[january 6, 2026·trust notes·8 min read
-trust is the new currency.
-imperfection is not a brand strategy. it is what makes the promise believable.
-read the essay →](https://shashanksn.xyz/thoughts/trust-is-the-new-currency/)
-[august 10, 2026·personal essay·4 min
-they went with the cheaper one.
-what selling specialty coffee taught me about being easier to choose.
-read the essay →](https://shashanksn.xyz/thoughts/they-went-with-the-cheaper-one/)
-[may 7, 2026·short note·3 min
-the more you explain, the worse it gets.
-adding words is often evidence that the positioning underneath is not working.
-read the note →](https://shashanksn.xyz/thoughts/the-more-you-explain-the-worse-it-gets/)
-[april 13, 2026·field test·4 min
-the five-second test most founders fail.
-your homepage can look considered and still make sense only to people who already understand you.
-run the test →](https://shashanksn.xyz/thoughts/the-five-second-test-most-founders-fail/)
+- [strategy 4 min read 80% of first-time buyers never come back. the gap sits on rung two. a first sale only proves you weren't a scam. a referral borrows a friend's reputation. almost nobody earns the rung between them.](https://shashanksn.xyz/thoughts/the-second-rung/)
+
+- [founder story 4 min read we stopped burning cash on fake luxury the day we picked up scissors expensive print samples only fed my ego at happy beginnings. cutting rough paper scraps over whatsapp dropped r&d to zero.](https://shashanksn.xyz/thoughts/scissors-over-ego/)
+
+- [consulting 4 min read the day a client fired me for saying yes to everything four months into a trophy retainer, we hit every single deadline and still got replaced over a calm voice note.](https://shashanksn.xyz/thoughts/fired-for-agreeing/)
+
+- [websites 4 min read your site loses buyers in silence before paragraph two lost sales calls announce themselves. confusing homepages silently leak buyers for months without a single objection.](https://shashanksn.xyz/thoughts/five-second-tax/)
+
+- [positioning 4 min read i sold a profitable business out of fear, then dressed it up as strategy packaging closed deals while i was too shy to take phone calls. later, knowing too many business rules made me exit too early.](https://shashanksn.xyz/thoughts/el-mejor-coffee/)
+
+- [craft 4 min read i failed at copying sachin tendulkar, and found my own style instead austin kleon wrote that failure to copy our heroes is where our real thing hides. cricket proved him right.](https://shashanksn.xyz/thoughts/failing-at-copying-tendulkar/)
+
+- [ai & taste 4 min read everything looks polished now. almost nothing sounds true. ai pushed the cost of clean visuals and fluent paragraphs to zero. generic taste stopped paying the moment volume became free.](https://shashanksn.xyz/thoughts/ai-made-average-free/)
+
+- [case study 4 min read the scar that started dodo payments: choosing a game giants ignore ayush agarwal watched forty percent of tournafest demand die at checkout. turning that scar into a cross-border monetisation engine made competing with stripe irrelevant.](https://shashanksn.xyz/thoughts/the-scar-that-started-dodo-payments/)
+
+- [product strategy 4 min read amazon gives $1b away every year. the free thing is only the wedge. companies keep pricing and explaining the deliverable instead of what the customer becomes once the first constraint disappears.](https://shashanksn.xyz/thoughts/the-product-is-the-possibility/)
+
+- [editorial 4 min read the scroll test: making a company publication worth reading on its own most newsletters flame out before issue ten because they sound like marketing memos. francis zierer showed why texture and editorial autonomy change everything.](https://shashanksn.xyz/thoughts/the-scroll-test/)
+
+- [field notes 4 min read twenty-five honest lessons from rebuilding without a backup plan seven years ago an injury ended cricket, leaving a laptop and fifteen dollars on paypal. these twenty-five rules came strictly from shipping, failing, and fixing brands.](https://shashanksn.xyz/thoughts/twenty-five-lessons/)
+
+p.s. want to work together? write to [human@shashanksn.xyz](mailto:human@shashanksn.xyz?subject=collaborating%20together).
 
 say something obvious. then build it.
-[follow on x ↗](https://x.com/istupidpreneur)
+
+[home](https://shashanksn.xyz/)
+[work](https://shashanksn.xyz/websites-and-apps/)
+[ellora](https://getellora.com/)
+[x](https://x.com/istupidpreneur)
+[github](https://github.com/shashank-sn)

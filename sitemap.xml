@@ -3,169 +3,140 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://shashanksn.xyz/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://shashanksn.xyz/cbo/</loc>
+    <loc>https://shashanksn.xyz/websites-and-apps/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://shashanksn.xyz/ghost</loc>
+    <loc>https://shashanksn.xyz/thoughts/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://shashanksn.xyz/cbo/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://shashanksn.xyz/websites-and-apps/</loc>
+    <loc>https://shashanksn.xyz/ghost</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://shashanksn.xyz/opensource/</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://shashanksn.xyz/brand-engine/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://shashanksn.xyz/newsletter-engine/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://shashanksn.xyz/newsletter-engine/community/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://shashanksn.xyz/signal-engine/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://shashanksn.xyz/holdyourvoice/</loc>
-    <lastmod>2026-08-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://shashanksn.xyz/thoughts/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://shashanksn.xyz/thoughts/proof-over-ad-spend/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://shashanksn.xyz/thoughts/inside-guvis-two-guinness-world-records-strategy/</loc>
-    <lastmod>2026-08-10</lastmod>
+    <loc>https://shashanksn.xyz/thoughts/the-second-rung/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://shashanksn.xyz/thoughts/the-trust-ladder/</loc>
-    <lastmod>2026-08-12</lastmod>
+    <loc>https://shashanksn.xyz/thoughts/scissors-over-ego/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://shashanksn.xyz/thoughts/how-scissors-and-feedback-built-our-brand/</loc>
-    <lastmod>2026-08-12</lastmod>
+    <loc>https://shashanksn.xyz/thoughts/fired-for-agreeing/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://shashanksn.xyz/thoughts/simple-guide-to-naming-your-company/</loc>
-    <lastmod>2026-08-12</lastmod>
+    <loc>https://shashanksn.xyz/thoughts/five-second-tax/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://shashanksn.xyz/thoughts/the-day-a-client-fired-me-politely/</loc>
-    <lastmod>2026-08-12</lastmod>
+    <loc>https://shashanksn.xyz/thoughts/el-mejor-coffee/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://shashanksn.xyz/thoughts/the-death-of-storytelling/</loc>
-    <lastmod>2026-08-12</lastmod>
+    <loc>https://shashanksn.xyz/thoughts/failing-at-copying-tendulkar/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://shashanksn.xyz/thoughts/best-practices-are-a-trap/</loc>
-    <lastmod>2026-08-12</lastmod>
+    <loc>https://shashanksn.xyz/thoughts/ai-made-average-free/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://shashanksn.xyz/thoughts/what-my-parents-knew-about-trust/</loc>
-    <lastmod>2026-08-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.75</priority>
   </url>
   <url>
     <loc>https://shashanksn.xyz/thoughts/the-scar-that-started-dodo-payments/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://shashanksn.xyz/thoughts/the-scroll-test/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.75</priority>
   </url>
   <url>
     <loc>https://shashanksn.xyz/thoughts/the-product-is-the-possibility/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://shashanksn.xyz/thoughts/the-naval-doctrine/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <loc>https://shashanksn.xyz/thoughts/the-scroll-test/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.75</priority>
   </url>
   <url>
     <loc>https://shashanksn.xyz/thoughts/twenty-five-lessons/</loc>
-    <lastmod>2026-08-18</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://shashanksn.xyz/thoughts/you-dont-know-your-real-competition/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://shashanksn.xyz/thoughts/trust-is-the-new-currency/</loc>
-    <lastmod>2026-08-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://shashanksn.xyz/thoughts/they-went-with-the-cheaper-one/</loc>
-    <lastmod>2026-08-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://shashanksn.xyz/thoughts/the-more-you-explain-the-worse-it-gets/</loc>
-    <lastmod>2026-08-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://shashanksn.xyz/thoughts/the-five-second-test-most-founders-fail/</loc>
-    <lastmod>2026-08-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.75</priority>
   </url>
 </urlset>

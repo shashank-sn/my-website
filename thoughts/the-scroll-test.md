@@ -1,112 +1,90 @@
-# the scroll test
+# the scroll test: making a company publication worth reading on its own
 
 source: https://shashanksn.xyz/thoughts/the-scroll-test/
 canonical: https://shashanksn.xyz/thoughts/the-scroll-test/
-last updated: 2026-08-18
+markdown: https://shashanksn.xyz/thoughts/the-scroll-test.md
+last updated: 2026-12-15
 
-interview notes on making a company publication worth reading on its own.
+> most newsletters flame out before issue ten because they sound like marketing memos. francis zierer showed why texture and editorial autonomy change everything.
 
-## page content
+## content
 
-[skip to article](#article)
-[shashank sn](https://shashanksn.xyz/index.html)[← thoughts](https://shashanksn.xyz/thoughts/index.html)
+[← back to the stupid corner](https://shashanksn.xyz/thoughts/)
 
-interview notes
+editorial
 
-# the scroll test.
+# the scroll test: making a company publication worth reading on its own
 
-what francis zierer taught me about making a company publication worth reading.
+most newsletters flame out before issue ten because they sound like marketing memos. francis zierer showed why texture and editorial autonomy change everything.
 
-january 23, 2026by shashank sn·10 min read
+by [shashank sn](https://shashanksn.xyz/)
+·
+4 min read
 
-so many newsletters are a slow-motion car crash. they start with high hopes, hit a wall around issue seven, and disappear before issue ten.
+most company newsletters share the same slow-motion crash. they launch with oversized ambition, hit an awkward wall around issue seven, and fade out well before reaching issue ten because readers immediately recognize the disguised sales memo inside every paragraph.
 
-francis zierer was about to ship his 150th issue of creator spotlight, beehiiv’s publication about the people building businesses around content. the part of the conversation i kept returning to had little to do with software.
+when i talked with francis zierer right as he approached his 150th issue leading beehiiv’s [creator spotlight](https://www.creatorspotlight.com/), the sharpest lessons had almost nothing to do with email tools or growth widgets. his actual assignment was harder: build an in-house company publication genuinely worth reading even if readers never used the software.
 
-his job was to make a company publication worth reading on its own.
+## marketing collateral vs real editorial ownership
 
-## start with an editorial job
+creator spotlight launched in familiar company territory, profiling users winning with beehiiv across its first seventy-one issues and growing past roughly 175,000 subscribers, aiming inside beehiiv to build what the hustle later became inside hubspot. yet formulaic platform case studies hit an expiration clock quickly: founder joins tool, works hard, scales nicely, endorses tool. readers spot the conveyor belt after three weeks.
 
-the early creator spotlight featured beehiiv users. that format gave creators attention and showed what the product enabled.
+francis flipped the editorial lens. instead of turning every interview into indirect feature marketing, he interrogated the human cost behind the creative business: what did the operator believe wrongly before traction arrived, what mistakes bruised cash flow, and what actually broke inside the messy middle? keeping beehiiv quiet in the frame made the publication far more persuasive than shouting product benefits every paragraph.
 
-francis inherited an audience and a wider mandate. the publication needed an editorial reason to exist beyond “here is another customer story.”
+> the product can sit naturally inside the background. it cannot become the excuse for why every sentence exists.
 
-marketing collateral begins with what the company wants to say. editorial work begins with what the reader wants to understand.
+## running the honest scroll test
 
-> the product can be part of the context. it cannot be the reason every sentence exists.
+francis used a word i still apply to every landing page and essay i touch: texture. texture is what catches an impatient thumb sliding down a phone screen: a clean insight, an unguarded quote, concrete metrics laid side by side, or a crisp structural turn that signals active human thought.
 
-## from user spotlight to publication
+try the scroll test on your last published article without reading top to bottom. glide through once at casual speed and watch honestly:
 
-platform companies love the spotlight format because it is efficient. the user gets attention, the platform gets proof, and the story can be turned into a case study.
+- does any single line, visual break, or uncomfortable truth pull your eye to a halt?
 
-that format stops working when every story follows the same arc. founder joins platform, works hard, grows, recommends platform. the reader can see the machine behind the page.
+- can a cold reader name your editorial stance within fifteen seconds without checking your footer?
 
-francis treated the subject as the story. what did this person believe before the audience arrived? what did they get wrong? what did the work cost? what changed when the business became real?
+- or does every paragraph blend into polite, interchangeable internet wallpaper?
 
-the platform stays in the background and becomes more credible because it lets the story breathe.
+if nothing halts a fast thumb, asking strangers for six minutes of careful reading is wishful thinking before you earn ten seconds first.
 
-creator spotlight began as a familiar platform series. over its first seventy-one issues it grew to roughly 175,000 subscribers. when francis joined, the audience was already there, but the project needed an owner who could turn a side project into a publication with a point of view.
+## treating the welcome email as issue zero
 
-beehiiv’s ceo had described the ambition as building the thing the hustle became for hubspot, except in-house from the beginning. the ambition gave the team direction. the editorial choices still had to make the publication feel like a place rather than a campaign.
+most founders treat automated welcome emails like parking validation receipts: confirm subscription, list social handles, disappear forever. francis treated the welcome note as the single highest-leverage editorial interaction of the entire publication.
 
-## texture is a reading experience
+issue zero set concrete expectations using past standout pieces and asked readers a direct reply question about who they watched closely across creator media. practical inbox deliverability rose alongside real replies that fed fresh future reporting. more importantly, it proved immediately why staying subscribed mattered beyond generic tips nobody asked for.
 
-francis used the word texture, and it is a good word for a page.
+## consistency is an arrangement across four stakeholders
 
-texture is what happens as your eye moves down: a strong line, a useful quote, a concrete example, a section break, and a moment of visual relief. each element gives the reader another reason to keep going.
+selecting what appears in weekly issues silently shapes an entire category. publish exclusively revenue screenshots and creators start performing vanity milestones; spotlight candid operational struggles and serious builders show up ready to think publicly. francis treated topic architecture like software product management: keep what subscribers genuinely revisit, strip out stale pillars early, and protect weekly rhythm without mistaking output volume for earned authority. a thoughtful slower issue anchored in a real insight creates lasting memory far better than five interchangeable trend recaps.
 
-tone is the accumulated feeling. it comes from the questions the editor asks, the details they keep, and the language they refuse to flatten.
+sustainable media balances four distinct needs simultaneously: readers wanting perspective worth their time, writers needing subjects absorbing enough to investigate for years, the parent brand earning durable trust, and sponsors needing attention without trampling the page. whenever one side gets greedy, either turning articles into thinly veiled ads or flooding inboxes just to hit cadence targets, the relationship snaps quickly.
 
-the scroll test is simple. move through the issue without reading every word. does anything make you stop? can you sense a point of view? does the page have rhythm?
+## five questions before shipping your next issue
 
-if nothing catches, the issue is asking for commitment before it has earned attention.
+before putting live budget or team hours behind a company newsletter, podcast, or editorial series, audit the foundation first:
 
-## the welcome email is issue zero
+- what specifically does this publication help an ambitious reader understand deeply?
 
-most welcome emails are receipts. they confirm the address, promise future value, and vanish.
+- which paragraphs would still earn attention if your company name disappeared from every page?
 
-francis treated the welcome email as the first editorial experience. it showed representative work, explained the publication’s job, and asked readers about the creators and businesses they were following.
+- where across a fast five-second scroll does texture force the eye to pause?
 
-that reply has practical value. it can improve inbox placement and supply future interview leads. more importantly, it establishes the relationship correctly: the reader has something to contribute.
+- does your welcome email ask for real reader context rather than acting like a dead receipt?
 
-the first email should answer one question: what will i get here that i cannot get everywhere else?
+- will the editorial angle still yield honest stories past issue fifty without stretching thin?
 
-the answer cannot be “more tips.” the inbox already has enough tips. it has to be a specific way of seeing the creator economy, a level of access, or a type of story that the reader would miss without you.
+any funded company can rent clicks and acquire distribution. keeping attention past month six requires owning something rarer: a clear point of view worth reading on a quiet morning when nobody is trying to sell anything.
 
-## the editor is the product manager
+[← previous essay amazon gives $1b away every year. the free thing is only the wedge.](https://shashanksn.xyz/thoughts/the-product-is-the-possibility/)
+[next essay → twenty-five honest lessons from rebuilding without a backup plan](https://shashanksn.xyz/thoughts/twenty-five-lessons/)
 
-francis chose topics and decided what the publication would reward.
+p.s. building something honest? write directly at [human@shashanksn.xyz](mailto:human@shashanksn.xyz?subject=the%20scroll%20test%3A%20making%20a%20company%20publication%20worth%20reading%20on%20its%20own) or return to [the letter](https://shashanksn.xyz/).
 
-if every story rewarded revenue screenshots, readers learned that revenue was the only interesting outcome. if every story rewarded a tidy origin story, founders hid the messy middle. an editor changes the category by changing what gets attention.
+say something obvious. then build it.
 
-the work is closer to product management than content scheduling. define the job, watch what readers return for, remove what has gone stale, and protect the parts that make the publication recognisable.
-
-## do not confuse volume with a habit
-
-shipping frequently matters because a publication needs to become part of a reader’s week. volume by itself creates noise.
-
-the useful cadence is the one the team can sustain without turning every issue into a smaller version of the last. a slower issue with a real observation can create more memory than five interchangeable summaries.
-
-## consistency is an arrangement
-
-a publication serves several people at once. the reader wants insight. the writer needs a subject they can care about for years. the company wants durable trust. sponsors need attention without wrecking the experience.
-
-the project becomes fragile when one party extracts too much. the writer burns out. the reader stops opening. the sponsor takes over the page. the company turns every story into proof of purchase.
-
-consistency is an arrangement that gives everyone a reason to keep showing up.
-
-## questions worth asking before you publish
-
-01. what does this publication help a reader understand?
-02. which parts would still be useful if the product disappeared from the sentence?
-03. where does the page make the eye stop?
-04. what does the welcome email teach the reader to expect?
-05. can the writer keep finding subjects after issue fifty?
-
-these questions do more than improve a newsletter. they prevent a company from building a content machine that nobody wants to enter.
-
-a company can own distribution. it still has to earn readership.
-
-adapted from a newsletter first published on january 23, 2026. promotional material and unsupported claims were removed; the argument and reported details were rebuilt for this site.
-
-say something obvious. then build it.[all thoughts →](https://shashanksn.xyz/thoughts/index.html)
+[home](https://shashanksn.xyz/)
+[work](https://shashanksn.xyz/websites-and-apps/)
+[all essays](https://shashanksn.xyz/thoughts/)
+[ellora](https://getellora.com/)
+[x](https://x.com/istupidpreneur)
+[github](https://github.com/shashank-sn)

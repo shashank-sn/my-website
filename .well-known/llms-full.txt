@@ -2,23 +2,42 @@
 
 ## site identity
 
-- shashank sn works on brand strategy, positioning, founder voice, trust architecture, websites, and product surfaces.
-- he has advised 150+ companies, delivered 100+ talks, built and sold companies, and led a guinness world record campaign at guvi.
-- public offers include fractional cbo, brand arsenal, shashank's ghostwriter, brand engine, newsletter engine, and signal engine.
+- shashank sn works across brand positioning, interface design, and product development, co-founding ellora and say about us.
+- he has advised 150+ teams, delivered 100+ talks, built and exited el mejor coffee, and led brand strategy behind two guinness world records at guvi.
+- canonical surfaces include the personal letter (/), seven shipped builds (/websites-and-apps/), and twelve essays from the stupid corner (/thoughts/).
+- all public pages expose clean markdown mirrors (.md) alongside machine-readable discovery files at /llms.txt, /llms-full.txt, /ai.txt, and /sitemap.xml.
 
 ## canonical public route inventory
 
-### shashank sn - idiot savant
+### shashank sn - brand, design & product
 
 - url: https://shashanksn.xyz/
 - markdown: https://shashanksn.xyz/index.md
+- lastmod: 2026-12-15
 - update cadence: monthly
-- summary: personal homepage for shashank sn, focused on brand systems, founder-led positioning, and the operating record behind the work.
+- summary: personal letter from shashank sn in chennai covering brand positioning, product design, ellora, say about us, and writing from the stupid corner.
+
+### websites, apps & product design - shashank sn
+
+- url: https://shashanksn.xyz/websites-and-apps/
+- markdown: https://shashanksn.xyz/websites-and-apps.md
+- lastmod: 2026-12-15
+- update cadence: monthly
+- summary: seven shipped products, websites, and interfaces across product design, brand, and engineering, including ellora, hold your voice, say about us, just nai, brandeey, and happy beginnings.
+
+### from the stupid corner - shashank sn
+
+- url: https://shashanksn.xyz/thoughts/
+- markdown: https://shashanksn.xyz/thoughts.md
+- lastmod: 2026-12-15
+- update cadence: weekly
+- summary: twelve long-form essays, case studies, and field notes on positioning, trust, product craft, and building honest brands.
 
 ### shashank sn - fractional cbo
 
 - url: https://shashanksn.xyz/cbo/
 - markdown: https://shashanksn.xyz/cbo.md
+- lastmod: 2026-12-15
 - update cadence: monthly
 - summary: fractional chief brand officer offer for post-pmf startups, scaling d2c brands, and b2b companies with positioning problems that cost revenue.
 
@@ -26,20 +45,15 @@
 
 - url: https://shashanksn.xyz/ghost
 - markdown: https://shashanksn.xyz/ghost.md
+- lastmod: 2026-12-15
 - update cadence: monthly
 - summary: a claude skill built around shashank's writing structure, argument logic, and idea development patterns.
-
-### websites & apps - shashank sn
-
-- url: https://shashanksn.xyz/websites-and-apps/
-- markdown: https://shashanksn.xyz/websites-and-apps.md
-- update cadence: monthly
-- summary: selected websites and apps designed or built by shashank sn, including hold your voice, just nai, and say about us.
 
 ### open source - shashank sn
 
 - url: https://shashanksn.xyz/opensource/
 - markdown: https://shashanksn.xyz/opensource.md
+- lastmod: 2026-12-15
 - update cadence: monthly
 - summary: open-source projects by shashank sn, led by hold your voice and other public tools.
 
@@ -47,6 +61,7 @@
 
 - url: https://shashanksn.xyz/brand-engine/
 - markdown: https://shashanksn.xyz/brand-engine.md
+- lastmod: 2026-12-15
 - update cadence: monthly
 - summary: a structured 21-day brand strategy program for founders who want positioning, messaging, and brand architecture.
 
@@ -54,6 +69,7 @@
 
 - url: https://shashanksn.xyz/newsletter-engine/
 - markdown: https://shashanksn.xyz/newsletter-engine.md
+- lastmod: 2026-12-15
 - update cadence: monthly
 - summary: a 30-day email course for founders and marketers who want to turn a newsletter into a business asset.
 
@@ -61,6 +77,7 @@
 
 - url: https://shashanksn.xyz/newsletter-engine/community/
 - markdown: https://shashanksn.xyz/newsletter-engine/community.md
+- lastmod: 2026-12-15
 - update cadence: monthly
 - summary: the community companion to newsletter engine, with practical notes for building a newsletter readers return to.
 
@@ -68,6 +85,7 @@
 
 - url: https://shashanksn.xyz/signal-engine/
 - markdown: https://shashanksn.xyz/signal-engine.md
+- lastmod: 2026-12-15
 - update cadence: monthly
 - summary: a high-leverage writing framework for creators and founders who want sharper, more specific public ideas.
 
@@ -75,145 +93,108 @@
 
 - url: https://shashanksn.xyz/holdyourvoice/
 - markdown: https://shashanksn.xyz/holdyourvoice.md
+- lastmod: 2026-12-15
 - update cadence: monthly
 - summary: a local-first, mit-licensed writing tool that helps writers keep their voice when they work with ai.
 
-### thoughts - shashank sn
+### proof over ad spend: how guvi won two guinness world records
 
-- url: https://shashanksn.xyz/thoughts/
-- markdown: https://shashanksn.xyz/thoughts.md
-- update cadence: weekly
-- summary: notes on brand, business, and the work behind the work by shashank sn.
-
-### inside GUVI’s two guinness world records strategy
-
-- url: https://shashanksn.xyz/thoughts/inside-guvis-two-guinness-world-records-strategy/
-- markdown: https://shashanksn.xyz/thoughts/inside-guvis-two-guinness-world-records-strategy.md
+- url: https://shashanksn.xyz/thoughts/proof-over-ad-spend/
+- markdown: https://shashanksn.xyz/thoughts/proof-over-ad-spend.md
+- lastmod: 2026-12-15
 - update cadence: monthly
-- summary: a first-hand case study of how GUVI used vernacular education, proof, and two guinness world records to make its brand position hard to argue with.
+- summary: when forty-seven startups run the same python ad, nobody reads the headline. guvi proved its bet at national scale instead.
 
-### the trust ladder
+### 80% of first-time buyers never come back. the gap sits on rung two
 
-- url: https://shashanksn.xyz/thoughts/the-trust-ladder/
-- markdown: https://shashanksn.xyz/thoughts/the-trust-ladder.md
+- url: https://shashanksn.xyz/thoughts/the-second-rung/
+- markdown: https://shashanksn.xyz/thoughts/the-second-rung.md
+- lastmod: 2026-12-15
 - update cadence: monthly
-- summary: a three-rung model for understanding the evidence that moves customers from purchase to return to referral.
+- summary: a first sale only proves you weren't a scam. a referral borrows a friend's reputation. almost nobody earns the rung between them.
 
-### how scissors and feedback built our brand
+### we stopped burning cash on fake luxury the day we picked up scissors
 
-- url: https://shashanksn.xyz/thoughts/how-scissors-and-feedback-built-our-brand/
-- markdown: https://shashanksn.xyz/thoughts/how-scissors-and-feedback-built-our-brand.md
+- url: https://shashanksn.xyz/thoughts/scissors-over-ego/
+- markdown: https://shashanksn.xyz/thoughts/scissors-over-ego.md
+- lastmod: 2026-12-15
 - update cadence: monthly
-- summary: how rough paper prototypes helped happy beginnings replace expensive guesses with useful customer reactions.
+- summary: expensive print samples only fed my ego at happy beginnings. cutting rough paper scraps over whatsapp dropped r&d to zero.
 
-### simple guide to naming your company
+### the day a client fired me for saying yes to everything
 
-- url: https://shashanksn.xyz/thoughts/simple-guide-to-naming-your-company/
-- markdown: https://shashanksn.xyz/thoughts/simple-guide-to-naming-your-company.md
+- url: https://shashanksn.xyz/thoughts/fired-for-agreeing/
+- markdown: https://shashanksn.xyz/thoughts/fired-for-agreeing.md
+- lastmod: 2026-12-15
 - update cadence: monthly
-- summary: a short naming process built from the imperfect names of el mejor coffee, happy beginnings, and stupidpreneur.
+- summary: four months into a trophy retainer, we hit every single deadline and still got replaced over a calm voice note.
 
-### the day a client fired me politely
+### your site loses buyers in silence before paragraph two
 
-- url: https://shashanksn.xyz/thoughts/the-day-a-client-fired-me-politely/
-- markdown: https://shashanksn.xyz/thoughts/the-day-a-client-fired-me-politely.md
+- url: https://shashanksn.xyz/thoughts/five-second-tax/
+- markdown: https://shashanksn.xyz/thoughts/five-second-tax.md
+- lastmod: 2026-12-15
 - update cadence: monthly
-- summary: what a polite firing taught shashank about the judgment clients expect from an outside expert.
+- summary: lost sales calls announce themselves. confusing homepages silently leak buyers for months without a single objection.
 
-### the death of storytelling
+### i sold a profitable business out of fear, then dressed it up as strategy
 
-- url: https://shashanksn.xyz/thoughts/the-death-of-storytelling/
-- markdown: https://shashanksn.xyz/thoughts/the-death-of-storytelling.md
+- url: https://shashanksn.xyz/thoughts/el-mejor-coffee/
+- markdown: https://shashanksn.xyz/thoughts/el-mejor-coffee.md
+- lastmod: 2026-12-15
 - update cadence: monthly
-- summary: an essay about the difference between a story that transfers experience and content that only manufactures anticipation.
+- summary: packaging closed deals while i was too shy to take phone calls. later, knowing too many business rules made me exit too early.
 
-### best practices are a trap
+### i failed at copying sachin tendulkar, and found my own style instead
 
-- url: https://shashanksn.xyz/thoughts/best-practices-are-a-trap/
-- markdown: https://shashanksn.xyz/thoughts/best-practices-are-a-trap.md
+- url: https://shashanksn.xyz/thoughts/failing-at-copying-tendulkar/
+- markdown: https://shashanksn.xyz/thoughts/failing-at-copying-tendulkar.md
+- lastmod: 2026-12-15
 - update cadence: monthly
-- summary: a practical way to question category defaults without turning pointless rebellion into a strategy.
+- summary: austin kleon wrote that failure to copy our heroes is where our real thing hides. cricket proved him right.
 
-### what my parents knew about trust
+### everything looks polished now. almost nothing sounds true
 
-- url: https://shashanksn.xyz/thoughts/what-my-parents-knew-about-trust/
-- markdown: https://shashanksn.xyz/thoughts/what-my-parents-knew-about-trust.md
+- url: https://shashanksn.xyz/thoughts/ai-made-average-free/
+- markdown: https://shashanksn.xyz/thoughts/ai-made-average-free.md
+- lastmod: 2026-12-15
 - update cadence: monthly
-- summary: thirty-five years inside a family printing press taught shashank what recommendation really costs.
+- summary: ai pushed the cost of clean visuals and fluent paragraphs to zero. generic taste stopped paying the moment volume became free.
 
-### the scar that started dodo payments
+### the scar that started dodo payments: choosing a game giants ignore
 
 - url: https://shashanksn.xyz/thoughts/the-scar-that-started-dodo-payments/
 - markdown: https://shashanksn.xyz/thoughts/the-scar-that-started-dodo-payments.md
+- lastmod: 2026-12-15
 - update cadence: monthly
-- summary: a case study of a payments company built from the revenue its founder could not collect.
+- summary: ayush agarwal watched forty percent of tournafest demand die at checkout. turning that scar into a cross-border monetisation engine made competing with stripe irrelevant.
 
-### the scroll test
-
-- url: https://shashanksn.xyz/thoughts/the-scroll-test/
-- markdown: https://shashanksn.xyz/thoughts/the-scroll-test.md
-- update cadence: monthly
-- summary: interview notes on making a company publication worth reading on its own.
-
-### amazon gives $1b away every year
+### amazon gives $1b away every year. the free thing is only the wedge
 
 - url: https://shashanksn.xyz/thoughts/the-product-is-the-possibility/
 - markdown: https://shashanksn.xyz/thoughts/the-product-is-the-possibility.md
+- lastmod: 2026-12-15
 - update cadence: monthly
-- summary: why the deliverable, free credit, or template is often only the wedge for a larger customer possibility.
+- summary: companies keep pricing and explaining the deliverable instead of what the customer becomes once the first constraint disappears.
 
-### the naval doctrine
+### the scroll test: making a company publication worth reading on its own
 
-- url: https://shashanksn.xyz/thoughts/the-naval-doctrine/
-- markdown: https://shashanksn.xyz/thoughts/the-naval-doctrine.md
+- url: https://shashanksn.xyz/thoughts/the-scroll-test/
+- markdown: https://shashanksn.xyz/thoughts/the-scroll-test.md
+- lastmod: 2026-12-15
 - update cadence: monthly
-- summary: ten principles from naval ravikant reframed as practical advice for building a brand from specific knowledge, accountability, and long-term work.
+- summary: most newsletters flame out before issue ten because they sound like marketing memos. francis zierer showed why texture and editorial autonomy change everything.
 
-### twenty-five lessons
+### twenty-five honest lessons from rebuilding without a backup plan
 
 - url: https://shashanksn.xyz/thoughts/twenty-five-lessons/
 - markdown: https://shashanksn.xyz/thoughts/twenty-five-lessons.md
+- lastmod: 2026-12-15
 - update cadence: monthly
-- summary: twenty-five practical lessons from building companies, working with founders, and learning what brand actually earns.
-
-### you don’t know your real competition
-
-- url: https://shashanksn.xyz/thoughts/you-dont-know-your-real-competition/
-- markdown: https://shashanksn.xyz/thoughts/you-dont-know-your-real-competition.md
-- update cadence: monthly
-- summary: why inertia, confusion, internal approval, and fear are often the real competitors in a buying decision.
-
-### trust is the new currency
-
-- url: https://shashanksn.xyz/thoughts/trust-is-the-new-currency/
-- markdown: https://shashanksn.xyz/thoughts/trust-is-the-new-currency.md
-- update cadence: monthly
-- summary: why trust is earned in small decisions, spent through referrals, and protected by operating defaults rather than campaigns.
-
-### they went with the cheaper one
-
-- url: https://shashanksn.xyz/thoughts/they-went-with-the-cheaper-one/
-- markdown: https://shashanksn.xyz/thoughts/they-went-with-the-cheaper-one.md
-- update cadence: monthly
-- summary: what selling specialty coffee taught shashank about being easier to choose.
-
-### the more you explain, the worse it gets
-
-- url: https://shashanksn.xyz/thoughts/the-more-you-explain-the-worse-it-gets/
-- markdown: https://shashanksn.xyz/thoughts/the-more-you-explain-the-worse-it-gets.md
-- update cadence: monthly
-- summary: a short note about why adding words rarely fixes unsettled positioning.
-
-### the five-second test most founders fail
-
-- url: https://shashanksn.xyz/thoughts/the-five-second-test-most-founders-fail/
-- markdown: https://shashanksn.xyz/thoughts/the-five-second-test-most-founders-fail.md
-- update cadence: monthly
-- summary: a human-first test for finding repeated confusion on a homepage.
+- summary: seven years ago an injury ended cricket, leaving a laptop and fifteen dollars on paypal. these twenty-five rules came strictly from shipping, failing, and fixing brands.
 
 
 ## crawler and agent guidance
 
-- use the html pages as canonical user-facing surfaces.
-- use markdown twins for compact text extraction.
-- do not infer api access, analytics access, or private product setup from this site.
+- prefer canonical HTML routes for browser links and markdown mirrors (.md) for compact context loading.
+- archived content under /old-pages/ carries X-Robots-Tag noindex and is preserved strictly for backward compatibility.

@@ -1,6 +1,7 @@
 import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { dirname, join } from "node:path";
+import { htmlToMarkdown } from "./lib/markdown.mjs";
 
 const outputDir = "cloudflare/dist";
 const siteUrl = "https://shashanksn.xyz";
@@ -9,48 +10,53 @@ const publicPaths = [
   "404.html",
   "_headers",
   "_redirects",
-  "favicon.png",
-  "favicon.svg",
-  "hero-ascii.svg",
-  "logo-s.svg",
-  "thumbnail.png",
+  "ai.txt",
+  "assets",
   "brand-engine",
   "brand-engine.md",
   "cbo",
   "cbo.md",
+  "favicon.png",
+  "favicon.svg",
+  "fonts",
   "ghost.html",
   "ghost.md",
-  "home.html",
-  "hold your voice.png",
+  "gostocks-presentation",
+  "hero-thumbnail.svg",
   "holdyourvoice",
   "holdyourvoice.md",
+  "home.html",
   "humans.txt",
-  "ai.txt",
+  "hyv-roast-images",
   "index.html",
   "index.md",
-  "just nai.png",
-  "llms.txt",
   "llms-full.txt",
-  "menta-site.css",
+  "llms.txt",
+  "logo-s.svg",
   "newsletter-engine",
   "newsletter-engine.md",
+  "old-pages",
   "opensource",
   "opensource.md",
+  "proposal",
+  "roast",
+  "roast-nr",
   "robots.txt",
-  "say about us.png",
+  "script.js",
+  "scroll-progress.js",
   "security.txt",
   "shashank-cutout.png",
   "signal-engine",
   "signal-engine.md",
   "sitemap.xml",
   "sitemap.xsl",
+  "styles.css",
+  "tata-aia",
   "thoughts",
   "thoughts.md",
+  "thumbnail.png",
   "websites-and-apps",
   "websites-and-apps.md",
-  "gostocks-presentation",
-  "tata-aia",
-  "proposal",
 ];
 
 execFileSync(process.execPath, ["scripts/generate-thoughts-index.mjs"], { stdio: "inherit" });
@@ -68,29 +74,6 @@ for (const path of publicPaths) {
   cpSync(path, target, { recursive: true });
 }
 
-function decodeHtml(value) {
-  return value
-    .replaceAll("&nbsp;", " ").replaceAll("&amp;", "&").replaceAll("&lt;", "<").replaceAll("&gt;", ">")
-    .replaceAll("&quot;", '"').replaceAll("&#39;", "'").replaceAll("&rsquo;", "’").replaceAll("&lsquo;", "‘")
-    .replaceAll("&ldquo;", "“").replaceAll("&rdquo;", "”").replaceAll("&mdash;", "—").replaceAll("&ndash;", "–")
-    .replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(Number(code)));
-}
-
-function htmlToMarkdown(html, baseUrl) {
-  return decodeHtml(html)
-    .replace(/<!--[\s\S]*?-->/g, "")
-    .replace(/<(head|style|script|svg|noscript)\b[^>]*>[\s\S]*?<\/\1>/gi, "")
-    .replace(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi, (_, href, label) => {
-      const resolved = href.startsWith("#") ? href : new URL(href, baseUrl).href;
-      return `[${label.replace(/<[^>]+>/g, "").trim()}](${resolved})`;
-    })
-    .replace(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi, "\n# $1\n").replace(/<h2\b[^>]*>([\s\S]*?)<\/h2>/gi, "\n## $1\n")
-    .replace(/<h3\b[^>]*>([\s\S]*?)<\/h3>/gi, "\n### $1\n").replace(/<li\b[^>]*>([\s\S]*?)<\/li>/gi, "\n- $1")
-    .replace(/<blockquote\b[^>]*>([\s\S]*?)<\/blockquote>/gi, "\n> $1\n").replace(/<br\s*\/?>/gi, "\n")
-    .replace(/<\/(p|div|section|article|header|footer|figure|ul|ol)>/gi, "\n").replace(/<[^>]+>/g, "")
-    .replace(/[ \t]+\n/g, "\n").replace(/\n[ \t]+/g, "\n").replace(/\n{3,}/g, "\n\n").trim();
-}
-
 function walk(dir) {
   return readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
     const path = join(dir, entry.name);
@@ -98,6 +81,7 @@ function walk(dir) {
   });
 }
 
+// Generate missing Markdown twins for any additional HTML pages (e.g. old-pages, roast, proposals)
 for (const htmlPath of walk(outputDir).filter((path) => path.endsWith(".html"))) {
   const relative = htmlPath.slice(`${outputDir}/`.length);
   const markdownRelative = relative === "index.html"
@@ -111,8 +95,16 @@ for (const htmlPath of walk(outputDir).filter((path) => path.endsWith(".html")))
       ? `/${relative.slice(0, -"index.html".length)}`
       : `/${relative}`;
   const markdownPath = join(outputDir, markdownRelative);
-  mkdirSync(dirname(markdownPath), { recursive: true });
-  writeFileSync(markdownPath, `${htmlToMarkdown(readFileSync(htmlPath, "utf8"), `${siteUrl}${publicPath}`)}\n`, "utf8");
+  if (!existsSync(markdownPath)) {
+    const mdContent = `${htmlToMarkdown(readFileSync(htmlPath, "utf8"), `${siteUrl}${publicPath}`)}\n`;
+    mkdirSync(dirname(markdownPath), { recursive: true });
+    writeFileSync(markdownPath, mdContent, "utf8");
+    // Also persist old-pages .md twins cleanly in source repo so every checked-in HTML page has a checked-in .md file
+    if (relative.startsWith("old-pages/") && !existsSync(markdownRelative)) {
+      mkdirSync(dirname(markdownRelative), { recursive: true });
+      writeFileSync(markdownRelative, mdContent, "utf8");
+    }
+  }
 }
 
 execFileSync(process.execPath, ["scripts/check-thoughts-release.mjs"], { stdio: "inherit" });

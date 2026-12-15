@@ -1,117 +1,134 @@
-# shashank sn - idiot savant
+# shashank sn - brand, design & product
 
 source: https://shashanksn.xyz/
 canonical: https://shashanksn.xyz/
-last updated: 2026-08-18
+markdown: https://shashanksn.xyz/index.md
+last updated: 2026-12-15
 
-personal homepage for shashank sn, focused on brand systems, founder-led positioning, and the operating record behind the work.
+> personal letter from shashank sn in chennai covering brand positioning, product design, ellora, say about us, and writing from the stupid corner.
 
-## page content
+## content
 
-[skip to content](#main)
+# well, hello. i’m shashank.
 
-[](https://shashanksn.xyz/index.html)
+writing to you from chennai. i do brand, design, and product development, which basically means figuring out why nobody understands a good product yet and rebuilding the front door until they do.
 
-[cbo](https://shashanksn.xyz/cbo/index.html)
-[ghost](https://shashanksn.xyz/ghost.html)
-[work](https://shashanksn.xyz/websites-and-apps/index.html)
-[thoughts](https://shashanksn.xyz/thoughts/index.html)
-[open source](https://shashanksn.xyz/opensource/index.html)
+people online know me as [the stupidpreneur](https://x.com/istupidpreneur), or an idiot savant. it sounds absurd until you build things for a few years and realize almost everything good looked a little stupid right before it worked.
 
-×
-[home](https://shashanksn.xyz/index.html)
-[cbo](https://shashanksn.xyz/cbo/index.html)
-[ghost](https://shashanksn.xyz/ghost.html)
-[work](https://shashanksn.xyz/websites-and-apps/index.html)
-[thoughts](https://shashanksn.xyz/thoughts/index.html)
-[open source](https://shashanksn.xyz/opensource/index.html)
+most companies suffer from a compression problem: too much context trapped inside slack and founder brains, and nothing obvious on the screen. so i fix the positioning, design the site or interface, and ship the product with you.
 
-an idiot savant who builds brands, products, and occasionally writes about the same.
+## what i’m building & shipping
 
-01what do you do?
+right now most of my time goes into [ellora](https://getellora.com/), which i co-founded. it started as [hold your voice](https://holdyourvoice.com/) and grew into a calm editor sitting inside claude, chatgpt, and cursor. instead of generating generic copy on your behalf, ellora checks drafts against your team’s real voice and catches robotic writing before your customers ever see it.
 
-i get paid to think about brand, build products, and occasionally explain things in a way that makes people uncomfortable because it sounds too obvious after the fact.
+on the side, i co-founded [say about us](https://sayabout.us/) for structured customer proof, and ship [open-source brand and developer tools](https://github.com/shashank-sn): [stand the f*ck out](https://github.com/shashank-sn/stand-the-fuck-out) with [position-cli](https://github.com/shashank-sn/position-cli), [ghostwriter](https://stupidpreneur.gumroad.com/l/ghostwriter?wanted=true), and [organisation.md](https://github.com/shashank-sn/organisation.md), a git-backed memory layer for agents and teams.
 
-02what does "idiot savant" actually mean?
+## a quick note on the track record
 
-it sounds like a contradiction. it is not. it is the most honest thing i can say about myself.
+before this i co-founded thirteen ventures, built and sold a consumer coffee brand called [el mejor coffee](https://shashanksn.xyz/thoughts/el-mejor-coffee/), and started [happy beginnings](https://happybeginnings.in/), india’s first wedding invitation e-commerce store, with a pair of scissors in my dad’s office.
 
-idiot savanta person who is extremely unworldly but displays natural wisdom and insight.
+later i joined [guvi](https://www.guvi.in/) as one of the youngest brand heads in the country and led the strategy behind [two guinness world records](https://shashanksn.xyz/thoughts/proof-over-ad-spend/). outside of companies, i grew [the stupidpreneur](https://shashanksn.xyz/thoughts/) newsletter to 22,961 readers at a 42.38% open rate (plus daily notes at [two paise club](https://shashanksn.xyz/thoughts/failing-at-copying-tendulkar/)), gave over 100 talks, and advised 150+ teams.
 
-03what's the operating record?
+## brand, design & product collaborations
 
-built companies, sold one, co-founded a few more, delivered 100+ talks, won a guinness world record, became one of the youngest heads of brand in india, and still the clearest thing i know about myself is that i do not fully know what i am doing.
+founders usually call me in when the product works, buyers still stall, and hiring a heavy agency sounds exhausting. i treat brand, design, and engineering as one surface so nothing gets lost between strategy decks and shipped code.
 
-i am just genuinely, almost embarrassingly, curious about everything.
+we work together across [brand positioning](mailto:human@shashanksn.xyz?subject=brand%20%26%20positioning%20collaboration), [interface & web design](mailto:human@shashanksn.xyz?subject=interface%20%26%20web%20design%20collaboration), or full [product builds](mailto:human@shashanksn.xyz?subject=product%20development%20collaboration), from software like [ellora](https://getellora.com/) and [say about us](https://sayabout.us/) to [brandeey](https://brandeey.com/) and [flagship founder sites](https://shashanksn.xyz/websites-and-apps/).
 
-sold one — el mejor coffee
-co-founded 13 — incl. happy beginnings
-guinness world record — guvi
-400+ books read
+## 30, the warriors & cricket
 
-04what is brand, really?
+a stupid amount of how i think about pacing comes from watching stephen curry and the golden state warriors, and growing up [trying and failing to copy sachin tendulkar](https://shashanksn.xyz/thoughts/failing-at-copying-tendulkar/) alongside watching rohit sharma.
 
-brand isn't aesthetics. it is a compounding commercial system. positioning, pricing, trust, values, they are not separate decisions. they are one decision, made many times, badly or well.
+curry creates half the team’s shots without touching the ball, just by moving until spacing breaks. tendulkar stacked twenty-four years on balance nobody notices at normal speed. rohit buys an extra beat on a 145 km/h pull shot, which is basically what happens when you cut three unnecessary paragraphs off a landing page. off the clock, give me proper dindigul biriyani and crispy chicken and i’m set.
 
-this is the one thing i know how to fix, and it is the thing most companies get wrong.
+## from the stupid corner
 
-positioningpricingtrustvalues
+a few essays and lessons on building brands, shipping products, and earning trust. click any title for the short version, or open the full piece.
 
-05what do you actually work on?
+- ### proof over ad spend: how guvi won two guinness world records (case study)
 
-build the sentence your market can carry. most teams do not have a content problem. they have a compression problem, the company knows too much, says too much, and leaves the buyer to assemble the meaning.
+when 47 edtech startups make the same promise, slogans cancel each other out. guvi taught 1.23 lakh learners python in seven indian languages and turned a claim nobody believed into two world records.
 
-- 01positioning that makes the category obvious
+[read the full piece →](https://shashanksn.xyz/thoughts/proof-over-ad-spend/)
 
-- 02trust signals that reduce buyer doubt
+- ### 80% of first-time buyers never come back. the gap sits on rung two. (strategy)
 
-- 03founder voice that carries original judgment
+rung one only proves you weren’t a scam. rung three borrows a friend’s reputation. the missing rung in the middle is motive: turning down money once so a customer knows you’re on their side.
 
-- 04sales language that stops over-explaining
+[read the full piece →](https://shashanksn.xyz/thoughts/the-second-rung/)
 
-06who has trusted the work?
+- ### we stopped burning cash on fake luxury the day we picked up scissors (founder story)
 
-150+companies advised on positioning, brand strategy, and go-to-market clarity.
+happy beginnings wasted lakhs on thick gold-foil samples nobody asked for, until we started cutting paper mockups while watching cricket and texting brides photos on whatsapp.
 
-top voicelinkedin top voice in branding.
+[read the full piece →](https://shashanksn.xyz/thoughts/scissors-over-ego/)
 
-recordguinness world record campaign at guvi.
+- ### the day a client fired me for saying yes to everything (consulting)
 
-100+ talksdelivered across brand, entrepreneurship, marketing, and company-building.
+we delivered every deck on time and never pushed back on a single bad idea. four months in, a calm voice note replaced us: they hired us for judgment, not polite agreement.
 
-07what's the fractional cbo arrangement?
+[read the full piece →](https://shashanksn.xyz/thoughts/fired-for-agreeing/)
 
-i work with a handful of companies as a fractional cbo: part-time chief brand officer, usually 3 to 5 companies at a time, strategic oversight rather than execution.
+- ### your site loses buyers in silence before paragraph two (websites)
 
-close enough to matter. senior enough to move things. [see how it works →](https://shashanksn.xyz/cbo/index.html)
+lost deals announce themselves. confusion just closes the tab. run the five-second stranger test and talk to real buyers before you polish another pixel.
 
-08what about the newsletter?
+[read the full piece →](https://shashanksn.xyz/thoughts/five-second-tax/)
 
-built the stupidpreneur newsletter, the world's biggest in the brand space. that mainstream attention eventually led me to co-found say about us.
+- ### i sold a profitable business out of fear, then dressed it up as strategy (positioning)
 
-+716.5%
-22,961
-active subscribers
+el mejor coffee sold while i was too shy to take a wholesale phone call. later, once i learned enough business rules to hesitate, i exited too early and called fear wisdom.
 
-+13.9%
-42.38%
-open rate
+[read the full piece →](https://shashanksn.xyz/thoughts/el-mejor-coffee/)
 
-09what are you building now?
+- ### i failed at copying sachin tendulkar, and found my own style instead (craft)
 
-[say about us →testimonial infrastructure for the internet.](https://sayabout.us/)
-[hold your voice →brand consistency for teams who keep going off-script.](https://holdyourvoice.com/)
-[open source →cli tools, macos apps, mcp servers, and side projects built in public.](https://shashanksn.xyz/opensource/index.html)
+trying to copy class showed me i wasn’t built for elegance alone, i was built to attack. most original work starts right where imitation breaks down.
 
-10how do i work with you?
+[read the full piece →](https://shashanksn.xyz/thoughts/failing-at-copying-tendulkar/)
 
-if the market does not understand you fast enough, start here. i work best when the problem is strategic, commercial, and slightly uncomfortable to name.
+- ### everything looks polished now. almost nothing sounds true. (ai & taste)
 
-[email me →](mailto:emailshashanksn@gmail.com?subject=Working%20with%20Shashank)
+prompts dropped the cost of competence to zero. when anyone can ship smooth visuals and balanced paragraphs in ten seconds, sharp judgment is the only edge left.
+
+[read the full piece →](https://shashanksn.xyz/thoughts/ai-made-average-free/)
+
+- ### the scar that started dodo payments: choosing a game giants ignore (case study)
+
+forty percent of tournafest’s demand died at checkout. turning that lived scar into a cross-border monetisation engine made competing with stripe irrelevant.
+
+[read the full piece →](https://shashanksn.xyz/thoughts/the-scar-that-started-dodo-payments/)
+
+- ### amazon gives $1b away every year. the free thing is only the wedge. (product strategy)
+
+from aws startup credits to unused brand decks, buyers don’t pay for the artifact in the folder. they buy what becomes possible once the first wall drops.
+
+[read the full piece →](https://shashanksn.xyz/thoughts/the-product-is-the-possibility/)
+
+- ### the scroll test: making a company publication worth reading on its own (editorial)
+
+what francis zierer showed across creator spotlight at beehiiv: when software steps out of paragraph one and editorial texture carries the page, readers stay past issue ten.
+
+[read the full piece →](https://shashanksn.xyz/thoughts/the-scroll-test/)
+
+- ### twenty-five honest lessons from rebuilding without a backup plan (field notes)
+
+seven years after an injury ended cricket and my first $15 hit paypal, twenty-five blunt rules from exiting coffee, cutting invites, and fixing broken positioning.
+
+[read the full piece →](https://shashanksn.xyz/thoughts/twenty-five-lessons/)
+
+[browse all 12 essays in the stupid corner →](https://shashanksn.xyz/thoughts/)
+
+if you’re building something honest and want someone sharp on brand, design, or product, just write to me.
+
+p.s. reply directly at [human@shashanksn.xyz](mailto:human@shashanksn.xyz?subject=collaborating%20together), catch me on [x](https://x.com/istupidpreneur), or see what i’m shipping on [github](https://github.com/shashank-sn).
 
 say something obvious. then build it.
 
-[x](https://x.com/istupidpreneur)
-[linkedin](https://www.linkedin.com/in/thestupidpreneur/)
-[github](https://github.com/shashank-sn)
-[email](mailto:emailshashanksn@gmail.com)
+[](https://getellora.com/)
+[](https://shashanksn.xyz/websites-and-apps/)
+[](https://shashanksn.xyz/thoughts/)
+[](https://x.com/istupidpreneur)
+[](https://www.linkedin.com/in/thestupidpreneur/)
+[](https://github.com/shashank-sn)
+[](mailto:human@shashanksn.xyz)

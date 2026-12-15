@@ -1,10 +1,11 @@
 /* team */
 name: shashank sn
 site: https://shashanksn.xyz/
-contact: emailshashanksn@gmail.com
+contact: human@shashanksn.xyz
 x: https://x.com/istupidpreneur
 linkedin: https://www.linkedin.com/in/thestupidpreneur/
+github: https://github.com/shashank-sn
 
 /* site */
 language: english
-last update: 2026-08-18
+last update: 2026-12-15

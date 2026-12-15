@@ -2,13 +2,12 @@
 
 source: https://shashanksn.xyz/ghost
 canonical: https://shashanksn.xyz/ghost
-last updated: 2026-08-18
+markdown: https://shashanksn.xyz/ghost.md
+last updated: 2026-12-15
 
-a claude skill built around shashank's writing structure, argument logic, and idea development patterns.
+> a claude skill built around shashank's writing structure, argument logic, and idea development patterns.
 
-## page content
-
-[skip to content](#main)
+## content
 
 [](https://shashanksn.xyz/index.html)
 
@@ -24,7 +23,7 @@ a claude skill built around shashank's writing structure, argument logic, and id
 
 claude skill / structural logic / not tone mimicry
 
-# a ghostwriter for your thinking, not your tone.
+# a ghostwriter for your thinking , not your tone.
 
 it turns rough fragments into writing with a spine: opening, turn, proof, compression, and an ending that feels earned.
 
