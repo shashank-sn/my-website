@@ -1,6 +1,6 @@
 # shashank sn
 
-> brand strategy, positioning, founder voice, trust architecture, websites, and product surfaces.
+> brand strategy, product design, and shipped software by shashank sn, co-founder of ellora and say about us.
 
 ## canonical site
 
@@ -8,70 +8,63 @@ https://shashanksn.xyz/
 
 ## public pages
 
-- [shashank sn - idiot savant](https://shashanksn.xyz/): personal homepage for shashank sn, focused on brand systems, founder-led positioning, and the operating record behind the work.
-- [shashank sn - fractional cbo](https://shashanksn.xyz/cbo/): fractional chief brand officer offer for post-pmf startups, scaling d2c brands, and b2b companies with positioning problems that cost revenue.
-- [shashank's ghostwriter - a claude skill](https://shashanksn.xyz/ghost): a claude skill built around shashank's writing structure, argument logic, and idea development patterns.
-- [websites & apps - shashank sn](https://shashanksn.xyz/websites-and-apps/): selected websites and apps designed or built by shashank sn, including hold your voice, just nai, and say about us.
-- [open source - shashank sn](https://shashanksn.xyz/opensource/): open-source projects by shashank sn, led by hold your voice and other public tools.
-- [brand engine - complete brand strategy in 21 days](https://shashanksn.xyz/brand-engine/): a structured 21-day brand strategy program for founders who want positioning, messaging, and brand architecture.
-- [newsletter engine - email list to revenue in 30 days](https://shashanksn.xyz/newsletter-engine/): a 30-day email course for founders and marketers who want to turn a newsletter into a business asset.
-- [newsletter engine community - build a newsletter people return to](https://shashanksn.xyz/newsletter-engine/community/): the community companion to newsletter engine, with practical notes for building a newsletter readers return to.
-- [signal engine - high-leverage writing framework](https://shashanksn.xyz/signal-engine/): a high-leverage writing framework for creators and founders who want sharper, more specific public ideas.
-- [hold your voice - open-source writing tool](https://shashanksn.xyz/holdyourvoice/): a local-first, mit-licensed writing tool that helps writers keep their voice when they work with ai.
-- [thoughts - shashank sn](https://shashanksn.xyz/thoughts/): notes on brand, business, and the work behind the work by shashank sn.
-- [inside GUVI’s two guinness world records strategy](https://shashanksn.xyz/thoughts/inside-guvis-two-guinness-world-records-strategy/): a first-hand case study of how GUVI used vernacular education, proof, and two guinness world records to make its brand position hard to argue with.
-- [the trust ladder](https://shashanksn.xyz/thoughts/the-trust-ladder/): a three-rung model for understanding the evidence that moves customers from purchase to return to referral.
-- [how scissors and feedback built our brand](https://shashanksn.xyz/thoughts/how-scissors-and-feedback-built-our-brand/): how rough paper prototypes helped happy beginnings replace expensive guesses with useful customer reactions.
-- [simple guide to naming your company](https://shashanksn.xyz/thoughts/simple-guide-to-naming-your-company/): a short naming process built from the imperfect names of el mejor coffee, happy beginnings, and stupidpreneur.
-- [the day a client fired me politely](https://shashanksn.xyz/thoughts/the-day-a-client-fired-me-politely/): what a polite firing taught shashank about the judgment clients expect from an outside expert.
-- [the death of storytelling](https://shashanksn.xyz/thoughts/the-death-of-storytelling/): an essay about the difference between a story that transfers experience and content that only manufactures anticipation.
-- [best practices are a trap](https://shashanksn.xyz/thoughts/best-practices-are-a-trap/): a practical way to question category defaults without turning pointless rebellion into a strategy.
-- [what my parents knew about trust](https://shashanksn.xyz/thoughts/what-my-parents-knew-about-trust/): thirty-five years inside a family printing press taught shashank what recommendation really costs.
-- [the scar that started dodo payments](https://shashanksn.xyz/thoughts/the-scar-that-started-dodo-payments/): a case study of a payments company built from the revenue its founder could not collect.
-- [the scroll test](https://shashanksn.xyz/thoughts/the-scroll-test/): interview notes on making a company publication worth reading on its own.
-- [amazon gives $1b away every year](https://shashanksn.xyz/thoughts/the-product-is-the-possibility/): why the deliverable, free credit, or template is often only the wedge for a larger customer possibility.
-- [the naval doctrine](https://shashanksn.xyz/thoughts/the-naval-doctrine/): ten principles from naval ravikant reframed as practical advice for building a brand from specific knowledge, accountability, and long-term work.
-- [twenty-five lessons](https://shashanksn.xyz/thoughts/twenty-five-lessons/): twenty-five practical lessons from building companies, working with founders, and learning what brand actually earns.
-- [you don’t know your real competition](https://shashanksn.xyz/thoughts/you-dont-know-your-real-competition/): why inertia, confusion, internal approval, and fear are often the real competitors in a buying decision.
-- [trust is the new currency](https://shashanksn.xyz/thoughts/trust-is-the-new-currency/): why trust is earned in small decisions, spent through referrals, and protected by operating defaults rather than campaigns.
-- [they went with the cheaper one](https://shashanksn.xyz/thoughts/they-went-with-the-cheaper-one/): what selling specialty coffee taught shashank about being easier to choose.
-- [the more you explain, the worse it gets](https://shashanksn.xyz/thoughts/the-more-you-explain-the-worse-it-gets/): a short note about why adding words rarely fixes unsettled positioning.
-- [the five-second test most founders fail](https://shashanksn.xyz/thoughts/the-five-second-test-most-founders-fail/): a human-first test for finding repeated confusion on a homepage.
+- [shashank sn - brand, design & product](https://shashanksn.xyz/) ([markdown](https://shashanksn.xyz/index.md)): personal letter from shashank sn in chennai covering brand positioning, product design, ellora, say about us, and writing from the stupid corner.
+- [websites, apps & product design - shashank sn](https://shashanksn.xyz/websites-and-apps/) ([markdown](https://shashanksn.xyz/websites-and-apps.md)): seven shipped products, websites, and interfaces across product design, brand, and engineering, including ellora, hold your voice, say about us, just nai, brandeey, and happy beginnings.
+- [from the stupid corner - shashank sn](https://shashanksn.xyz/thoughts/) ([markdown](https://shashanksn.xyz/thoughts.md)): twelve long-form essays, case studies, and field notes on positioning, trust, product craft, and building honest brands.
+- [shashank sn - fractional cbo](https://shashanksn.xyz/cbo/) ([markdown](https://shashanksn.xyz/cbo.md)): fractional chief brand officer offer for post-pmf startups, scaling d2c brands, and b2b companies with positioning problems that cost revenue.
+- [shashank's ghostwriter - a claude skill](https://shashanksn.xyz/ghost) ([markdown](https://shashanksn.xyz/ghost.md)): a claude skill built around shashank's writing structure, argument logic, and idea development patterns.
+- [open source - shashank sn](https://shashanksn.xyz/opensource/) ([markdown](https://shashanksn.xyz/opensource.md)): open-source projects by shashank sn, led by hold your voice and other public tools.
+- [brand engine - complete brand strategy in 21 days](https://shashanksn.xyz/brand-engine/) ([markdown](https://shashanksn.xyz/brand-engine.md)): a structured 21-day brand strategy program for founders who want positioning, messaging, and brand architecture.
+- [newsletter engine - email list to revenue in 30 days](https://shashanksn.xyz/newsletter-engine/) ([markdown](https://shashanksn.xyz/newsletter-engine.md)): a 30-day email course for founders and marketers who want to turn a newsletter into a business asset.
+- [newsletter engine community - build a newsletter people return to](https://shashanksn.xyz/newsletter-engine/community/) ([markdown](https://shashanksn.xyz/newsletter-engine/community.md)): the community companion to newsletter engine, with practical notes for building a newsletter readers return to.
+- [signal engine - high-leverage writing framework](https://shashanksn.xyz/signal-engine/) ([markdown](https://shashanksn.xyz/signal-engine.md)): a high-leverage writing framework for creators and founders who want sharper, more specific public ideas.
+- [hold your voice - open-source writing tool](https://shashanksn.xyz/holdyourvoice/) ([markdown](https://shashanksn.xyz/holdyourvoice.md)): a local-first, mit-licensed writing tool that helps writers keep their voice when they work with ai.
+- [proof over ad spend: how guvi won two guinness world records](https://shashanksn.xyz/thoughts/proof-over-ad-spend/) ([markdown](https://shashanksn.xyz/thoughts/proof-over-ad-spend.md)): when forty-seven startups run the same python ad, nobody reads the headline. guvi proved its bet at national scale instead.
+- [80% of first-time buyers never come back. the gap sits on rung two](https://shashanksn.xyz/thoughts/the-second-rung/) ([markdown](https://shashanksn.xyz/thoughts/the-second-rung.md)): a first sale only proves you weren't a scam. a referral borrows a friend's reputation. almost nobody earns the rung between them.
+- [we stopped burning cash on fake luxury the day we picked up scissors](https://shashanksn.xyz/thoughts/scissors-over-ego/) ([markdown](https://shashanksn.xyz/thoughts/scissors-over-ego.md)): expensive print samples only fed my ego at happy beginnings. cutting rough paper scraps over whatsapp dropped r&d to zero.
+- [the day a client fired me for saying yes to everything](https://shashanksn.xyz/thoughts/fired-for-agreeing/) ([markdown](https://shashanksn.xyz/thoughts/fired-for-agreeing.md)): four months into a trophy retainer, we hit every single deadline and still got replaced over a calm voice note.
+- [your site loses buyers in silence before paragraph two](https://shashanksn.xyz/thoughts/five-second-tax/) ([markdown](https://shashanksn.xyz/thoughts/five-second-tax.md)): lost sales calls announce themselves. confusing homepages silently leak buyers for months without a single objection.
+- [i sold a profitable business out of fear, then dressed it up as strategy](https://shashanksn.xyz/thoughts/el-mejor-coffee/) ([markdown](https://shashanksn.xyz/thoughts/el-mejor-coffee.md)): packaging closed deals while i was too shy to take phone calls. later, knowing too many business rules made me exit too early.
+- [i failed at copying sachin tendulkar, and found my own style instead](https://shashanksn.xyz/thoughts/failing-at-copying-tendulkar/) ([markdown](https://shashanksn.xyz/thoughts/failing-at-copying-tendulkar.md)): austin kleon wrote that failure to copy our heroes is where our real thing hides. cricket proved him right.
+- [everything looks polished now. almost nothing sounds true](https://shashanksn.xyz/thoughts/ai-made-average-free/) ([markdown](https://shashanksn.xyz/thoughts/ai-made-average-free.md)): ai pushed the cost of clean visuals and fluent paragraphs to zero. generic taste stopped paying the moment volume became free.
+- [the scar that started dodo payments: choosing a game giants ignore](https://shashanksn.xyz/thoughts/the-scar-that-started-dodo-payments/) ([markdown](https://shashanksn.xyz/thoughts/the-scar-that-started-dodo-payments.md)): ayush agarwal watched forty percent of tournafest demand die at checkout. turning that scar into a cross-border monetisation engine made competing with stripe irrelevant.
+- [amazon gives $1b away every year. the free thing is only the wedge](https://shashanksn.xyz/thoughts/the-product-is-the-possibility/) ([markdown](https://shashanksn.xyz/thoughts/the-product-is-the-possibility.md)): companies keep pricing and explaining the deliverable instead of what the customer becomes once the first constraint disappears.
+- [the scroll test: making a company publication worth reading on its own](https://shashanksn.xyz/thoughts/the-scroll-test/) ([markdown](https://shashanksn.xyz/thoughts/the-scroll-test.md)): most newsletters flame out before issue ten because they sound like marketing memos. francis zierer showed why texture and editorial autonomy change everything.
+- [twenty-five honest lessons from rebuilding without a backup plan](https://shashanksn.xyz/thoughts/twenty-five-lessons/) ([markdown](https://shashanksn.xyz/thoughts/twenty-five-lessons.md)): seven years ago an injury ended cricket, leaving a laptop and fifteen dollars on paypal. these twenty-five rules came strictly from shipping, failing, and fixing brands.
 
 ## text mirrors
 
 - https://shashanksn.xyz/index.md
+- https://shashanksn.xyz/websites-and-apps.md
+- https://shashanksn.xyz/thoughts.md
 - https://shashanksn.xyz/cbo.md
 - https://shashanksn.xyz/ghost.md
-- https://shashanksn.xyz/websites-and-apps.md
 - https://shashanksn.xyz/opensource.md
 - https://shashanksn.xyz/brand-engine.md
 - https://shashanksn.xyz/newsletter-engine.md
 - https://shashanksn.xyz/newsletter-engine/community.md
 - https://shashanksn.xyz/signal-engine.md
 - https://shashanksn.xyz/holdyourvoice.md
-- https://shashanksn.xyz/thoughts.md
-- https://shashanksn.xyz/thoughts/inside-guvis-two-guinness-world-records-strategy.md
-- https://shashanksn.xyz/thoughts/the-trust-ladder.md
-- https://shashanksn.xyz/thoughts/how-scissors-and-feedback-built-our-brand.md
-- https://shashanksn.xyz/thoughts/simple-guide-to-naming-your-company.md
-- https://shashanksn.xyz/thoughts/the-day-a-client-fired-me-politely.md
-- https://shashanksn.xyz/thoughts/the-death-of-storytelling.md
-- https://shashanksn.xyz/thoughts/best-practices-are-a-trap.md
-- https://shashanksn.xyz/thoughts/what-my-parents-knew-about-trust.md
+- https://shashanksn.xyz/thoughts/proof-over-ad-spend.md
+- https://shashanksn.xyz/thoughts/the-second-rung.md
+- https://shashanksn.xyz/thoughts/scissors-over-ego.md
+- https://shashanksn.xyz/thoughts/fired-for-agreeing.md
+- https://shashanksn.xyz/thoughts/five-second-tax.md
+- https://shashanksn.xyz/thoughts/el-mejor-coffee.md
+- https://shashanksn.xyz/thoughts/failing-at-copying-tendulkar.md
+- https://shashanksn.xyz/thoughts/ai-made-average-free.md
 - https://shashanksn.xyz/thoughts/the-scar-that-started-dodo-payments.md
-- https://shashanksn.xyz/thoughts/the-scroll-test.md
 - https://shashanksn.xyz/thoughts/the-product-is-the-possibility.md
-- https://shashanksn.xyz/thoughts/the-naval-doctrine.md
+- https://shashanksn.xyz/thoughts/the-scroll-test.md
 - https://shashanksn.xyz/thoughts/twenty-five-lessons.md
-- https://shashanksn.xyz/thoughts/you-dont-know-your-real-competition.md
-- https://shashanksn.xyz/thoughts/trust-is-the-new-currency.md
-- https://shashanksn.xyz/thoughts/they-went-with-the-cheaper-one.md
-- https://shashanksn.xyz/thoughts/the-more-you-explain-the-worse-it-gets.md
-- https://shashanksn.xyz/thoughts/the-five-second-test-most-founders-fail.md
+
+## archive
+
+- archived earlier versions live at https://shashanksn.xyz/old-pages/ (marked noindex for search engines).
 
 ## contact
 
-- email: emailshashanksn@gmail.com
+- email: human@shashanksn.xyz
 - x: https://x.com/istupidpreneur
 - linkedin: https://www.linkedin.com/in/thestupidpreneur/
+- github: https://github.com/shashank-sn

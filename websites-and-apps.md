@@ -1,69 +1,47 @@
-# websites & apps - shashank sn
+# websites, apps & product design - shashank sn
 
 source: https://shashanksn.xyz/websites-and-apps/
 canonical: https://shashanksn.xyz/websites-and-apps/
-last updated: 2026-08-18
+markdown: https://shashanksn.xyz/websites-and-apps.md
+last updated: 2026-12-15
 
-selected websites and apps designed or built by shashank sn, including hold your voice, just nai, and say about us.
+> seven shipped products, websites, and interfaces across product design, brand, and engineering, including ellora, hold your voice, say about us, just nai, brandeey, and happy beginnings.
 
-## page content
+## content
 
-[skip to content](#main)
-
-[](https://shashanksn.xyz/index.html)
-
-[cbo](https://shashanksn.xyz/cbo/index.html)
-[ghost](https://shashanksn.xyz/ghost.html)
-[open source](https://shashanksn.xyz/opensource/index.html)
-
-&times;
-[home](https://shashanksn.xyz/index.html)
-[cbo](https://shashanksn.xyz/cbo/index.html)
-[ghost](https://shashanksn.xyz/ghost.html)
-[work](https://shashanksn.xyz/websites-and-apps/index.html)
-[open source](https://shashanksn.xyz/opensource/index.html)
-
-six products. designed and built.
+[← back to the letter](https://shashanksn.xyz/)
 
 # interfaces that make the argument visible.
 
-i design product surfaces the same way i think about brand: the page should carry the logic, proof, and next action without needing a tour guide.
+i handle product design and front-end interfaces the same way i think about brand: every workflow, screen, and word should carry the logic, proof, and next step without needing a tour guide.
 
-[talk about a build →](mailto:emailshashanksn@gmail.com?subject=Website%20or%20App%20Project)
+[talk about a product or site build →](mailto:human@shashanksn.xyz?subject=website%20or%20product%20design%20build)
+[read how i think →](https://shashanksn.xyz/thoughts/)
 
-[01 / ai writing system
-hold your voice
-founder voice infrastructure. turns rough ideas into writing that still sounds like the person behind it. not generic ai polish — actual voice.](https://holdyourvoice.com/)
+[01 · ai writing review co-founder · product design ellora ai writing editor sitting inside claude, chatgpt, and cursor. i handled the product design, review loops, and brand, checking drafts against your team’s real voice and fixing robotic copy before buyers see it. visit getellora.com →](https://getellora.com/)
 
-[02 / proof and testimonial system
-say about us
-a testimonial workflow and public proof surface. for companies that need trust to show up before the sales call even happens.](https://sayabout.us/)
+[02 · ai writing system co-founder · product design & build hold your voice founder voice infrastructure where ellora started. designed and shipped end-to-end to turn rough notes into writing that still sounds like the person behind it, never generic ai polish. visit holdyourvoice.com →](https://holdyourvoice.com/)
 
-[03 / personal website
-sudharsan anganapathy
-a personal site for a facilitator and storyteller. the page makes his work, point of view, and next conversation easy to find.](https://sudharsananganapathy.com/)
+[03 · proof & testimonial system co-founder · product design & build say about us a testimonial collection workflow and public proof surface. designed the product experience and buyer-facing embeds so real customer trust shows up before the sales call ever happens. visit sayabout.us →](https://sayabout.us/)
 
-[04 / indoor dog park
-just nai
-wisconsin's first indoor dog park. climate-controlled, off-leash, open year-round. built for the reality of midwest winters — not just fair-weather dogs.](https://justnai.co/)
+[04 · personal website product design & development sudharsan anganapathy an editorial personal website for a facilitator and storyteller. designed so his workshops, point of view, and next conversation stay unmistakably easy to find. visit sudharsananganapathy.com →](https://sudharsananganapathy.com/)
 
-[05 / brand strategy course
-brandeey
-a practical brand strategy course for founders, marketers, and designers who want to turn positioning into decisions.](https://brandeey.com/)
+[05 · indoor dog park brand, product & web design just nai wisconsin’s first indoor dog park: climate-controlled, off-leash, open year-round. designed around the real stakes of midwest winters rather than fair-weather pet clichés. visit justnai.co →](https://justnai.co/)
 
-[06 / wedding invites ecommerce
-happy beginnings
-india's first wedding invitation ecommerce store. a full catalog surface for couples who want invites that don't look like everyone else's.](https://happybeginnings.in/)
+[06 · brand strategy course product design & curriculum brandeey a practical brand strategy course and digital storefront for founders, marketers, and designers turning positioning into concrete daily product decisions. visit brandeey.com →](https://brandeey.com/)
+
+[07 · wedding invites e-commerce co-founder · product design & build happy beginnings india’s first wedding invitation e-commerce store. designed the custom catalog and selection surface for couples who wanted bespoke invites over generic factory cards. visit happybeginnings.in →](https://happybeginnings.in/)
 
 build with me
 
-## if the page needs to sell the idea, the interface cannot be an afterthought.
+## if the page has to sell the idea, the product design cannot sit at the end.
 
-[start a website or app project →](mailto:emailshashanksn@gmail.com?subject=Website%20or%20App%20Project)
-i work best when the page has to carry the argument, not decorate it. if your product is real but the surface doesn't make that obvious, we should talk.
+i work best when both positioning and interface need to do heavy lifting together. write directly at [human@shashanksn.xyz](mailto:human@shashanksn.xyz?subject=website%20or%20product%20design%20build) or go back to [the letter](https://shashanksn.xyz/).
 
 say something obvious. then build it.
 
-[home](https://shashanksn.xyz/index.html)
+[home](https://shashanksn.xyz/)
+[essays](https://shashanksn.xyz/thoughts/)
+[ellora](https://getellora.com/)
+[x](https://x.com/istupidpreneur)
 [github](https://github.com/shashank-sn)
-[email](mailto:emailshashanksn@gmail.com)

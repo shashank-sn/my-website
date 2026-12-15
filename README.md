@@ -1,102 +1,67 @@
 # shashanksn.xyz
 
-personal website and portfolio of [shashank sn](https://shashanksn.xyz). built with vanilla html/css/js, deployed on cloudflare pages + workers.
+Personal website, portfolio, and essay archive for [shashank sn](https://shashanksn.xyz), co-founder of [ellora](https://getellora.com) and [say about us](https://sayabout.us). Built with vanilla HTML, CSS, and JavaScript on the Allo variable typeface and deployed to Cloudflare Workers Static Assets via Wrangler.
 
-## pages
+## Pages
 
-| path | description |
+| Path | Description |
 |---|---|
-| `/` | home — hero logo + faq accordion |
-| `/cbo/` | fractional chief brand officer offer |
-| `/ghost` | claude ghostwriter skill product |
-| `/websites-and-apps/` | shipped product portfolio |
-| `/opensource/` | open source projects |
-| `/holdyourvoice/` | responsive hold your voice open-source landing page |
-| `/thoughts/` | editorial index for shashank’s writing and case studies |
-| `/thoughts/inside-guvis-two-guinness-world-records-strategy/` | GUVI brand strategy case study |
-| `/thoughts/*/` | eighteen articles generated into one consistent grid from `thoughts/posts.json` |
+| `/` | Personal letter homepage with interactive badges, inline hover peeks, expandable essay previews, and stroke-by-stroke signature animation. |
+| `/websites-and-apps/` | Seven shipped products, websites, and interfaces across product design, brand, and engineering. |
+| `/thoughts/` | Archive of 12 rewritten essays, case studies, and field notes from the stupid corner. |
+| `/thoughts/<slug>/` | Long-form individual essay pages paired with clean agent-readable `.md` mirrors. |
+| `/cbo/` | Fractional Chief Brand Officer service page. |
+| `/ghost.html` | Shashank's Ghostwriter skill overview. |
+| `/opensource/` | Open-source CLI tools, skills, and libraries. |
+| `/holdyourvoice/`, `/brand-engine/`, `/newsletter-engine/`, `/signal-engine/` | Product and course pages preserved at canonical routes. |
+| `/old-pages/` | Archived previous homepage, earlier 18 essays, old showcase page, and legacy SVG/PNG assets (`noindex`). |
 
-## tech
+## Tech and Architecture
 
-- **zero frameworks.** vanilla html/css/js. no build step for local dev.
-- **google sans** via fontsource cdn (variable weight 400–700).
-- **dark theme** with accent colors (amber, sky, mint, plum, rose).
-- **scroll-reveal** via intersection observer.
-- **responsive** with a single breakpoint at 680px.
-- **hosting** cloudflare pages + workers (wrangler).
+- Zero frameworks: plain HTML, CSS (`styles.css`), and vanilla JavaScript (`script.js`, `scroll-progress.js`).
+- Local variable typeface (`fonts/AlloVariable.woff2`) shared across the root letter, portfolio, and essay pages.
+- Motion and accessibility: native `<button>` controls, explicit `aria-expanded` and `Escape` handling, skip links with focus transfer, and `@media (prefers-reduced-motion: reduce)` fallbacks.
+- Discovery and agent mirrors: `scripts/build-cloudflare-assets.mjs` builds `sitemap.xml`, `robots.txt`, `llms.txt`, `llms-full.txt`, `ai.txt`, `.well-known/*`, and `.md` twins for every HTML route.
 
-## local dev
+## Local Preview and Build
 
-open any `.html` file directly in a browser — no server needed.
-
-```bash
-open index.html
-open websites-and-apps/index.html
-```
-
-## publishing thoughts
-
-`thoughts/posts.json` is the source of truth for the grid, discovery metadata, and release inventory. each thought ships with one article page, one markdown twin for agents, and three responsive image sizes.
-
-the current collection includes the GUVI case study, the earlier trust and product essays, and rewritten editions on the naval doctrine, amazon’s free wedge, twenty-five lessons, the scroll test, real competition, trust, and dodo payments.
+Rebuild generated discovery files, Markdown twins, the thoughts index, and `cloudflare/dist/`, then run full release hygiene checks:
 
 ```bash
 node scripts/build-cloudflare-assets.mjs
 ```
 
-the build regenerates the thoughts grid, sitemap, `llms.txt`, agent-readable `.md` pages, and `cloudflare/dist`. it fails when a public route, markdown twin, or responsive thought image is missing.
+Preview the built static bundle locally:
 
-## deploy
+```bash
+python3 -m http.server 4173 --directory cloudflare/dist
+```
+
+Deploy via Wrangler (Cloudflare Workers Static Assets):
 
 ```bash
 npx wrangler deploy
 ```
 
-the build script copies the public directory to `cloudflare/dist/` and deploys via wrangler. a cloudflare worker handles https redirects and security headers.
+## Structure
 
-## structure
-
-```
+```text
 .
-├── index.html               # homepage
-├── 404.html                 # custom 404
-├── ghost.html               # ghostwriter service page
-├── menta-site.css           # global design system
-├── _headers                 # security + content-type headers
-├── _redirects               # http→https 301s
-├── sitemap.xml              # generated search index
-├── *.md                     # agent-readable twins of public pages
-├── websites-and-apps/       # portfolio page
-│   ├── index.html
-│   ├── just-nai.png
-│   └── happy-beginnings.png
-├── cbo/                     # fractional cbo offer page
-│   └── index.html
-├── opensource/              # open source projects
-│   └── index.html
-├── holdyourvoice/            # hold your voice project page
-│   └── index.html
-├── thoughts/                 # manifest, publishing guide, thumbnails, and published posts
-│   ├── posts.json           # source of truth for the collection
-│   ├── README.md            # publishing and image contract
-│   ├── index.html           # generated eighteen-card grid
-│   ├── *.md                 # agent-readable article twins
-│   └── */index.html         # article pages
-├── brand-engine/            # brand engine offer
-├── newsletter-engine/       # newsletter engine offer
-├── signal-engine/           # signal engine offer
-├── cloudflare/
-│   ├── worker.mjs           # cf worker: https + security headers
-│   └── dist/                # build output (gitignored)
-├── scripts/
-│   ├── build-cloudflare-assets.mjs
-│   ├── check-thoughts-release.mjs
-│   ├── generate-thoughts-index.mjs
-│   ├── generate-essay-pages.mjs
-│   └── generate-discovery.mjs
-└── wrangler.jsonc           # cloudflare config
+├── index.html                 # letter homepage
+├── styles.css                 # shared dark editorial styles and Allo typography
+├── script.js                  # letter micro-interactions, peeks, and signature animation
+├── scroll-progress.js         # shared reading progress and skip-link helper for subpages
+├── 404.html                   # custom 404 page
+├── fonts/                     # AlloVariable.woff2
+├── assets/
+│   ├── icons/                 # transparent PNG section icons and signature raster
+│   ├── work/                  # optimized product design previews
+│   └── thoughts/              # essay cover art
+├── websites-and-apps/         # 7 shipped product design builds
+├── thoughts/                  # 12 essays + posts.json manifest + index.html
+├── old-pages/                 # archived previous homepage, portfolio, 18 essays, and legacy assets
+├── cbo/, opensource/, ghost.html, holdyourvoice/, brand-engine/, newsletter-engine/, signal-engine/
+├── cloudflare/                # worker.mjs and gitignored dist/ output
+├── scripts/                   # build, discovery, markdown mirror, and hygiene verification scripts
+└── wrangler.jsonc             # Cloudflare deployment config
 ```
-
-## license
-
-mit — see [license](license) (if applicable).

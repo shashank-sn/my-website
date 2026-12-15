@@ -2,21 +2,19 @@
 
 source: https://shashanksn.xyz/newsletter-engine/
 canonical: https://shashanksn.xyz/newsletter-engine/
-last updated: 2026-08-18
+markdown: https://shashanksn.xyz/newsletter-engine.md
+last updated: 2026-12-15
 
-a 30-day email course for founders and marketers who want to turn a newsletter into a business asset.
+> a 30-day email course for founders and marketers who want to turn a newsletter into a business asset.
 
-## page content
+## content
 
 [the newsletter engine](#)
 [buy now — $197 →](https://dodo.pe/newsletter-engine)
 
 lifetime access to newsletter builders community
 
-# you've been writing
-for six months.
-you still have a hobby,
-not a business.
+# you've been writing for six months. you still have a hobby , not a business.
 
 if you're a founder or marketer struggling to turn an email list into an asset that actually generates revenue — that grows without you begging on linkedin every day — you're in the right place.
 
@@ -41,9 +39,7 @@ avg. reply rates
 
 the math & logic
 
-## 95% less.
-and you'll actually know
-how to run the machine.
+## 95% less. and you'll actually know how to run the machine.
 
 newsletter consultants will charge you $5,000/month to build this infrastructure for you. and by the time they're done? you'll be down $15,000 — and you still won't know how to run it yourself.
 
@@ -63,8 +59,7 @@ for less than 2% of that investment, once you're done with what i have to show y
 
 does this sound familiar?
 
-## the content
-hamster wheel
+## the content hamster wheel
 
 you spend three hours writing an email. you pour your heart into it. you hit send.
 
@@ -86,8 +81,7 @@ the worst part? you built the car, but you forgot the engine.
 
 the real problem
 
-## this isn't a writing problem.
-it's a business model problem.
+## this isn't a writing problem. it's a business model problem.
 
 here's the cycle you're stuck in:
 
@@ -107,8 +101,7 @@ the newsletter engine isn't optional — it's the fix that gets you real results
 
 is this for you?
 
-## let's be honest
-about who this is for
+## let's be honest about who this is for
 
 ✅ this is for you
 
@@ -153,9 +146,7 @@ career open rate
 
 what you'll build
 
-## forget vague promises.
-here's what you'll have
-by day 30.
+## forget vague promises. here's what you'll have by day 30.
 
 asset 01
 
@@ -197,9 +188,7 @@ plus, you also get:
 
 how it works
 
-## 30 days. daily emails.
-each one unlocks a
-strategic piece.
+## 30 days. daily emails. each one unlocks a strategic piece.
 
 no zoom calls. no "live cohorts." just you, the work, and the results. each lesson takes 15–20 minutes. work at your own pace. get stuck? hit reply.
 
@@ -237,8 +226,7 @@ social proof, distribution, data analysis. you'll launch with real subscribers, 
 
 the investment
 
-## this isn't a course.
-it's revenue insurance.
+## this isn't a course. it's revenue insurance.
 
 one-time investment
 
@@ -273,8 +261,7 @@ if you do the work and don't see the value, email me. i'll refund you.
 
 why this works
 
-## when "just writing"
-doesn't work
+## when "just writing" doesn't work
 
 objection
 
@@ -321,8 +308,7 @@ if you do the work and don't see the value, email me. i'll refund you. i'm not i
 
 the choice
 
-## here's what
-happens next
+## here's what happens next
 
 you can wait for the next cycle of writing, hoping, and failing.
 or you can get a plan right now.

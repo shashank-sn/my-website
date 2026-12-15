@@ -2,19 +2,19 @@
 
 source: https://shashanksn.xyz/brand-engine/
 canonical: https://shashanksn.xyz/brand-engine/
-last updated: 2026-08-18
+markdown: https://shashanksn.xyz/brand-engine.md
+last updated: 2026-12-15
 
-a structured 21-day brand strategy program for founders who want positioning, messaging, and brand architecture.
+> a structured 21-day brand strategy program for founders who want positioning, messaging, and brand architecture.
 
-## page content
+## content
 
 [the brand engine](#)
 [get started — $497](#enroll)
 
 21-day brand strategy course
 
-# your team can't explain
-what makes you different.
+# your team can't explain what makes you different.
 
 if you're a business owner struggling to have a brand that stands out — one that customers pay attention to without having to scream…
 
@@ -62,8 +62,7 @@ for less than 95% of the agency investment, you'll get rid of your branding prob
 
 root cause
 
-## this isn't a sales problem.
-it's a positioning problem.
+## this isn't a sales problem. it's a positioning problem.
 
 here's the cycle you're stuck in:
 
@@ -104,8 +103,7 @@ but here's what matters more than credentials: i've built brands using these exa
 
 what you'll build
 
-## forget vague "clarity" promises.
-here's what you'll actually have.
+## forget vague "clarity" promises. here's what you'll actually have.
 
 by day 21, you'll have:
 
@@ -138,8 +136,7 @@ pricing confidence to stop competing on discounts
 
 the structure
 
-## 21 days. one email every morning.
-each unlocks one strategic piece.
+## 21 days. one email every morning. each unlocks one strategic piece.
 
 days 1–6
 
@@ -197,8 +194,7 @@ who this is for
 
 investment
 
-## this isn't a course.
-it's revenue insurance.
+## this isn't a course. it's revenue insurance.
 
 1 week of agency consulting$600–$1,200
 
