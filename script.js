@@ -230,7 +230,6 @@ const revealSelectors = [
   '.prose-block h2',
   '.prose-block > p',
   '.note-item',
-  '.closing-line',
   '.signature-wrap',
   '.postscript',
 ];
