@@ -77,9 +77,6 @@ tell me what you’re flying and where it’s bumpy. if i’m the right person f
 
 [reach out: human@shashanksn.xyz →](mailto:human@shashanksn.xyz?subject=first%20officer)
 
-[← start with the hard truth the day a client fired me for saying yes to everything](https://shashanksn.xyz/thoughts/fired-for-agreeing/)
-[then the numbers → proof over ad spend: how guvi won two guinness world records](https://shashanksn.xyz/thoughts/proof-over-ad-spend/)
-
 say something obvious. then build it.
 
 [](https://getellora.com/)
