@@ -265,3 +265,34 @@
   width: clamp(130px, 24vw, 260px);
   margin-top: 0.4em;
 }
+
+/* hero v5: cockpit art melts into the page, boarding pass is the focus */
+.fo-hero-stage {
+  margin-top: clamp(20px, 3vw, 36px);
+  margin-inline: calc(50% - 50vw);
+  padding-bottom: clamp(10px, 2vw, 24px);
+}
+
+.fo-hero-img {
+  width: min(1500px, 100vw);
+  margin: 0 auto;
+  border-radius: 0;
+  background: none;
+  -webkit-mask-image: radial-gradient(ellipse 56% 50% at 50% 52%, #000 34%, rgba(0, 0, 0, 0.5) 64%, transparent 92%);
+  mask-image: radial-gradient(ellipse 56% 50% at 50% 52%, #000 34%, rgba(0, 0, 0, 0.5) 64%, transparent 92%);
+  opacity: 0.9;
+}
+
+.fo-pass-wrap {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  justify-content: center;
+  margin-top: clamp(-260px, -20vw, -90px);
+  padding-inline: clamp(18px, 4vw, 48px);
+}
+
+.fo-pass-wrap .fo-stk.fo-pass {
+  width: min(var(--w), 88vw);
+  filter: drop-shadow(0 26px 30px rgba(0, 0, 0, 0.6));
+}

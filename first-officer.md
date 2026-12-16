@@ -17,8 +17,6 @@ the other seat
 
 you’re flying the company. i’m the one in the other seat. i tell you the hard truth, work the everyday problems with you, and sit across from the decisions you’d rather avoid. you can trust me because i have your back.
 
-everything that looks like a sticker can be dragged, tossed and turned.
-
 running a business is a lot like flying a plane. your team watches the instruments, the market brings weather you didn’t order, and customers ask why it’s bumpy. nobody does it alone. the captain has a first officer: the one person cleared to say “i don’t think that’s right,” who works the flight with you hour after hour, and who steps in when the call gets hard.
 
 > i’m that person. i have your back. the rest of this page is me proving it.
