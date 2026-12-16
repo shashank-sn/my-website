@@ -510,7 +510,8 @@ If this system gets tidied, the lowest-risk order is:
 
 - Art lives in `first-officer/art/*.webp`: generated raster images (Seedream 5.5 via Monid), transparent PNG trimmed and saved as WebP at most 900px (hero 1600x800). Palette in the prompts: navy `#12335c`, orange `#f0892a`, cream `#f5eddc`, sky `#86b8d8`, mustard `#ecbb2e`, green `#62a642`. Regenerate rather than edit by hand, and keep prompts original (no copied brands).
 - Layout: no boxes or divider lines. Each section is an open `.fo-row` grid, text column left (max 640px), one or two stickers alone in the right column (`.fo-row-art`, sticky on desktop, above the heading under 860px). The page is wider than the letter (`.fo-page`, 1040px).
-- A sticker is `figure.fo-stk` with `--w` (width) and `--r` (resting rotation), holding one `img` with real alt text. Hero stickers add `.fo-at` with `--x`/`--y` to sit on the cockpit image.
+- A sticker is `figure.fo-stk` with `--w` (width) and `--r` (resting rotation), holding one `img` with real alt text.
+- Hero: `.fo-scene` is a full-bleed rear cockpit view (2:1, 4:3 under 640px) with no vignette. A linear mask fades only the bottom, ending at 10% opacity so the panel stays faintly visible, plus a `--bg` wash. Motion: slow image drift (26s), a breathing glow on the sun (`.fo-sun`, 7s) and a faint light band crossing the windshield (`.fo-haze`, 14s). The boarding pass overlaps the scene's lower edge.
 - Interaction (`first-officer.js`): drag with mouse or touch, release to toss with momentum, it turns with horizontal motion. Keyboard: arrows move (Shift for 40px), `[` `]` turn, Escape or double-click sends it home. Position uses the `translate` and `rotate` properties.
 - Reduced motion: no entrance pop, no toss momentum, no tilt; dragging still works. Motion classes (`fo-anim`) are added by JS only when motion is allowed.
 - Footer uses the same `.footer-icons` set as the letter.
