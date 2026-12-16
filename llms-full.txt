@@ -13,9 +13,9 @@
 
 - url: https://shashanksn.xyz/
 - markdown: https://shashanksn.xyz/index.md
-- lastmod: 2026-12-15
+- lastmod: 2026-12-16
 - update cadence: monthly
-- summary: personal letter from shashank sn in chennai covering brand positioning, product design, ellora, say about us, and writing from the stupid corner.
+- summary: personal letter from shashank sn in chennai covering brand positioning, product design, ellora, say about us, the first officer, and writing from the stupid corner.
 
 ### websites, apps & product design - shashank sn
 
@@ -29,7 +29,7 @@
 
 - url: https://shashanksn.xyz/first-officer/
 - markdown: https://shashanksn.xyz/first-officer.md
-- lastmod: 2026-12-15
+- lastmod: 2026-12-16
 - update cadence: monthly
 - summary: every pilot needs someone in the other seat. shashank sn tells founders the hard truth, works the everyday problems with them, and sits across from the decisions they would rather avoid, with public receipts for each.
 

@@ -3,9 +3,9 @@
 source: https://shashanksn.xyz/
 canonical: https://shashanksn.xyz/
 markdown: https://shashanksn.xyz/index.md
-last updated: 2026-12-15
+last updated: 2026-12-16
 
-> personal letter from shashank sn in chennai covering brand positioning, product design, ellora, say about us, and writing from the stupid corner.
+> personal letter from shashank sn in chennai covering brand positioning, product design, ellora, say about us, the first officer, and writing from the stupid corner.
 
 ## content
 

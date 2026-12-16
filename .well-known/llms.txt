@@ -8,7 +8,7 @@ https://shashanksn.xyz/
 
 ## public pages
 
-- [shashank sn - brand, design & product](https://shashanksn.xyz/) ([markdown](https://shashanksn.xyz/index.md)): personal letter from shashank sn in chennai covering brand positioning, product design, ellora, say about us, and writing from the stupid corner.
+- [shashank sn - brand, design & product](https://shashanksn.xyz/) ([markdown](https://shashanksn.xyz/index.md)): personal letter from shashank sn in chennai covering brand positioning, product design, ellora, say about us, the first officer, and writing from the stupid corner.
 - [websites, apps & product design - shashank sn](https://shashanksn.xyz/websites-and-apps/) ([markdown](https://shashanksn.xyz/websites-and-apps.md)): seven shipped products, websites, and interfaces across product design, brand, and engineering, including ellora, hold your voice, say about us, just nai, brandeey, and happy beginnings.
 - [the first officer: the person in the other seat - shashank sn](https://shashanksn.xyz/first-officer/) ([markdown](https://shashanksn.xyz/first-officer.md)): every pilot needs someone in the other seat. shashank sn tells founders the hard truth, works the everyday problems with them, and sits across from the decisions they would rather avoid, with public receipts for each.
 - [from the stupid corner - shashank sn](https://shashanksn.xyz/thoughts/) ([markdown](https://shashanksn.xyz/thoughts.md)): twelve long-form essays, case studies, and field notes on positioning, trust, product craft, and building honest brands.
