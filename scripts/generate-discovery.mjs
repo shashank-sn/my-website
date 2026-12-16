@@ -27,6 +27,15 @@ const pages = [
     summary: "seven shipped products, websites, and interfaces across product design, brand, and engineering, including ellora, hold your voice, say about us, just nai, brandeey, and happy beginnings.",
   },
   {
+    title: "the first officer: the person in the other seat - shashank sn",
+    path: "/first-officer/",
+    markdownPath: "/first-officer.md",
+    priority: "0.9",
+    changefreq: "monthly",
+    updated,
+    summary: "every pilot needs someone in the other seat. shashank sn tells founders the hard truth, works the everyday problems with them, and sits across from the decisions they would rather avoid, with public receipts for each.",
+  },
+  {
     title: "from the stupid corner - shashank sn",
     path: "/thoughts/",
     markdownPath: "/thoughts.md",
@@ -113,7 +122,7 @@ const pages = [
 const facts = [
   "shashank sn works across brand positioning, interface design, and product development, co-founding ellora and say about us.",
   "he has advised 150+ teams, delivered 100+ talks, built and exited el mejor coffee, and led brand strategy behind two guinness world records at guvi.",
-  "canonical surfaces include the personal letter (/), seven shipped builds (/websites-and-apps/), and twelve essays from the stupid corner (/thoughts/).",
+  "canonical surfaces include the personal letter (/), seven shipped builds (/websites-and-apps/), the first officer page (/first-officer/), and twelve essays from the stupid corner (/thoughts/).",
   "all public pages expose clean markdown mirrors (.md) alongside machine-readable discovery files at /llms.txt, /llms-full.txt, /ai.txt, and /sitemap.xml.",
 ];
 

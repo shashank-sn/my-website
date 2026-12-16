@@ -38,6 +38,7 @@ These are inferred from the code and copy, not written down anywhere else.
 | `/thoughts/` | `styles.css` + `essay.css` | Archive. Cards defined in `essay.css` |
 | `/thoughts/<slug>/` (12 essays) | `styles.css` + `essay.css` | See `thoughts/posts.json` for the list |
 | `/websites-and-apps/` | `styles.css` + `work.css` | 7 product cards |
+| `/first-officer/` | `styles.css` + `essay.css` + `first-officer.css` | Open rows plus generated sticker art ([section 15](#15-sticker-layer-first-officer-page)). Uses `first-officer.js` |
 | `404.html` | `styles.css` + small inline block | Centered 404 |
 
 Live pages **outside** the system, each with its own inline `<style>`: `/cbo/`, `/ghost` (`ghost.html`), `/opensource/`, `/holdyourvoice/`, `/brand-engine/`, `/newsletter-engine/` (and `/community/`), `/signal-engine/`. See [section 11](#11-live-pages-outside-the-system).
@@ -500,3 +501,17 @@ If this system gets tidied, the lowest-risk order is:
 7. Write the copy in lowercase and end calls to action with an arrow.
 8. Add the route to `scripts/build-cloudflare-assets.mjs` (`publicPaths`) so the markdown twin, sitemap and `llms.txt` pick it up. Add an `_headers` or `_redirects` entry only if needed.
 9. Check reduced motion, keyboard focus and the 480px width before shipping.
+
+---
+
+## 15. Sticker layer (first officer page)
+
+`/first-officer/` is the one page with a second, intentional palette: retro airline sticker art on top of the dark editorial base. The page itself stays `--bg` / Allo / lowercase.
+
+- Art lives in `first-officer/art/*.webp`: generated raster images (Seedream 5.5 via Monid), transparent PNG trimmed and saved as WebP at most 900px (hero 1600x800). Palette in the prompts: navy `#12335c`, orange `#f0892a`, cream `#f5eddc`, sky `#86b8d8`, mustard `#ecbb2e`, green `#62a642`. Regenerate rather than edit by hand, and keep prompts original (no copied brands).
+- Layout: no boxes or divider lines. Each section is an open `.fo-row` grid, text column left (max 640px), one or two stickers alone in the right column (`.fo-row-art`, sticky on desktop, above the heading under 860px). The page is wider than the letter (`.fo-page`, 1040px).
+- A sticker is `figure.fo-stk` with `--w` (width) and `--r` (resting rotation), holding one `img` with real alt text.
+- Hero: `.fo-scene` is a full-bleed rear cockpit view (2:1, 4:3 under 640px) with no vignette. A linear mask fades only the bottom, ending at 10% opacity so the panel stays faintly visible, plus a `--bg` wash. Motion: slow image drift (26s), a breathing glow on the sun (`.fo-sun`, 7s) and a faint light band crossing the windshield (`.fo-haze`, 14s). The boarding pass overlaps the scene's lower edge.
+- Interaction (`first-officer.js`): drag with mouse or touch, release to toss with momentum, it turns with horizontal motion. Keyboard: arrows move (Shift for 40px), `[` `]` turn, Escape or double-click sends it home. Position uses the `translate` and `rotate` properties.
+- Reduced motion: no entrance pop, no toss momentum, no tilt; dragging still works. Motion classes (`fo-anim`) are added by JS only when motion is allowed.
+- Footer uses the same `.footer-icons` set as the letter.

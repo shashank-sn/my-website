@@ -816,12 +816,6 @@ button.pen-mark {
   margin-top: clamp(48px, 7vw, 76px);
 }
 
-.closing-line {
-  margin: 0;
-  color: var(--ink);
-  font-size: 18px;
-}
-
 .signature-wrap {
   margin-top: 26px;
 }

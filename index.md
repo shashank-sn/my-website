@@ -119,7 +119,11 @@ seven years after an injury ended cricket and my first $15 hit paypal, twenty-fi
 
 [browse all 12 essays in the stupid corner →](https://shashanksn.xyz/thoughts/)
 
-if you’re building something honest and want someone sharp on brand, design, or product, just write to me.
+## the first officer
+
+running a business is a lot like flying a plane, and nobody does it alone. the person in the other seat tells you the hard truth and works the everyday problems with you. they also sit across from the decisions you’d rather avoid, even when that means playing the bad guy.
+
+it’s broader than brand or writing, and it only works if you trust me. so [the page earns that trust with receipts](https://shashanksn.xyz/first-officer/). see how i have your back.
 
 p.s. reply directly at [human@shashanksn.xyz](mailto:human@shashanksn.xyz?subject=collaborating%20together), catch me on [x](https://x.com/istupidpreneur), or see what i’m shipping on [github](https://github.com/shashank-sn).
 
