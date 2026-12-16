@@ -862,3 +862,7 @@
     font-size: 12px;
   }
 }
+
+/* floats inside boxed mode panels stay inside the padding */
+.fo-mode .stk-float { margin: 4px 0 10px 26px; }
+.fo-mode .stk-float-l { margin: 4px 26px 10px 0; }

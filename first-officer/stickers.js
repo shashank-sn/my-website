@@ -45,7 +45,7 @@
     g.textContent = '';
     const off = document.createElementNS(SVGNS, 'path');
     off.setAttribute('d', circlesPath(dim, r * 0.8));
-    off.setAttribute('opacity', '0.14');
+    off.setAttribute('opacity', '0.07');
     const on = document.createElementNS(SVGNS, 'path');
     on.setAttribute('d', circlesPath(lit, r));
     g.append(off, on);
