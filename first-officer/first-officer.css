@@ -368,7 +368,7 @@
 }
 
 .fo-pass-wrap .fo-stk.fo-pass {
-  width: min(var(--w), 88vw);
+  width: min(max(var(--w), 36vw), 900px, 88vw, 125vh);
   filter: drop-shadow(0 26px 30px rgba(0, 0, 0, 0.6));
 }
 
