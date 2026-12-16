@@ -529,23 +529,6 @@ button {
   transform: rotate(-8deg) scale(1.12);
 }
 
-.sec-plane {
-  display: grid;
-  place-items: center;
-  color: var(--accent-amber);
-}
-
-.sec-plane svg {
-  display: block;
-  width: 30px;
-  height: 15px;
-  transition: transform 420ms var(--ease-spring);
-}
-
-.prose-block:hover .sec-plane svg {
-  transform: translate(3px, -3px) rotate(-6deg);
-}
-
 .prose-block p {
   margin: 0;
   color: var(--ink-soft);

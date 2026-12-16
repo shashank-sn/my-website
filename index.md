@@ -125,8 +125,6 @@ running a business is a lot like flying a plane, and nobody does it alone. the p
 
 it’s broader than brand or writing, and it only works if you trust me. so [the page earns that trust with receipts](https://shashanksn.xyz/first-officer/). see how i have your back.
 
-if you’re building something honest and want someone sharp on brand, design, or product, just write to me.
-
 p.s. reply directly at [human@shashanksn.xyz](mailto:human@shashanksn.xyz?subject=collaborating%20together), catch me on [x](https://x.com/istupidpreneur), or see what i’m shipping on [github](https://github.com/shashank-sn).
 
 say something obvious. then build it.
