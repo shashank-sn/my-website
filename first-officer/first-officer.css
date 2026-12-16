@@ -250,3 +250,18 @@
   .essay-body .fo-stats { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .fo-hint { font-size: 13px; }
 }
+
+/* two-line title with the wings badge beside it */
+.fo-title-row {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 4vw, 48px);
+}
+
+.fo-title span { display: block; }
+
+.fo-title-row .fo-wings {
+  flex: none;
+  width: clamp(130px, 24vw, 260px);
+  margin-top: 0.4em;
+}
