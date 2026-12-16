@@ -273,12 +273,6 @@
   letter-spacing: -0.025em;
 }
 
-.fo-mark {
-  background: linear-gradient(transparent 60%, color-mix(in srgb, var(--accent-amber) 42%, transparent) 60% 92%, transparent 92%);
-  padding: 0 0.12em;
-  margin: 0 -0.12em;
-}
-
 .fo-mode {
   --mc: var(--stk-orange);
   margin-top: clamp(40px, 6vw, 64px);
@@ -291,7 +285,14 @@
 .fo-m1 { --mc: var(--stk-orange); }
 .fo-m2 { --mc: var(--stk-sky); }
 .fo-m3 { --mc: var(--stk-mustard); }
-.fo-no { --mc: var(--accent-coral); }
+.fo-mode.fo-no {
+  --mc: var(--accent-coral);
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  margin-top: clamp(52px, 7.4vw, 84px);
+}
 
 .essay-body .fo-mode-head {
   display: flex;
@@ -522,8 +523,8 @@
 }
 
 @media (min-width: 1000px) {
-  .stk-float { margin-right: -68px; }
-  .stk-float-l { margin-left: -68px; }
+  .fo-sect .stk-float, .fo-no .stk-float { margin-right: -68px; }
+  .fo-sect .stk-float-l, .fo-no .stk-float-l { margin-left: -68px; }
 }
 
 .stk {
@@ -588,6 +589,19 @@
   .stk[data-curl]:hover { --curl: 22px; }
 }
 
+.stk.is-peeling {
+  cursor: grabbing;
+  --peel: 0;
+  filter:
+    drop-shadow(1.5px 0 0 var(--stk-cream))
+    drop-shadow(-1.5px 0 0 var(--stk-cream))
+    drop-shadow(0 1.5px 0 var(--stk-cream))
+    drop-shadow(0 -1.5px 0 var(--stk-cream))
+    drop-shadow(0 calc(4px + var(--peel) * 14px) calc(5px + var(--peel) * 10px) rgba(0, 0, 0, calc(0.5 + var(--peel) * 0.1)));
+}
+
+.stk-body { will-change: transform; }
+
 .stk.is-lifted {
   cursor: grabbing;
   scale: 1.07;
@@ -607,6 +621,12 @@
 @media (prefers-reduced-motion: no-preference) {
   .stk {
     transition: scale 260ms var(--ease-spring), filter 220ms ease, --curl 260ms var(--ease-spring);
+  }
+  .stk.is-unpeeling .stk-body {
+    transition: transform 360ms var(--ease-spring);
+  }
+  .stk.is-unpeeling {
+    transition: --curl 300ms var(--ease-spring), filter 300ms ease;
   }
   .stk.is-settling {
     transition: rotate 280ms var(--ease-spring), scale 260ms var(--ease-spring), filter 220ms ease, --curl 260ms var(--ease-spring);

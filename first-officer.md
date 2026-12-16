@@ -95,16 +95,8 @@ tell me what you’re flying and where it’s bumpy. if i’m the right person f
 
 [reach out: human@shashanksn.xyz →](mailto:human@shashanksn.xyz?subject=first%20officer)
 
-## peel one off
-
-everything on this page that looks like a sticker is one. drag it, stack it, turn it with the scroll wheel or the [ and ] keys. arrow keys move whichever one has focus.
-
-put them all back
-
 [← start with the hard truth the day a client fired me for saying yes to everything](https://shashanksn.xyz/thoughts/fired-for-agreeing/)
 [then the numbers → proof over ad spend: how guvi won two guinness world records](https://shashanksn.xyz/thoughts/proof-over-ad-spend/)
-
-p.s. building something honest? write directly at [human@shashanksn.xyz](mailto:human@shashanksn.xyz?subject=first%20officer) or return to [the letter](https://shashanksn.xyz/).
 
 say something obvious. then build it.
 

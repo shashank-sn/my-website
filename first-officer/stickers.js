@@ -101,6 +101,29 @@
   function loop() {
     if (!drag) return;
     const { el, s } = drag;
+    if (drag.peeling) {
+      const dx = drag.cx - drag.sx;
+      const dy = drag.cy - drag.sy;
+      const dist = Math.hypot(dx, dy);
+      const p = clamp(dist / PEEL, 0, 1);
+      peelTo(drag, p);
+      if (p >= 1) {
+        drag.peeling = false;
+        el.classList.remove('is-peeling');
+        el.classList.add('is-lifted');
+        el.style.setProperty('--peel', '0');
+        el.firstElementChild.style.transform = '';
+        drag.sx = drag.cx; drag.sy = drag.cy; drag.ox = s.x; drag.oy = s.y;
+        drag.lx = drag.cx; drag.scroll0 = window.scrollY;
+        if (navigator.vibrate) { try { navigator.vibrate(8); } catch (_) {} }
+      } else {
+        s.x = drag.ox + dx * 0.12;
+        s.y = drag.oy + dy * 0.12;
+        apply(el);
+        raf = requestAnimationFrame(loop);
+        return;
+      }
+    }
     const edge = 64;
     let sc = 0;
     if (drag.cy > window.innerHeight - edge) sc = Math.ceil((drag.cy - (window.innerHeight - edge)) / 4);
@@ -116,6 +139,23 @@
     raf = requestAnimationFrame(loop);
   }
 
+  const PEEL = 64;
+
+  function peelTo(d, p) {
+    const el = d.el;
+    el.style.setProperty('--peel', p.toFixed(3));
+    if (el.hasAttribute('data-curl')) el.style.setProperty('--curl', (p * 46).toFixed(1) + 'px');
+    const vx = d.gx - d.ax;
+    const vy = d.gy - d.ay;
+    let axx = vy, axy = -vx;
+    const len = Math.hypot(axx, axy) || 1;
+    axx /= len; axy /= len;
+    let ang = p * 42;
+    const probe = new DOMMatrix().rotateAxisAngle(axx, axy, 0, ang).transformPoint({ x: vx, y: vy, z: 0 });
+    if (probe.z < 0) ang = -ang;
+    el.firstElementChild.style.transform = `perspective(620px) rotate3d(${axx.toFixed(3)}, ${axy.toFixed(3)}, 0, ${ang.toFixed(1)}deg)`;
+  }
+
   function onDown(e) {
     if (e.pointerType === 'mouse' && e.button !== 0) return;
     const el = e.currentTarget;
@@ -125,8 +165,18 @@
       el, s, id: e.pointerId, sx: e.clientX, sy: e.clientY, ox: s.x, oy: s.y,
       lx: e.clientX, cx: e.clientX, cy: e.clientY, scroll0: window.scrollY,
     };
-    el.classList.remove('is-returning', 'is-settling');
-    el.classList.add('is-lifted');
+    el.classList.remove('is-returning', 'is-settling', 'is-unpeeling');
+    const rect = el.getBoundingClientRect();
+    const nx = clamp((e.clientX - rect.left) / rect.width, 0, 1);
+    const ny = clamp((e.clientY - rect.top) / rect.height, 0, 1);
+    /* grab point pushed toward the nearest corner, anchor on the far side */
+    const gx = nx < 0.5 ? 0 : 1;
+    const gy = ny < 0.5 ? 0 : 1;
+    drag.peeling = true;
+    drag.gx = gx * rect.width; drag.gy = gy * rect.height;
+    drag.ax = (1 - gx) * rect.width; drag.ay = (1 - gy) * rect.height;
+    el.firstElementChild.style.transformOrigin = `${drag.ax}px ${drag.ay}px`;
+    el.classList.add('is-peeling');
     el.style.zIndex = String(++z);
     e.preventDefault();
     cancelAnimationFrame(raf);
@@ -142,11 +192,24 @@
   function onUp(e) {
     if (!drag || e.pointerId !== drag.id) return;
     const { el, s } = drag;
+    const d0 = drag;
     drag = null;
     cancelAnimationFrame(raf);
     s.tilt = 0;
+    if (d0.peeling) {
+      el.classList.add('is-unpeeling');
+      el.classList.remove('is-peeling');
+      el.style.setProperty('--peel', '0');
+      el.style.removeProperty('--curl');
+      el.firstElementChild.style.transform = '';
+      window.setTimeout(() => el.classList.remove('is-unpeeling'), 420);
+      s.x = d0.ox; s.y = d0.oy;
+      apply(el);
+      return;
+    }
     settle(el);
     el.classList.remove('is-lifted');
+    el.style.removeProperty('--curl');
     apply(el);
   }
 
