@@ -8,9 +8,9 @@
   <link rel="icon" type="image/png" href="../favicon.png" />
   <link rel="canonical" href="https://shashanksn.xyz/first-officer/" />
   <link rel="alternate" type="text/markdown" href="https://shashanksn.xyz/first-officer.md" />
-  <meta name="description" content="running a business is like flying a plane. i&rsquo;m the person in the other seat: the one who tells you the hard truth, helps with the everyday turbulence, and steps in when you can&rsquo;t. here&rsquo;s the proof, so trust is earned." />
+  <meta name="description" content="every pilot needs someone in the other seat. i tell you the hard truth, work the everyday problems with you, and sit across from the decisions you&rsquo;d rather avoid. you can trust me because i have your back." />
   <meta property="og:title" content="the first officer: the person in the other seat - shashank sn" />
-  <meta property="og:description" content="running a business is like flying a plane. i&rsquo;m the person in the other seat: the one who tells you the hard truth, helps with the everyday turbulence, and steps in when you can&rsquo;t. here&rsquo;s the proof, so trust is earned." />
+  <meta property="og:description" content="every pilot needs someone in the other seat. i tell you the hard truth, work the everyday problems with you, and sit across from the decisions you&rsquo;d rather avoid. you can trust me because i have your back." />
   <meta property="og:url" content="https://shashanksn.xyz/first-officer/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="shashank sn" />
@@ -18,14 +18,23 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@istupidpreneur" />
   <meta name="twitter:title" content="the first officer: the person in the other seat - shashank sn" />
-  <meta name="twitter:description" content="running a business is like flying a plane. i&rsquo;m the person in the other seat: the one who tells you the hard truth, helps with the everyday turbulence, and steps in when you can&rsquo;t. here&rsquo;s the proof, so trust is earned." />
+  <meta name="twitter:description" content="every pilot needs someone in the other seat. i tell you the hard truth, work the everyday problems with you, and sit across from the decisions you&rsquo;d rather avoid. you can trust me because i have your back." />
   <meta name="twitter:image" content="https://shashanksn.xyz/thumbnail.png" />
   <link rel="preload" href="../fonts/AlloVariable.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../styles.css?v=8" />
   <link rel="stylesheet" href="../thoughts/essay.css?v=5" />
+  <link rel="stylesheet" href="first-officer.css?v=1" />
 </head>
 <body>
+  <svg class="fo-sprites" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="fo-jet" viewBox="-24 -9 40 18">
+        <path fill="currentColor" d="M14 0C14 -2 10 -3 4 -3L-10 -3L-14 -8L-17 -8L-14 -3L-18 -3L-21 -6L-23 -6L-21 0L-23 6L-21 6L-18 3L-14 3L-17 8L-14 8L-10 3L4 3C10 3 14 2 14 0Z" />
+      </symbol>
+    </defs>
+  </svg>
   <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress-bar" id="scrollProgress"></span></div>
+  <div class="fo-fly" id="foFly" aria-hidden="true"><svg viewBox="-24 -9 40 18"><use href="#fo-jet" /></svg></div>
   <a class="skip-link" href="#main">skip to page</a>
 
   <header class="topbar">
@@ -56,74 +65,159 @@
     </div>
   </header>
 
-    <main id="main" class="sheet" tabindex="-1">
+      <main id="main" class="sheet" tabindex="-1">
     <article class="letter">
       <a class="essay-nav" href="../">&larr; back to the letter</a>
 
-      <div class="essay-kicker">
-        <span>first officer</span>
-        <span class="sep">&middot;</span>
-        <span>a different way to work together</span>
-      </div>
+      <header class="fo-hero" id="foHero">
+        <svg class="fo-sky" viewBox="0 0 640 300" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+          <line class="fo-grid-line" x1="0" y1="70" x2="640" y2="70" />
+          <line class="fo-grid-line" x1="0" y1="130" x2="640" y2="130" />
+          <line class="fo-grid-line" x1="0" y1="190" x2="640" y2="190" />
+          <g transform="translate(110 92)"><g class="fo-cloud fo-cloud-a">
+            <ellipse cx="0" cy="0" rx="54" ry="11" />
+            <ellipse cx="-24" cy="-9" rx="24" ry="10" />
+            <ellipse cx="16" cy="-11" rx="28" ry="12" />
+          </g></g>
+          <g transform="translate(500 150)"><g class="fo-cloud fo-cloud-b">
+            <ellipse cx="0" cy="0" rx="62" ry="12" />
+            <ellipse cx="-28" cy="-9" rx="26" ry="11" />
+            <ellipse cx="20" cy="-12" rx="32" ry="13" />
+          </g></g>
+          <g transform="translate(330 28)"><g class="fo-cloud fo-cloud-c">
+            <ellipse cx="0" cy="0" rx="40" ry="8" />
+            <ellipse cx="-16" cy="-6" rx="18" ry="7" />
+            <ellipse cx="12" cy="-7" rx="20" ry="8" />
+          </g></g>
+          <path id="foPath" class="fo-route" d="M -10 150 C 70 150, 120 105, 200 98 C 280 91, 330 52, 292 34 C 258 20, 228 58, 276 80 C 350 108, 470 62, 590 34" />
+          <path id="foTrail" class="fo-trail" d="M -10 150 C 70 150, 120 105, 200 98 C 280 91, 330 52, 292 34 C 258 20, 228 58, 276 80 C 350 108, 470 62, 590 34" />
+          <g id="foPlane" transform="translate(590 34) rotate(-12)">
+            <g class="fo-bob">
+              <g transform="scale(1.25)">
+                <use class="fo-jet" href="#fo-jet" x="-24" y="-9" width="40" height="18" />
+              </g>
+            </g>
+          </g>
+        </svg>
 
-      <h1 class="essay-title">every pilot needs someone in the other seat.</h1>
-      <p class="essay-dek">i&rsquo;m not a brand specialist you brief or a writer you hand tickets to. i&rsquo;m the person next to you: i tell you the hard truth, help with the everyday turbulence, and fly when you can&rsquo;t.</p>
+        <div class="fo-hero-top">
+          <div class="fo-kicker">
+            <span>first officer</span>
+            <span class="sep">&middot;</span>
+            <span>the other seat</span>
+          </div>
+        </div>
+
+        <div class="fo-hero-text">
+          <h1 class="fo-title" id="foTitle">first officer</h1>
+        </div>
+
+        <ul class="fo-strip">
+          <li><span class="fo-k">captain</span> <span class="fo-v">you</span></li>
+          <li><span class="fo-k">first officer</span> <span class="fo-v">shashank sn</span></li>
+          <li><span class="fo-k">cleared for</span> <span class="fo-v is-amber">the hard calls</span></li>
+        </ul>
+      </header>
+
+      <p class="fo-tagline">every pilot needs someone in the other seat.</p>
+      <p class="fo-dek">you&rsquo;re flying the company. i&rsquo;m the one in the other seat. i tell you the hard truth, work the everyday problems with you, and sit across from the decisions you&rsquo;d rather avoid. you can trust me because i have your back.</p>
 
       <div class="essay-body">
-        <p class="lead">running a business is a lot like piloting a plane. you&rsquo;re watching the instruments, talking to the tower, and deciding whether to climb or divert, all while the passengers want to know why it&rsquo;s bumpy.</p>
-        <p>nobody flies that alone. the captain has a first officer: the one person in the cockpit who is cleared to say &ldquo;i don&rsquo;t think that&rsquo;s right,&rdquo; who helps run the flight hour after hour, and who takes the controls when the captain can&rsquo;t.</p>
+        <p class="lead">running a business is a lot like flying a plane. your team watches the instruments, the market brings weather you didn&rsquo;t order, and customers ask why it&rsquo;s bumpy. nobody does it alone. the captain has a first officer: the one person cleared to say &ldquo;i don&rsquo;t think that&rsquo;s right,&rdquo; who works the flight with you hour after hour, and who steps in when the call gets hard.</p>
 
-        <blockquote class="essay-quote">i&rsquo;m that person for founders. the one you trust completely, because i have your back.</blockquote>
+        <blockquote class="essay-quote">i&rsquo;m that person. i have your back. the rest of this page is me proving it.</blockquote>
 
-        <p>that sentence is cheap, and anyone can type it. so this page doesn&rsquo;t ask you to believe it. every claim below points at something you can open and check.</p>
+        <p>that line is cheap. anyone can type it. so this page doesn&rsquo;t ask for your trust. it tries to earn it. every claim below links to something you can open and check.</p>
 
-        <h2>why &ldquo;brand&rdquo; is the wrong word for this</h2>
-        <p>a brand specialist is hired for an output: a positioning doc, a site, a campaign. a writer is hired for words. both are real work, and i do them. but a company doesn&rsquo;t stall because it&rsquo;s missing a deliverable. it stalls because nobody close enough to see the whole picture is willing and able to say what&rsquo;s actually happening, then stay in the room while you fix it.</p>
-        <p>founders usually call me in when the product works, buyers still stall, and a heavy agency sounds exhausting. what they need is the seat, not the file.</p>
-        <p>i learned that the expensive way. a client replaced us after four months, even though we hit every deadline. the calm voice note said it better than i can: <em>&ldquo;it feels like you&rsquo;re just doing what we ask, not telling us what we need.&rdquo;</em> <a class="pen-link p-amber" href="../thoughts/fired-for-agreeing/">read the whole story &rarr;</a></p>
+        <h2>i&rsquo;m not your brand person</h2>
+        <p>a brand specialist ships a positioning doc. a writer ships words. i do both, and that&rsquo;s the smallest part of this. companies don&rsquo;t stall because a deliverable is missing. they stall because nobody close enough to see the whole thing will say what&rsquo;s actually happening, then stay in the room while you deal with it.</p>
+        <p>founders usually call me when the product works, buyers still stall, and a heavy agency sounds exhausting. the fix is a person in the room. they need the seat.</p>
+        <p>i learned this by <a class="pen-link p-amber" href="../thoughts/fired-for-agreeing/">getting fired for the opposite</a>. four months into a retainer we hit every deadline, and a calm voice note ended it: &ldquo;it feels like you&rsquo;re just doing what we ask, not telling us what we need.&rdquo;</p>
 
-        <h2>one: i tell you the hard truth</h2>
-        <p>the first job of a first officer is the one that makes the cockpit briefly uncomfortable. i call a weak premise out loud in the first meeting, before polite agreement hardens into four months of drift.</p>
-        <p>after that voice note, every engagement i take runs on three commitments, which i wrote down in public so you can hold me to them:</p>
-        <ul>
-          <li>call weak premises out loud in meeting one.</li>
-          <li>anchor disagreement in buyer friction and revenue risk, never in taste.</li>
-          <li>guard your market outcome even when the truth makes today&rsquo;s call tense.</li>
-        </ul>
-        <p>the truth also has to apply to me. when i sold a profitable business too early, i called my fear wisdom for a while, and then i wrote it up under my own name. <a class="pen-link p-coral" href="../thoughts/el-mejor-coffee/">i sold a profitable business out of fear, then dressed it up as strategy &rarr;</a></p>
-        <p>and some truths are plain observation: <a class="pen-link p-sky" href="../thoughts/five-second-tax/">confusing homepages leak buyers for months without a single objection</a>, so somebody has to read yours the way a stranger would.</p>
+        <section class="fo-mode fo-reveal" aria-labelledby="fo-m1">
+          <div class="fo-mode-head">
+            <div class="fo-dial" aria-hidden="true">
+              <svg viewBox="0 0 72 72" focusable="false">
+                <path class="d-ring" d="M14 50 A22 22 0 0 1 58 50" />
+                <path class="d-hot" d="M14 50 A22 22 0 0 1 58 50" pathLength="100" stroke-dasharray="26 100" stroke-dashoffset="-74" />
+                <line class="d-needle" x1="36" y1="50" x2="36" y2="29" />
+                <circle class="d-hub" cx="36" cy="50" r="4.4" />
+              </svg>
+            </div>
+            <div>
+              <span class="fo-mode-meta">01</span>
+              <h2 id="fo-m1">i tell you the hard truth</h2>
+            </div>
+          </div>
+          <p>the first job of a first officer is the one that makes the cockpit briefly uncomfortable. i call a weak premise out loud in the first meeting, before polite agreement hardens into four months of drift. after that voice note, every engagement runs on three commitments, written down in public so you can hold me to them:</p>
+          <ul>
+            <li>call weak premises out loud in meeting one.</li>
+            <li>anchor disagreement in buyer friction and revenue risk, never in taste.</li>
+            <li>guard your market outcome even when the truth makes today&rsquo;s call tense.</li>
+          </ul>
+          <p>the truth has to apply to me too. <a class="pen-link p-coral" href="../thoughts/el-mejor-coffee/">i sold a profitable business out of fear</a>, called it wisdom for a while, then wrote it up under my own name.</p>
+          <p>and some truths are plain observation: <a class="pen-link p-sky" href="../thoughts/five-second-tax/">confusing homepages leak buyers</a> for months without a single objection. somebody has to read yours like a stranger would.</p>
+        </section>
 
-        <h2>two: i help with the everyday challenges</h2>
-        <p>most of flying is routine, and most of a company is too. the work that earns trust is dull on purpose. from my own list of field notes: <em>&ldquo;trust accumulates inside dull routines: returning calls promptly, surfacing risks before clients ask, and owning errors fast.&rdquo;</em> <a class="pen-link p-mint" href="../thoughts/twenty-five-lessons/">twenty-five honest lessons &rarr;</a></p>
-        <p>it also means working at the speed of the problem. at happy beginnings we stopped waiting on formal print samples and started cutting paper mockups with scissors while watching cricket. feedback arrived over whatsapp in about two hours instead of two weeks, and mockup waste shrank close to zero. <a class="pen-link p-gold" href="../thoughts/scissors-over-ego/">we stopped burning cash on fake luxury &rarr;</a></p>
-        <p>i&rsquo;ve also been the one inside, not the consultant outside. i spent nine months as head of brand at guvi. on the second guinness world record run, the numbers came out like this:</p>
-        <div class="essay-stats">
-          <div class="stat-cell"><strong>350K+</strong><span>registrations on the second record run</span></div>
-          <div class="stat-cell"><strong>40K+</strong><span>eligible learners cleared the benchmark</span></div>
-          <div class="stat-cell"><strong>50M+</strong><span>organic impressions</span></div>
+        <section class="fo-mode fo-reveal" aria-labelledby="fo-m2">
+          <div class="fo-mode-head">
+            <div class="fo-dial" aria-hidden="true">
+              <svg viewBox="0 0 72 72" focusable="false">
+                <path class="d-branch" d="M30 52 C44 52 44 62 62 62" />
+                <path class="d-chosen" d="M10 52 L30 52 C44 52 44 22 62 22" pathLength="1" />
+                <circle class="d-node" cx="30" cy="52" r="4" />
+                <circle class="d-goal" cx="62" cy="22" r="5" />
+              </svg>
+            </div>
+            <div>
+              <span class="fo-mode-meta">02</span>
+              <h2 id="fo-m2">i work the everyday problems with you</h2>
+            </div>
+          </div>
+          <p>most of flying is routine, and most of a company is too. the work that earns trust is dull on purpose. from my <a class="pen-link p-mint" href="../thoughts/twenty-five-lessons/">own field notes</a>, &ldquo;trust accumulates inside dull routines,&rdquo; like returning calls promptly, surfacing risks before clients ask, and owning errors fast.</p>
+          <p>it also means moving at the speed of the problem. at happy beginnings we stopped waiting on formal print samples and started <a class="pen-link p-gold" href="../thoughts/scissors-over-ego/">cutting paper mockups while watching cricket</a>. feedback came back over whatsapp in about two hours instead of two weeks, and mockup waste shrank close to zero.</p>
+          <p>i&rsquo;ve also been inside, not outside. i spent nine months as head of brand at guvi. on <a class="pen-link p-amber" href="../thoughts/proof-over-ad-spend/">the second guinness world record run</a>, the numbers came out like this:</p>
+          <div class="essay-stats fo-reveal">
+            <div class="stat-cell"><strong data-count="350" data-suffix="K+">350K+</strong><span>registrations</span></div>
+            <div class="stat-cell"><strong data-count="40" data-suffix="K+">40K+</strong><span>eligible learners cleared the benchmark</span></div>
+            <div class="stat-cell"><strong data-count="50" data-suffix="M+">50M+</strong><span>organic impressions</span></div>
+          </div>
+        </section>
+
+        <section class="fo-mode fo-reveal" aria-labelledby="fo-m3">
+          <div class="fo-mode-head">
+            <div class="fo-dial" aria-hidden="true">
+              <svg viewBox="0 0 72 72" focusable="false">
+                <rect class="d-seat-you" x="12" y="14" width="18" height="30" rx="7" />
+                <rect class="d-seat-you" x="10" y="42" width="22" height="11" rx="5" />
+                <g class="d-seat-me">
+                  <rect x="42" y="14" width="18" height="30" rx="7" />
+                  <rect x="40" y="42" width="22" height="11" rx="5" />
+                </g>
+                <line class="d-link" x1="14" y1="62" x2="58" y2="62" />
+              </svg>
+            </div>
+            <div>
+              <span class="fo-mode-meta">03</span>
+              <h2 id="fo-m3">i take the hard decisions with you, and i&rsquo;ll be the bad guy</h2>
+            </div>
+          </div>
+          <p>every company has two or three decisions it keeps circling. the kind that get postponed, softened, or argued to death in a room where everyone has a reason to stay polite.</p>
+          <p>those are the ones i want. i advise, i push, and when somebody has to say the thing nobody wants to say, i&rsquo;ll be the bad guy so you don&rsquo;t have to be. the goal is the best result for the business, not the most comfortable meeting.</p>
+          <p>three months after one engagement, i asked the founder where the team kept the strategy deck. &ldquo;i don&rsquo;t know,&rdquo; he laughed. &ldquo;maybe somewhere in google drive?&rdquo; the work had still succeeded. they hadn&rsquo;t hired a document. they bought <a class="pen-link p-sky" href="../thoughts/the-product-is-the-possibility/">having one calm strategist in the room</a> backing them while making an uncomfortable call.</p>
+        </section>
+
+        <h2 class="fo-reveal">what i say no to</h2>
+        <p class="fo-reveal">trust also comes from what i won&rsquo;t do. when i went independent, i turned away well-paid work that had nothing to do with this seat, including standalone logo refreshes, monthly social media management, and quick brochure builds. if something isn&rsquo;t what the business needs, i&rsquo;ll tell you, even when yes would be easier for both of us. this isn&rsquo;t for you if you want someone who agrees quickly. ai tools already reply &ldquo;sure, updated&rdquo; before lunch.</p>
+
+        <h2 class="fo-reveal">check me, don&rsquo;t just believe me</h2>
+        <p class="fo-reveal">everything above is public. read the <a class="pen-link p-amber" href="../thoughts/">twelve essays</a>, including the ones where i was wrong. open the <a class="pen-link p-sky" href="../websites-and-apps/">seven products and sites</a> i&rsquo;ve designed or co-built, like <a class="pen-link p-mint" href="https://getellora.com" target="_blank" rel="noopener">ellora</a> and <a class="pen-link p-gold" href="https://sayabout.us" target="_blank" rel="noopener">say about us</a>. weigh the track record: thirteen ventures co-founded, a coffee brand built and sold, 100+ talks and 150+ teams advised.</p>
+
+        <div class="fo-cta fo-reveal">
+          <svg class="fo-cta-plane" viewBox="-24 -9 40 18" aria-hidden="true" focusable="false"><use href="#fo-jet" /></svg>
+          <p>if that&rsquo;s the seat you&rsquo;ve been missing, tell me what you&rsquo;re flying and where it&rsquo;s bumpy. we&rsquo;ll find out fast whether i&rsquo;m the right person for the other seat, and if i&rsquo;m not, i&rsquo;ll say so.</p>
+          <p><a class="pen-link p-coral" href="mailto:human@shashanksn.xyz?subject=first%20officer">reach out: human@shashanksn.xyz &rarr;</a></p>
         </div>
-        <p>the full account, including why we skipped superficial billboards, is public: <a class="pen-link p-amber" href="../thoughts/proof-over-ad-spend/">proof over ad spend &rarr;</a></p>
-
-        <h2>three: i step in when you&rsquo;re unavailable</h2>
-        <p>this is the part of the seat that only matters if you trust the person in it. a first officer doesn&rsquo;t wait for permission on every dial, and doesn&rsquo;t grab the stick for no reason either.</p>
-        <p>three months after one engagement, i asked the founder where the team kept the strategy deck. &ldquo;i don&rsquo;t know,&rdquo; he laughed. &ldquo;maybe somewhere in google drive?&rdquo; the work had still succeeded. they hadn&rsquo;t hired a document. they bought having one calm strategist in the room backing them while making an uncomfortable call. <a class="pen-link p-sky" href="../thoughts/the-product-is-the-possibility/">the product is the possibility &rarr;</a></p>
-        <p>when you&rsquo;re in another meeting, on a plane, or just done for the day, i carry the thread: i know what we agreed, why we agreed it, and what you&rsquo;d say. the decisions that are easy to undo, i make with you in mind. the ones that aren&rsquo;t wait until you&rsquo;re back.</p>
-
-        <h2>what i say no to</h2>
-        <p>trust also comes from what i won&rsquo;t do. when i went independent, i turned away well-paid work that had nothing to do with the seat i&rsquo;m describing: standalone logo refreshes, monthly social media management, quick brochure builds. you&rsquo;ll get the same discipline. if something isn&rsquo;t what the business needs, i&rsquo;ll tell you, even when saying yes would be easier on both of us.</p>
-        <p>this isn&rsquo;t for you if you want someone who agrees quickly. ai tools already reply &ldquo;sure, updated&rdquo; before lunch.</p>
-
-        <h2>how to check me, not just believe me</h2>
-        <p>everything above is public, and so is the rest. before we talk, you can:</p>
-        <ul>
-          <li>read the <a class="pen-link p-amber" href="../thoughts/">twelve essays</a>, including the ones where i was wrong.</li>
-          <li>open the <a class="pen-link p-sky" href="../websites-and-apps/">seven products and sites</a> i&rsquo;ve designed or co-built, like <a class="pen-link p-mint" href="https://getellora.com" target="_blank" rel="noopener">ellora</a> and <a class="pen-link p-gold" href="https://sayabout.us" target="_blank" rel="noopener">say about us</a>.</li>
-          <li>weigh the track record on the letter: thirteen ventures co-founded, a coffee brand built and sold, 100+ talks and 150+ teams advised.</li>
-        </ul>
-
-        <h2>if that&rsquo;s the seat you&rsquo;ve been missing</h2>
-        <p>tell me what you&rsquo;re flying and where it&rsquo;s bumpy. we&rsquo;ll find out fast whether i&rsquo;m the right person for the other seat, and if i&rsquo;m not, i&rsquo;ll say so.</p>
-        <p><a class="pen-link p-coral" href="mailto:human@shashanksn.xyz?subject=first%20officer">reach out: human@shashanksn.xyz &rarr;</a></p>
       </div>
 
       <nav class="essay-pager" aria-label="receipts to read first">
@@ -157,5 +251,6 @@
   </main>
 
   <script src="../scroll-progress.js?v=1"></script>
+  <script src="first-officer.js?v=1"></script>
 </body>
 </html>

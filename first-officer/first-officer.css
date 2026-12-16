@@ -1,0 +1,517 @@
+/* /first-officer/ page layer. Loaded after styles.css and essay.css.
+   Uses the shared tokens only. Every animation is gated behind the
+   .fo-anim class, which first-officer.js adds only when the visitor has
+   not asked for reduced motion, so the default state is the finished,
+   static page. */
+
+.fo-sprites {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+/* ---------- hero: a small sky with a flight path ---------- */
+
+.fo-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  margin-top: 8px;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  overflow: hidden;
+  background:
+    radial-gradient(90% 120% at 88% 0%, color-mix(in srgb, var(--accent-amber) 15%, transparent), transparent 62%),
+    linear-gradient(180deg, #161616, var(--surface));
+}
+
+.fo-sky {
+  grid-area: 1 / 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 640 / 300;
+}
+
+.fo-grid-line {
+  stroke: rgba(255, 255, 255, 0.07);
+  stroke-width: 1;
+  stroke-dasharray: 2 7;
+}
+
+.fo-route {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.2);
+  stroke-width: 1.4;
+  stroke-dasharray: 3 7;
+  stroke-linecap: round;
+}
+
+.fo-trail {
+  fill: none;
+  stroke: var(--accent-amber);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.fo-jet {
+  fill: var(--ink);
+}
+
+.fo-cloud {
+  fill: #ffffff;
+  fill-opacity: 0.05;
+}
+
+.fo-hero-top {
+  grid-area: 1 / 1;
+  align-self: start;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: clamp(14px, 3vw, 22px) clamp(16px, 3.4vw, 26px) 0;
+  z-index: 1;
+}
+
+.fo-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  font-size: 13.5px;
+  font-weight: 560;
+  letter-spacing: 0.01em;
+  color: var(--accent-amber);
+}
+
+.fo-kicker .sep {
+  color: var(--muted);
+}
+
+.fo-replay {
+  position: absolute;
+  right: clamp(14px, 3vw, 22px);
+  bottom: clamp(14px, 3vw, 24px);
+  flex: none;
+  appearance: none;
+  border: 1px solid var(--border);
+  background: rgba(17, 17, 17, 0.6);
+  color: var(--muted);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 540;
+  padding: 5px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  display: none;
+  transition: color 160ms ease, border-color 160ms ease, transform 240ms var(--ease-spring);
+}
+
+.fo-anim .fo-replay {
+  display: inline-block;
+}
+
+.fo-replay:hover {
+  color: var(--accent-amber);
+  border-color: rgba(255, 255, 255, 0.2);
+  transform: translateY(-1px);
+}
+
+.fo-hero-text {
+  position: relative;
+  grid-area: 1 / 1;
+  align-self: end;
+  padding: 0 clamp(16px, 3.4vw, 26px) clamp(14px, 3vw, 24px);
+  z-index: 1;
+}
+
+.fo-title {
+  margin: 0;
+  font-size: clamp(44px, 11vw, 88px);
+  line-height: 0.98;
+  font-weight: 660;
+  letter-spacing: -0.035em;
+  font-variation-settings: "ROND" 55, "opsz" 32;
+  color: var(--ink);
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55);
+}
+
+.fo-letter {
+  display: inline-block;
+}
+
+.fo-strip {
+  grid-area: 2 / 1;
+  list-style: none;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  padding: 14px clamp(16px, 3.4vw, 26px);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.fo-k {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 560;
+  letter-spacing: 0.01em;
+  color: var(--muted);
+}
+
+.fo-v {
+  display: block;
+  margin: 2px 0 0;
+  font-size: 15px;
+  line-height: 1.3;
+  font-weight: 600;
+  color: var(--ink);
+  font-variation-settings: "ROND" 45, "opsz" 16;
+}
+
+.fo-v.is-amber {
+  color: var(--accent-amber);
+}
+
+.fo-tagline {
+  margin: 30px 0 0;
+  font-size: clamp(24px, 3.2vw, 32px);
+  line-height: 1.18;
+  font-weight: 640;
+  letter-spacing: -0.022em;
+  font-variation-settings: "ROND" 50, "opsz" 28;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.fo-dek {
+  margin: 14px 0 0;
+  font-size: clamp(18px, 2vw, 21px);
+  line-height: 1.54;
+  color: var(--ink-soft);
+  text-wrap: pretty;
+}
+
+/* ---------- the three modes ---------- */
+
+.fo-mode {
+  margin-top: clamp(42px, 6.4vw, 68px);
+  padding-top: clamp(26px, 4vw, 38px);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.essay-body .fo-mode-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 0 0 18px;
+}
+
+.fo-dial {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 78px;
+  height: 78px;
+  border-radius: 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  transition: transform 260ms var(--ease-spring), border-color 180ms ease;
+}
+
+.fo-mode:hover .fo-dial {
+  transform: rotate(-4deg) scale(1.04);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.fo-dial svg {
+  width: 62px;
+  height: 62px;
+  display: block;
+  overflow: visible;
+}
+
+.fo-mode-meta {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 560;
+  letter-spacing: 0.01em;
+  color: var(--accent-amber);
+}
+
+.essay-body .fo-mode-head h2 {
+  margin: 3px 0 0;
+}
+
+.d-ring {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.2);
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+
+.d-hot {
+  fill: none;
+  stroke: var(--accent-coral);
+  stroke-width: 5;
+  stroke-linecap: round;
+}
+
+.d-needle {
+  stroke: var(--ink);
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  transform-box: view-box;
+  transform-origin: 36px 50px;
+  transform: rotate(48deg);
+}
+
+.d-hub {
+  fill: var(--accent-amber);
+}
+
+.d-branch {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.22);
+  stroke-width: 2.4;
+  stroke-dasharray: 3 5;
+  stroke-linecap: round;
+}
+
+.d-chosen {
+  fill: none;
+  stroke: var(--accent-amber);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.d-node {
+  fill: var(--ink);
+}
+
+.d-goal {
+  fill: var(--accent-amber);
+}
+
+.d-seat-you {
+  fill: rgba(255, 255, 255, 0.28);
+}
+
+.d-seat-me {
+  fill: var(--accent-amber);
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.d-link {
+  stroke: rgba(255, 255, 255, 0.3);
+  stroke-width: 1.6;
+  stroke-dasharray: 2 4;
+  stroke-linecap: round;
+}
+
+/* ---------- closing card ---------- */
+
+.fo-cta {
+  position: relative;
+  overflow: hidden;
+  margin-top: clamp(42px, 6.4vw, 68px);
+  padding: clamp(22px, 3.6vw, 32px);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background:
+    radial-gradient(80% 140% at 100% 0%, color-mix(in srgb, var(--accent-amber) 12%, transparent), transparent 60%),
+    var(--surface);
+  transition: border-color 180ms ease;
+}
+
+.fo-cta:hover {
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.essay-body .fo-cta p {
+  position: relative;
+  color: var(--ink);
+  font-size: clamp(19px, 2.1vw, 21px);
+  line-height: 1.58;
+  font-weight: 460;
+}
+
+.essay-body .fo-cta p + p {
+  margin-top: 18px;
+}
+
+.fo-cta-plane {
+  position: absolute;
+  right: 18px;
+  top: 16px;
+  width: 44px;
+  height: 20px;
+  color: var(--accent-amber);
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+/* ---------- scroll plane riding the progress bar ---------- */
+
+.fo-fly {
+  position: fixed;
+  top: -6px;
+  left: 0;
+  z-index: 91;
+  width: 22px;
+  height: 14px;
+  color: var(--accent-amber);
+  pointer-events: none;
+  display: none;
+  will-change: transform;
+}
+
+.fo-anim .fo-fly {
+  display: block;
+}
+
+.fo-fly svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* ---------- motion (only when .fo-anim is set) ---------- */
+
+@media (prefers-reduced-motion: no-preference) {
+  .fo-anim .fo-cloud-a { animation: fo-drift 26s ease-in-out infinite alternate; }
+  .fo-anim .fo-cloud-b { animation: fo-drift 34s ease-in-out infinite alternate-reverse; }
+  .fo-anim .fo-cloud-c { animation: fo-drift 30s ease-in-out infinite alternate; }
+
+  .fo-anim .is-flying .fo-letter {
+    animation: fo-rise 760ms var(--ease-spring) both;
+    animation-delay: calc(var(--i) * 55ms + 520ms);
+  }
+
+  .fo-anim .is-landed .fo-bob {
+    animation: fo-bob 3.6s ease-in-out infinite;
+  }
+
+  .fo-anim .fo-cta-plane {
+    animation: fo-cruise 9s ease-in-out infinite alternate;
+  }
+
+  /* reveal: same values as the letter's scroll reveal */
+  .fo-anim .fo-reveal:not(.in) {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  .fo-anim .fo-reveal {
+    transition: opacity 640ms var(--ease-out), transform 640ms var(--ease-out);
+  }
+
+  /* dial starting states, so nothing flashes before it plays */
+  .fo-anim .fo-mode:not(.in) .d-needle { transform: rotate(-72deg); }
+  .fo-anim .fo-mode:not(.in) .d-chosen { stroke-dashoffset: 1; }
+  .fo-anim .fo-mode:not(.in) .d-goal { opacity: 0; }
+  .fo-anim .fo-mode:not(.in) .d-seat-me { opacity: 0; transform: translateX(14px); }
+
+  .fo-anim .fo-mode.in .d-needle { animation: fo-needle 1500ms var(--ease-spring) 200ms both; }
+  .fo-anim .fo-mode.in .d-chosen { animation: fo-draw 900ms var(--ease-out) 200ms both; }
+  .fo-anim .fo-mode.in .d-goal { animation: fo-pop 420ms var(--ease-spring) 1000ms both; }
+  .fo-anim .fo-mode.in .d-seat-me { animation: fo-settle 700ms var(--ease-spring) 250ms both; }
+}
+
+.d-chosen {
+  stroke-dasharray: 1;
+}
+
+@keyframes fo-rise {
+  from { opacity: 0; transform: translateY(0.45em) rotate(5deg); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes fo-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-2.5px); }
+}
+
+@keyframes fo-drift {
+  from { transform: translateX(-14px); }
+  to { transform: translateX(26px); }
+}
+
+@keyframes fo-cruise {
+  from { transform: translateX(0); }
+  to { transform: translateX(-14px); }
+}
+
+@keyframes fo-needle {
+  0% { transform: rotate(-72deg); }
+  62% { transform: rotate(56deg); }
+  78% { transform: rotate(40deg); }
+  100% { transform: rotate(48deg); }
+}
+
+@keyframes fo-draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes fo-pop {
+  from { opacity: 0; transform: scale(0.3); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes fo-settle {
+  from { opacity: 0; transform: translateX(14px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.d-goal {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fo-fly,
+  .fo-replay {
+    display: none !important;
+  }
+}
+
+/* ---------- small screens ---------- */
+
+@media (max-width: 640px) {
+  .fo-strip {
+    gap: 8px;
+  }
+  .fo-v {
+    font-size: 14px;
+  }
+  .fo-dial {
+    width: 66px;
+    height: 66px;
+    border-radius: 17px;
+  }
+  .fo-dial svg {
+    width: 52px;
+    height: 52px;
+  }
+  .fo-cta-plane {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .fo-kicker span:nth-child(n + 2) {
+    display: none;
+  }
+  .fo-hero {
+    border-radius: 18px;
+  }
+  .fo-k {
+  display: block;
+    font-size: 12px;
+  }
+}

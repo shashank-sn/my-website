@@ -121,9 +121,9 @@ seven years after an injury ended cricket and my first $15 hit paypal, twenty-fi
 
 ## the first officer
 
-running a business is a lot like piloting a plane, and nobody should fly one alone. the person in the other seat tells you the hard truth, helps with the everyday turbulence, and steps in when you’re unavailable. that’s the seat i take with founders. it’s broader than brand or writing, and it only works if you trust me completely, so the page shows receipts instead of asking for faith.
+running a business is a lot like flying a plane, and nobody does it alone. the person in the other seat tells you the hard truth and works the everyday problems with you. they also sit across from the decisions you’d rather avoid, even when that means playing the bad guy.
 
-[see how i have your back →](https://shashanksn.xyz/first-officer/)
+it’s broader than brand or writing, and it only works if you trust me. so [the page earns that trust with receipts](https://shashanksn.xyz/first-officer/). see how i have your back.
 
 if you’re building something honest and want someone sharp on brand, design, or product, just write to me.
 

@@ -33,7 +33,7 @@ const pages = [
     priority: "0.9",
     changefreq: "monthly",
     updated,
-    summary: "how shashank sn works as a trusted first officer for founders: he tells the hard truth, helps with everyday challenges, and steps in when you are unavailable, with public receipts for each.",
+    summary: "every pilot needs someone in the other seat. shashank sn tells founders the hard truth, works the everyday problems with them, and sits across from the decisions they would rather avoid, with public receipts for each.",
   },
   {
     title: "from the stupid corner - shashank sn",
