@@ -71,7 +71,7 @@ i’ve also been inside, not outside. i spent nine months as head of brand at gu
 
 40K+eligible learners cleared the benchmark
 
-50M+organic impressions
+1Bimpressions across socials
 
 03
 
@@ -87,13 +87,19 @@ three months after one engagement, i asked the founder where the team kept the s
 
 trust also comes from what i won’t do. when i went independent, i turned away well-paid work that had nothing to do with this seat, including standalone logo refreshes, monthly social media management, and quick brochure builds. if something isn’t what the business needs, i’ll tell you, even when yes would be easier for both of us. this isn’t for you if you want someone who agrees quickly. ai tools already reply “sure, updated” before lunch.
 
-## check me, don’t just believe me
+## the other seat is open
 
-everything above is public. read the [twelve essays](https://shashanksn.xyz/thoughts/), including the ones where i was wrong. open the [seven products and sites](https://shashanksn.xyz/websites-and-apps/) i’ve designed or co-built, like [ellora](https://getellora.com/) and [say about us](https://sayabout.us/). weigh the track record: thirteen ventures co-founded, a coffee brand built and sold, 100+ talks and 150+ teams advised.
+everything above is public, so check it. i’ve co-founded thirteen ventures, built and sold a coffee brand, given 100+ talks and advised 150+ teams. none of that counts until the first hard call, so judge me there.
 
-if that’s the seat you’ve been missing, tell me what you’re flying and where it’s bumpy. we’ll find out fast whether i’m the right person for the other seat, and if i’m not, i’ll say so.
+tell me what you’re flying and where it’s bumpy. if i’m the right person for it, you’ll know fast. if i’m not, i’ll say so.
 
 [reach out: human@shashanksn.xyz →](mailto:human@shashanksn.xyz?subject=first%20officer)
+
+## peel one off
+
+everything on this page that looks like a sticker is one. drag it, stack it, turn it with the scroll wheel or the [ and ] keys. arrow keys move whichever one has focus.
+
+put them all back
 
 [← start with the hard truth the day a client fired me for saying yes to everything](https://shashanksn.xyz/thoughts/fired-for-agreeing/)
 [then the numbers → proof over ad spend: how guvi won two guinness world records](https://shashanksn.xyz/thoughts/proof-over-ad-spend/)

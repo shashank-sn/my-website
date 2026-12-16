@@ -195,41 +195,127 @@
   text-wrap: pretty;
 }
 
-/* ---------- the three modes ---------- */
+/* ---------- sticker palette (accent layer, see DESIGN.md section 15) ---------- */
+
+:root {
+  --stk-navy: #12335c;
+  --stk-navy-2: #0c2340;
+  --stk-orange: #f0892a;
+  --stk-cream: #f5eddc;
+  --stk-sky: #86b8d8;
+  --stk-green: #62a642;
+  --stk-mustard: #ecbb2e;
+}
+
+.f-navy { fill: var(--stk-navy); }
+.f-navy2 { fill: var(--stk-navy-2); }
+.f-orange { fill: var(--stk-orange); }
+.f-cream { fill: var(--stk-cream); }
+.f-sky { fill: var(--stk-sky); }
+.f-green { fill: var(--stk-green); }
+.f-mustard { fill: var(--stk-mustard); }
+.s-navy { stroke: var(--stk-navy); }
+.s-orange { stroke: var(--stk-orange); }
+.s-cream { stroke: var(--stk-cream); }
+.s-mustard { stroke: var(--stk-mustard); }
+.nofill { fill: none; }
+
+.stk text {
+  font-family: var(--font);
+  font-weight: 800;
+  font-variation-settings: "ROND" 20, "opsz" 24;
+  letter-spacing: 0.01em;
+}
+.t-navy { fill: var(--stk-navy); }
+.t-cream { fill: var(--stk-cream); }
+.t-sky { fill: var(--stk-sky); }
+.t-mustard { fill: var(--stk-mustard); }
+.t-val { fill: var(--stk-navy); font-weight: 800; }
+.stk .t-label {
+  fill: var(--stk-navy);
+  opacity: 0.72;
+  font-size: 7.5px;
+  font-weight: 620;
+  letter-spacing: 0.05em;
+}
+.t-mustard-out {
+  fill: var(--stk-mustard);
+  stroke: var(--stk-navy);
+  stroke-width: 1.4;
+  paint-order: stroke;
+  font-weight: 850;
+}
+
+/* ---------- sections: panels instead of divider lines ---------- */
+
+.fo-sect,
+.fo-mode,
+.fo-close,
+.stk-sheet {
+  position: relative;
+}
+
+.fo-sect::after,
+.fo-mode::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.fo-sect {
+  margin-top: clamp(52px, 7.4vw, 84px);
+}
+
+.essay-body .fo-sect h2 {
+  margin: 0 0 18px;
+  font-size: clamp(27px, 3.6vw, 36px);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+}
+
+.fo-mark {
+  background: linear-gradient(transparent 60%, color-mix(in srgb, var(--accent-amber) 42%, transparent) 60% 92%, transparent 92%);
+  padding: 0 0.12em;
+  margin: 0 -0.12em;
+}
 
 .fo-mode {
-  margin-top: clamp(42px, 6.4vw, 68px);
-  padding-top: clamp(26px, 4vw, 38px);
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  --mc: var(--stk-orange);
+  margin-top: clamp(40px, 6vw, 64px);
+  padding: clamp(22px, 3.8vw, 36px);
+  border-radius: 28px;
+  background: linear-gradient(155deg, color-mix(in srgb, var(--mc) 17%, #171717) 0%, #161616 58%);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--mc) 16%, transparent);
 }
+
+.fo-m1 { --mc: var(--stk-orange); }
+.fo-m2 { --mc: var(--stk-sky); }
+.fo-m3 { --mc: var(--stk-mustard); }
+.fo-no { --mc: var(--accent-coral); }
 
 .essay-body .fo-mode-head {
   display: flex;
   align-items: center;
-  gap: 16px;
-  margin: 0 0 18px;
+  gap: 18px;
+  margin: 0 0 22px;
 }
 
 .fo-dial {
   flex: none;
   display: grid;
   place-items: center;
-  width: 78px;
-  height: 78px;
-  border-radius: 20px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  transition: transform 260ms var(--ease-spring), border-color 180ms ease;
-}
-
-.fo-mode:hover .fo-dial {
-  transform: rotate(-4deg) scale(1.04);
-  border-color: rgba(255, 255, 255, 0.18);
+  width: 86px;
+  height: 86px;
+  border-radius: 24px;
+  background: var(--mc);
+  border: 3px solid var(--stk-navy);
+  box-shadow: 4px 6px 0 rgba(0, 0, 0, 0.42);
+  rotate: -4deg;
 }
 
 .fo-dial svg {
-  width: 62px;
-  height: 62px;
+  width: 64px;
+  height: 64px;
   display: block;
   overflow: visible;
 }
@@ -237,123 +323,418 @@
 .fo-mode-meta {
   display: block;
   font-size: 13.5px;
-  font-weight: 560;
-  letter-spacing: 0.01em;
-  color: var(--accent-amber);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--mc);
 }
 
 .essay-body .fo-mode-head h2 {
   margin: 3px 0 0;
+  font-size: clamp(22px, 2.9vw, 30px);
+  line-height: 1.16;
 }
 
-.d-ring {
-  fill: none;
-  stroke: rgba(255, 255, 255, 0.2);
-  stroke-width: 5;
-  stroke-linecap: round;
+.essay-body .fo-mode-head-plain h2 {
+  margin: 0;
 }
 
-.d-hot {
-  fill: none;
-  stroke: var(--accent-coral);
-  stroke-width: 5;
-  stroke-linecap: round;
-}
-
-.d-needle {
-  stroke: var(--ink);
-  stroke-width: 2.6;
-  stroke-linecap: round;
-  transform-box: view-box;
-  transform-origin: 36px 50px;
-  transform: rotate(48deg);
-}
-
-.d-hub {
-  fill: var(--accent-amber);
-}
-
-.d-branch {
-  fill: none;
-  stroke: rgba(255, 255, 255, 0.22);
-  stroke-width: 2.4;
-  stroke-dasharray: 3 5;
-  stroke-linecap: round;
-}
-
-.d-chosen {
-  fill: none;
-  stroke: var(--accent-amber);
-  stroke-width: 3;
-  stroke-linecap: round;
-}
-
-.d-node {
-  fill: var(--ink);
-}
-
-.d-goal {
-  fill: var(--accent-amber);
-}
-
-.d-seat-you {
-  fill: rgba(255, 255, 255, 0.28);
-}
-
-.d-seat-me {
-  fill: var(--accent-amber);
-  transform-box: fill-box;
-  transform-origin: center;
-}
-
-.d-link {
-  stroke: rgba(255, 255, 255, 0.3);
-  stroke-width: 1.6;
-  stroke-dasharray: 2 4;
-  stroke-linecap: round;
-}
-
-/* ---------- closing card ---------- */
-
-.fo-cta {
-  position: relative;
-  overflow: hidden;
-  margin-top: clamp(42px, 6.4vw, 68px);
-  padding: clamp(22px, 3.6vw, 32px);
-  border: 1px solid var(--border);
-  border-radius: 18px;
-  background:
-    radial-gradient(80% 140% at 100% 0%, color-mix(in srgb, var(--accent-amber) 12%, transparent), transparent 60%),
-    var(--surface);
-  transition: border-color 180ms ease;
-}
-
-.fo-cta:hover {
-  border-color: rgba(255, 255, 255, 0.18);
-}
-
-.essay-body .fo-cta p {
-  position: relative;
-  color: var(--ink);
-  font-size: clamp(19px, 2.1vw, 21px);
-  line-height: 1.58;
-  font-weight: 460;
-}
-
-.essay-body .fo-cta p + p {
+.essay-body .fo-mode ul + p {
   margin-top: 18px;
 }
 
-.fo-cta-plane {
-  position: absolute;
-  right: 18px;
-  top: 16px;
-  width: 44px;
-  height: 20px;
+.fo-x {
+  color: var(--ink);
+  text-decoration: line-through;
+  text-decoration-color: var(--accent-coral);
+  text-decoration-thickness: 2.5px;
+}
+
+/* ---------- scoreboard tiles ---------- */
+
+.fo-board {
+  clear: both;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 26px 0 6px;
+}
+
+.fo-tile {
+  position: relative;
+  padding: 16px 16px 18px;
+  border-radius: 16px;
+  background: var(--stk-navy);
+  border: 3px solid var(--stk-cream);
+  box-shadow: 4px 6px 0 rgba(0, 0, 0, 0.42);
+  color: var(--stk-cream);
+}
+
+.fo-tile:nth-child(1) { rotate: -1.4deg; }
+.fo-tile:nth-child(2) { rotate: 1deg; }
+.fo-tile:nth-child(3) { rotate: -0.7deg; }
+
+.fo-tile strong {
+  display: block;
+  margin-top: 12px;
+  font-size: clamp(34px, 5.4vw, 48px);
+  line-height: 1;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--stk-mustard);
+  font-variation-settings: "ROND" 20, "opsz" 32;
+}
+
+.fo-tile-l {
+  display: block;
+  margin-top: 8px;
+  font-size: 13.5px;
+  line-height: 1.35;
+  color: var(--stk-cream);
+  opacity: 0.92;
+}
+
+.fo-dots {
+  display: flex;
+  gap: 5px;
+}
+
+.fo-dots i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--stk-sky);
+  opacity: 0.4;
+}
+
+.fo-dots i:nth-child(odd) {
+  background: var(--stk-mustard);
+  opacity: 0.9;
+}
+
+/* ---------- closing panel ---------- */
+
+.fo-close {
+  margin-top: clamp(84px, 11vw, 128px);
+  padding: clamp(28px, 4.8vw, 52px);
+  padding-top: clamp(40px, 6vw, 64px);
+  border-radius: 32px;
+  text-align: center;
+  background:
+    radial-gradient(90% 80% at 50% -8%, color-mix(in srgb, var(--stk-sky) 24%, transparent), transparent 66%),
+    radial-gradient(70% 70% at 100% 100%, color-mix(in srgb, var(--stk-orange) 20%, transparent), transparent 62%),
+    #171717;
+}
+
+.essay-body .fo-close h2 {
+  margin: 6px 0 16px;
+  font-size: clamp(30px, 4.4vw, 42px);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+
+.essay-body .fo-close p {
+  max-width: 46ch;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.essay-body .fo-close .fo-close-cta {
+  margin-top: 26px;
+  font-size: clamp(19px, 2.4vw, 23px);
+  font-weight: 640;
+}
+
+.stk-block-top {
+  margin-top: calc(-1 * clamp(96px, 13vw, 138px));
+}
+
+/* ---------- sticker sheet ---------- */
+
+.stk-sheet {
+  margin-top: clamp(56px, 8vw, 92px);
+  padding: clamp(22px, 3.6vw, 34px);
+  border-radius: 28px;
+  border: 2px dashed rgba(255, 255, 255, 0.15);
+  background: rgba(245, 237, 220, 0.035);
+}
+
+.essay-body .stk-sheet h2 {
+  margin: 0 0 10px;
+}
+
+.stk-pile {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px 26px;
+  align-items: center;
+  justify-content: center;
+  margin: 26px 0 10px;
+}
+
+.stk-slot {
+  width: var(--w);
+}
+
+.stk-reset {
+  appearance: none;
+  display: block;
+  margin: 14px auto 0;
+  padding: 7px 16px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 540;
+  cursor: pointer;
+  transition: color 160ms ease, border-color 160ms ease;
+}
+
+.stk-reset:hover {
   color: var(--accent-amber);
-  opacity: 0.85;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* ---------- stickers ---------- */
+
+@property --curl {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 0px;
+}
+
+.stk-float {
+  float: right;
+  width: var(--w);
+  margin: 6px -4px 16px 28px;
+}
+
+.stk-float-l {
+  float: left;
+  width: var(--w);
+  margin: 6px 28px 16px -4px;
+}
+
+.stk-block {
+  width: min(100%, var(--w));
+  margin: 30px auto;
+}
+
+@media (min-width: 1000px) {
+  .stk-float { margin-right: -68px; }
+  .stk-float-l { margin-left: -68px; }
+}
+
+.stk {
+  --curl: 0px;
+  position: relative;
+  z-index: 2;
+  display: block;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  outline: none;
+  scale: 1;
+  filter:
+    drop-shadow(1.5px 0 0 var(--stk-cream))
+    drop-shadow(-1.5px 0 0 var(--stk-cream))
+    drop-shadow(0 1.5px 0 var(--stk-cream))
+    drop-shadow(0 -1.5px 0 var(--stk-cream))
+    drop-shadow(0 4px 5px rgba(0, 0, 0, 0.5));
+}
+
+.stk-body {
+  display: block;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--curl)), calc(100% - var(--curl)) 100%, 0 100%);
+}
+
+.stk svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.stk:not([data-curl]) .stk-body {
+  clip-path: none;
+}
+
+.stk-curl {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: var(--curl);
+  height: var(--curl);
+  background: linear-gradient(135deg, #fffdf4 0%, #d8cfb6 100%);
+  clip-path: polygon(0 0, 100% 0, 0 100%);
   pointer-events: none;
 }
+
+.stk:not([data-curl]) .stk-curl {
+  display: none;
+}
+
+.stk:focus-visible {
+  outline: 2px solid var(--accent-sky);
+  outline-offset: 6px;
+  border-radius: 10px;
+}
+
+@media (hover: hover) {
+  .stk:hover { scale: 1.035; }
+  .stk[data-curl]:hover { --curl: 22px; }
+}
+
+.stk.is-lifted {
+  cursor: grabbing;
+  scale: 1.07;
+  --curl: 32px;
+  filter:
+    drop-shadow(1.5px 0 0 var(--stk-cream))
+    drop-shadow(-1.5px 0 0 var(--stk-cream))
+    drop-shadow(0 1.5px 0 var(--stk-cream))
+    drop-shadow(0 -1.5px 0 var(--stk-cream))
+    drop-shadow(0 20px 16px rgba(0, 0, 0, 0.55));
+}
+
+.stk:not([data-curl]).is-lifted {
+  --curl: 0px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .stk {
+    transition: scale 260ms var(--ease-spring), filter 220ms ease, --curl 260ms var(--ease-spring);
+  }
+  .stk.is-settling {
+    transition: rotate 280ms var(--ease-spring), scale 260ms var(--ease-spring), filter 220ms ease, --curl 260ms var(--ease-spring);
+  }
+  .stk.is-returning {
+    transition: translate 760ms var(--ease-spring), rotate 760ms var(--ease-spring), scale 260ms var(--ease-spring), filter 220ms ease;
+  }
+  .fo-anim .stk:not(.is-in) {
+    opacity: 0;
+    scale: 1.4;
+  }
+  .fo-anim .stk.is-in {
+    animation: stk-slap 560ms var(--ease-spring) backwards;
+  }
+
+  /* mode icons */
+  .fo-dial {
+    transition: scale 260ms var(--ease-spring), rotate 260ms var(--ease-spring);
+  }
+  .fo-mode:hover .fo-dial {
+    rotate: 3deg;
+    scale: 1.06;
+  }
+  .ic-bubble,
+  .ic-bang,
+  .ic-seat-me {
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+  .fo-anim .fo-mode:not(.in) .ic-bubble { scale: 0.5; opacity: 0; }
+  .fo-anim .fo-mode:not(.in) .ic-tick { stroke-dashoffset: 1; }
+  .fo-anim .fo-mode:not(.in) .ic-seat-me { opacity: 0; translate: 12px 0; }
+  .fo-anim .fo-mode.in .ic-bubble { animation: ic-pop 620ms var(--ease-spring) 120ms backwards; }
+  .fo-anim .fo-mode.in .ic-bang { animation: ic-bang 900ms var(--ease-spring) 520ms backwards; }
+  .fo-anim .fo-mode.in .tk1 { animation: ic-draw 380ms var(--ease-out) 300ms backwards; }
+  .fo-anim .fo-mode.in .tk2 { animation: ic-draw 380ms var(--ease-out) 700ms backwards; }
+  .fo-anim .fo-mode.in .tk3 { animation: ic-draw 380ms var(--ease-out) 1100ms backwards; }
+  .fo-anim .fo-mode.in .ic-seat-me { animation: ic-settle 720ms var(--ease-spring) 300ms backwards; }
+
+  /* scoreboard tiles */
+  .fo-tile {
+    transition: translate 260ms var(--ease-spring), rotate 260ms var(--ease-spring);
+  }
+  .fo-tile:hover {
+    translate: 0 -4px;
+    rotate: 0deg;
+  }
+  .fo-anim .fo-board.in .fo-dots i {
+    animation: fo-blink 1.6s steps(1) infinite;
+  }
+  .fo-anim .fo-board.in .fo-dots i:nth-child(2) { animation-delay: 0.2s; }
+  .fo-anim .fo-board.in .fo-dots i:nth-child(3) { animation-delay: 0.4s; }
+  .fo-anim .fo-board.in .fo-dots i:nth-child(4) { animation-delay: 0.6s; }
+  .fo-anim .fo-board.in .fo-dots i:nth-child(5) { animation-delay: 0.8s; }
+}
+
+.ic-tick {
+  stroke-dasharray: 1;
+}
+
+@keyframes stk-slap {
+  0% { opacity: 0; scale: 1.4; }
+  55% { opacity: 1; }
+  100% { opacity: 1; scale: 1; }
+}
+
+@keyframes ic-pop {
+  from { opacity: 0; scale: 0.5; }
+  to { opacity: 1; scale: 1; }
+}
+
+@keyframes ic-bang {
+  0%, 100% { translate: 0 0; }
+  30% { translate: 0 -4px; }
+  60% { translate: 0 1px; }
+}
+
+@keyframes ic-draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes ic-settle {
+  from { opacity: 0; translate: 12px 0; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@keyframes fo-blink {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 1; }
+}
+
+/* the page has no divider lines: remove the ones the shared css draws */
+.letter .essay-pager {
+  border-top: 0;
+  padding-top: 0;
+  margin-top: clamp(48px, 7vw, 80px);
+}
+
+.fo-strip {
+  border-top: 0;
+}
+
+@media (max-width: 600px) {
+  .stk-float,
+  .stk-float-l {
+    float: none;
+    width: min(var(--w), 62%);
+    margin: 20px auto 22px;
+  }
+  .fo-board {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .fo-mode {
+    border-radius: 22px;
+  }
+  .stk-pile {
+    gap: 16px 18px;
+  }
+}
+
+@media (pointer: coarse) {
+  .stk-block {
+    width: min(82%, var(--w));
+  }
+}
+
 
 /* ---------- scroll plane riding the progress bar ---------- */
 
@@ -396,10 +777,6 @@
     animation: fo-bob 3.6s ease-in-out infinite;
   }
 
-  .fo-anim .fo-cta-plane {
-    animation: fo-cruise 9s ease-in-out infinite alternate;
-  }
-
   /* reveal: same values as the letter's scroll reveal */
   .fo-anim .fo-reveal:not(.in) {
     opacity: 0;
@@ -410,20 +787,6 @@
     transition: opacity 640ms var(--ease-out), transform 640ms var(--ease-out);
   }
 
-  /* dial starting states, so nothing flashes before it plays */
-  .fo-anim .fo-mode:not(.in) .d-needle { transform: rotate(-72deg); }
-  .fo-anim .fo-mode:not(.in) .d-chosen { stroke-dashoffset: 1; }
-  .fo-anim .fo-mode:not(.in) .d-goal { opacity: 0; }
-  .fo-anim .fo-mode:not(.in) .d-seat-me { opacity: 0; transform: translateX(14px); }
-
-  .fo-anim .fo-mode.in .d-needle { animation: fo-needle 1500ms var(--ease-spring) 200ms both; }
-  .fo-anim .fo-mode.in .d-chosen { animation: fo-draw 900ms var(--ease-out) 200ms both; }
-  .fo-anim .fo-mode.in .d-goal { animation: fo-pop 420ms var(--ease-spring) 1000ms both; }
-  .fo-anim .fo-mode.in .d-seat-me { animation: fo-settle 700ms var(--ease-spring) 250ms both; }
-}
-
-.d-chosen {
-  stroke-dasharray: 1;
 }
 
 @keyframes fo-rise {
@@ -439,38 +802,6 @@
 @keyframes fo-drift {
   from { transform: translateX(-14px); }
   to { transform: translateX(26px); }
-}
-
-@keyframes fo-cruise {
-  from { transform: translateX(0); }
-  to { transform: translateX(-14px); }
-}
-
-@keyframes fo-needle {
-  0% { transform: rotate(-72deg); }
-  62% { transform: rotate(56deg); }
-  78% { transform: rotate(40deg); }
-  100% { transform: rotate(48deg); }
-}
-
-@keyframes fo-draw {
-  from { stroke-dashoffset: 1; }
-  to { stroke-dashoffset: 0; }
-}
-
-@keyframes fo-pop {
-  from { opacity: 0; transform: scale(0.3); }
-  to { opacity: 1; transform: scale(1); }
-}
-
-@keyframes fo-settle {
-  from { opacity: 0; transform: translateX(14px); }
-  to { opacity: 1; transform: translateX(0); }
-}
-
-.d-goal {
-  transform-box: fill-box;
-  transform-origin: center;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -490,16 +821,13 @@
     font-size: 14px;
   }
   .fo-dial {
-    width: 66px;
-    height: 66px;
-    border-radius: 17px;
+    width: 68px;
+    height: 68px;
+    border-radius: 19px;
   }
   .fo-dial svg {
     width: 52px;
     height: 52px;
-  }
-  .fo-cta-plane {
-    display: none;
   }
 }
 
@@ -511,7 +839,6 @@
     border-radius: 18px;
   }
   .fo-k {
-  display: block;
     font-size: 12px;
   }
 }

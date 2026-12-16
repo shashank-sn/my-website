@@ -23,13 +23,22 @@
   <link rel="preload" href="../fonts/AlloVariable.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../styles.css?v=8" />
   <link rel="stylesheet" href="../thoughts/essay.css?v=5" />
-  <link rel="stylesheet" href="first-officer.css?v=1" />
+  <link rel="stylesheet" href="first-officer.css?v=2" />
 </head>
 <body>
   <svg class="fo-sprites" aria-hidden="true" focusable="false">
     <defs>
       <symbol id="fo-jet" viewBox="-24 -9 40 18">
         <path fill="currentColor" d="M14 0C14 -2 10 -3 4 -3L-10 -3L-14 -8L-17 -8L-14 -3L-18 -3L-21 -6L-23 -6L-21 0L-23 6L-21 6L-18 3L-14 3L-17 8L-14 8L-10 3L4 3C10 3 14 2 14 0Z" />
+      </symbol>
+    <symbol id="stk-airliner" viewBox="0 0 200 62">
+        <path d="M14 33 L2 4 L24 4 L52 22 Z" class="f-navy s-navy" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M22 38 L4 49 L26 49 L42 42 Z" class="f-sky s-navy" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M10 34 C10 24 40 20 90 20 L158 20 C182 20 196 26 196 33 C196 40 178 44 156 44 L44 44 C22 44 10 42 10 34Z" class="f-cream s-navy" stroke-width="3"/>
+        <path d="M168 26 L184 28 L178 31 L166 30Z" class="f-navy"/>
+        <line x1="40" x2="150" y1="32" y2="32" class="s-navy" stroke-width="3.4" stroke-dasharray="0.1 9.9" stroke-linecap="round"/>
+        <path d="M84 40 L52 59 L72 59 L126 42 Z" class="f-sky s-navy" stroke-width="3" stroke-linejoin="round"/>
+        <ellipse cx="106" cy="52" rx="14" ry="6" class="f-cream s-navy" stroke-width="3"/>
       </symbol>
     </defs>
   </svg>
@@ -122,6 +131,27 @@
       <p class="fo-tagline">every pilot needs someone in the other seat.</p>
       <p class="fo-dek">you&rsquo;re flying the company. i&rsquo;m the one in the other seat. i tell you the hard truth, work the everyday problems with you, and sit across from the decisions you&rsquo;d rather avoid. you can trust me because i have your back.</p>
 
+      <div class="stk-wrap stk-block" style="--w:420px"><div class="stk stk-pass" role="group" aria-roledescription="sticker" aria-label="sticker: boarding pass. flight FO 001, gate truth, seat 2B. drag to move, brackets to rotate, escape to put it back" tabindex="0" data-rot="-2" data-curl><div class="stk-body"><svg viewBox="0 0 360 150" aria-hidden="true" focusable="false">
+  <defs><mask id="m-pass"><rect width="360" height="150" fill="#fff"/><circle cx="2" cy="75" r="10"/><circle cx="358" cy="75" r="10"/><circle cx="248" cy="2" r="8"/><circle cx="248" cy="148" r="8"/></mask></defs>
+  <g class="stk-art" mask="url(#m-pass)">
+    <rect x="2" y="2" width="356" height="146" rx="12" class="f-orange"/>
+    <rect x="13" y="13" width="334" height="124" rx="6" class="f-cream"/>
+    <line x1="248" y1="16" x2="248" y2="134" class="s-navy" stroke-width="1.8" stroke-dasharray="5 5"/>
+    <path d="M24 60 H56 M48 52 L58 60 L48 68" class="s-navy nofill" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="66" y="40" width="168" height="38" rx="4" class="f-navy"/>
+    <g data-dots="HARD CALL" data-x="74" data-y="48" data-pitch="2.85" data-r="1.1" class="f-cream"><text x="74" y="70" class="t-cream" font-size="22">HARD CALL</text></g>
+    <text x="24" y="98" class="t-label">flight</text><text x="24" y="115" class="t-val" font-size="17">FO 001</text>
+    <text x="98" y="98" class="t-label">gate</text><text x="98" y="115" class="t-val" font-size="17">TRUTH</text>
+    <text x="172" y="98" class="t-label">seat</text><text x="172" y="115" class="t-val" font-size="17">2B</text>
+    <text x="24" y="131" class="t-label">departs</text><text x="62" y="131" class="t-val" font-size="11">when it gets hard</text>
+    <path d="M262 46 C262 40 276 38 292 38 H318 C328 38 334 41 334 44 C334 48 326 50 316 50 H282 C268 50 262 49 262 46Z M266 44 L258 28 H268 L282 40Z M296 49 L284 62 H292 L310 50Z" class="f-navy"/>
+    <g data-barcode="262 62 72 16 7" class="f-navy"><rect x="262" y="62" width="72" height="16"/></g>
+    <text x="262" y="92" class="t-label">boarding pass</text>
+    <text x="262" y="110" class="t-val" font-size="16" textLength="76" lengthAdjust="spacingAndGlyphs">FIRST</text>
+    <text x="262" y="126" class="t-val" font-size="16" textLength="76" lengthAdjust="spacingAndGlyphs">OFFICER</text>
+  </g>
+</svg></div><span class="stk-curl" aria-hidden="true"></span></div></div>
+
       <div class="essay-body">
         <p class="lead">running a business is a lot like flying a plane. your team watches the instruments, the market brings weather you didn&rsquo;t order, and customers ask why it&rsquo;s bumpy. nobody does it alone. the captain has a first officer: the one person cleared to say &ldquo;i don&rsquo;t think that&rsquo;s right,&rdquo; who works the flight with you hour after hour, and who steps in when the call gets hard.</p>
 
@@ -129,26 +159,46 @@
 
         <p>that line is cheap. anyone can type it. so this page doesn&rsquo;t ask for your trust. it tries to earn it. every claim below links to something you can open and check.</p>
 
-        <h2>i&rsquo;m not your brand person</h2>
-        <p>a brand specialist ships a positioning doc. a writer ships words. i do both, and that&rsquo;s the smallest part of this. companies don&rsquo;t stall because a deliverable is missing. they stall because nobody close enough to see the whole thing will say what&rsquo;s actually happening, then stay in the room while you deal with it.</p>
-        <p>founders usually call me when the product works, buyers still stall, and a heavy agency sounds exhausting. the fix is a person in the room. they need the seat.</p>
-        <p>i learned this by <a class="pen-link p-amber" href="../thoughts/fired-for-agreeing/">getting fired for the opposite</a>. four months into a retainer we hit every deadline, and a calm voice note ended it: &ldquo;it feels like you&rsquo;re just doing what we ask, not telling us what we need.&rdquo;</p>
+        <section class="fo-sect fo-reveal" aria-labelledby="fo-brand">
+          <div class="stk-wrap stk-float" style="--w:196px"><div class="stk stk-oval" role="group" aria-roledescription="sticker" aria-label="sticker: oval patch. bad guy, good result" tabindex="0" data-rot="-5"><div class="stk-body"><svg viewBox="0 0 270 150" aria-hidden="true" focusable="false">
+  <g class="stk-art">
+    <ellipse cx="135" cy="75" rx="130" ry="68" class="f-navy s-navy" stroke-width="3"/>
+    <ellipse cx="135" cy="75" rx="122" ry="60" class="nofill s-cream" stroke-width="1.2"/>
+    <polygon points="40,24 44,36 56,32 49,42 60,50 47,51 48,63 40,54 32,63 33,51 20,50 31,42 24,32 36,36" class="f-orange"/>
+    <g transform="skewX(-8)">
+      <text x="72" y="64" class="t-cream" font-size="38" textLength="148" lengthAdjust="spacingAndGlyphs">BAD GUY</text>
+      <text x="76" y="92" class="t-mustard" font-size="21" textLength="144" lengthAdjust="spacingAndGlyphs">GOOD RESULT</text>
+    </g>
+    <path d="M34 114 C84 130 156 128 212 112" class="s-orange nofill" stroke-width="4.5" stroke-linecap="round"/>
+    <g transform="translate(206 92) rotate(-16) scale(.6)"><path d="M4 30 C4 24 20 22 40 22 H76 C88 22 94 26 94 29 C94 33 86 35 74 35 H30 C12 35 4 34 4 30Z M10 28 L2 10 H14 L32 24Z M46 33 L30 50 H42 L66 34Z" class="f-orange"/></g>
+  </g>
+</svg></div><span class="stk-curl" aria-hidden="true"></span></div></div>
+          <h2 id="fo-brand">i&rsquo;m not your <span class="fo-mark">brand person</span></h2>
+          <p>a brand specialist ships a positioning doc. a writer ships words. i do both, and that&rsquo;s the smallest part of this. companies don&rsquo;t stall because a deliverable is missing. they stall because nobody close enough to see the whole thing will say what&rsquo;s actually happening, then stay in the room while you deal with it.</p>
+          <p>founders usually call me when the product works, buyers still stall, and a heavy agency sounds exhausting. the fix is a person in the room. they need the seat.</p>
+          <p>i learned this by <a class="pen-link p-amber" href="../thoughts/fired-for-agreeing/">getting fired for the opposite</a>. four months into a retainer we hit every deadline, and a calm voice note ended it: &ldquo;it feels like you&rsquo;re just doing what we ask, not telling us what we need.&rdquo;</p>
+        </section>
 
-        <section class="fo-mode fo-reveal" aria-labelledby="fo-m1">
+        <section class="fo-mode fo-m1 fo-reveal" aria-labelledby="fo-m1">
           <div class="fo-mode-head">
-            <div class="fo-dial" aria-hidden="true">
-              <svg viewBox="0 0 72 72" focusable="false">
-                <path class="d-ring" d="M14 50 A22 22 0 0 1 58 50" />
-                <path class="d-hot" d="M14 50 A22 22 0 0 1 58 50" pathLength="100" stroke-dasharray="26 100" stroke-dashoffset="-74" />
-                <line class="d-needle" x1="36" y1="50" x2="36" y2="29" />
-                <circle class="d-hub" cx="36" cy="50" r="4.4" />
-              </svg>
-            </div>
+            <div class="fo-dial" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><g class="ic-bubble"><path d="M10 14 Q10 8 16 8 H48 Q54 8 54 14 V38 Q54 44 48 44 H31 L19 56 V44 H16 Q10 44 10 38Z" class="f-cream s-navy" stroke-width="3.2" stroke-linejoin="round"/><g class="ic-bang"><line x1="32" y1="16" x2="32" y2="30" class="s-navy" stroke-width="5.5" stroke-linecap="round"/><circle cx="32" cy="37" r="3.4" class="f-navy"/></g></g></svg></div>
             <div>
               <span class="fo-mode-meta">01</span>
               <h2 id="fo-m1">i tell you the hard truth</h2>
             </div>
           </div>
+          <div class="stk-wrap stk-float-l" style="--w:190px"><div class="stk stk-flip" role="group" aria-roledescription="sticker" aria-label="sticker: departure board. hard truths, on time, no yes-men, cleared" tabindex="0" data-rot="-3" data-curl><div class="stk-body"><svg viewBox="0 0 196 176" aria-hidden="true" focusable="false">
+  <g class="stk-art">
+    <g transform="rotate(-1.5 90 25)"><rect x="6" y="8" width="176" height="34" rx="3" class="f-navy"/>
+      <g data-dots="HARD TRUTHS" data-x="14" data-y="17" data-pitch="2.5" data-r="0.95" class="f-mustard"><text x="14" y="34" class="t-mustard" font-size="14">HARD TRUTHS</text></g></g>
+    <g transform="rotate(1.2 100 68)"><rect x="30" y="48" width="134" height="36" rx="3" class="f-orange s-navy" stroke-width="2"/>
+      <g data-dots="ON TIME" data-x="40" data-y="57" data-pitch="2.9" data-r="1.1" class="f-navy"><text x="40" y="76" class="t-navy" font-size="16">ON TIME</text></g></g>
+    <g transform="rotate(-1 90 112)"><rect x="12" y="90" width="166" height="34" rx="3" class="f-navy"/>
+      <g data-dots="NO YES-MEN" data-x="20" data-y="99" data-pitch="2.55" data-r="0.95" class="f-sky"><text x="20" y="116" class="t-sky" font-size="14">NO YES-MEN</text></g></g>
+    <g transform="rotate(1.5 100 152)"><rect x="40" y="130" width="130" height="36" rx="3" class="f-mustard s-navy" stroke-width="2"/>
+      <g data-dots="CLEARED" data-x="50" data-y="139" data-pitch="2.9" data-r="1.1" class="f-navy"><text x="50" y="158" class="t-navy" font-size="16">CLEARED</text></g></g>
+  </g>
+</svg></div><span class="stk-curl" aria-hidden="true"></span></div></div>
           <p>the first job of a first officer is the one that makes the cockpit briefly uncomfortable. i call a weak premise out loud in the first meeting, before polite agreement hardens into four months of drift. after that voice note, every engagement runs on three commitments, written down in public so you can hold me to them:</p>
           <ul>
             <li>call weak premises out loud in meeting one.</li>
@@ -159,65 +209,114 @@
           <p>and some truths are plain observation: <a class="pen-link p-sky" href="../thoughts/five-second-tax/">confusing homepages leak buyers</a> for months without a single objection. somebody has to read yours like a stranger would.</p>
         </section>
 
-        <section class="fo-mode fo-reveal" aria-labelledby="fo-m2">
+        <section class="fo-mode fo-m2 fo-reveal" aria-labelledby="fo-m2">
           <div class="fo-mode-head">
-            <div class="fo-dial" aria-hidden="true">
-              <svg viewBox="0 0 72 72" focusable="false">
-                <path class="d-branch" d="M30 52 C44 52 44 62 62 62" />
-                <path class="d-chosen" d="M10 52 L30 52 C44 52 44 22 62 22" pathLength="1" />
-                <circle class="d-node" cx="30" cy="52" r="4" />
-                <circle class="d-goal" cx="62" cy="22" r="5" />
-              </svg>
-            </div>
+            <div class="fo-dial" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><rect x="13" y="9" width="38" height="49" rx="6" class="f-cream s-navy" stroke-width="3.2"/><rect x="22" y="4" width="20" height="11" rx="3.5" class="f-navy"/><g class="s-navy nofill" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path class="ic-tick tk1" d="M19 27 L23 31 L30 23" pathLength="1"/><path class="ic-tick tk2" d="M19 38 L23 42 L30 34" pathLength="1"/><path class="ic-tick tk3" d="M19 49 L23 53 L30 45" pathLength="1"/><path d="M35 27 H45 M35 38 H45 M35 49 H45" stroke-width="2.6"/></g></svg></div>
             <div>
               <span class="fo-mode-meta">02</span>
               <h2 id="fo-m2">i work the everyday problems with you</h2>
             </div>
           </div>
+          <div class="stk-wrap stk-float" style="--w:132px"><div class="stk stk-tag" role="group" aria-roledescription="sticker" aria-label="sticker: luggage tag. to the hard call, name the captain" tabindex="0" data-rot="5" data-curl><div class="stk-body"><svg viewBox="0 0 150 232" aria-hidden="true" focusable="false">
+  <defs><mask id="m-tag"><rect width="150" height="232" fill="#fff"/><circle cx="75" cy="27" r="8"/></mask></defs>
+  <g class="stk-art" mask="url(#m-tag)">
+    <path d="M30 3 H120 L147 30 V224 Q147 229 142 229 H8 Q3 229 3 224 V30 Z" class="f-cream s-navy" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="75" cy="27" r="14" class="s-mustard nofill" stroke-width="5"/>
+    <rect x="12" y="50" width="58" height="30" rx="2" class="nofill s-navy" stroke-width="1.8"/><text x="16" y="60" class="t-label">flight</text><text x="16" y="75" class="t-val" font-size="14">FO 001</text>
+    <rect x="76" y="50" width="62" height="30" rx="2" class="nofill s-navy" stroke-width="1.8"/><text x="80" y="60" class="t-label">weight</text><text x="80" y="75" class="t-val" font-size="9.5">0 kg of ego</text>
+    <text x="14" y="98" class="t-label">to</text>
+    <text x="12" y="125" class="t-val" font-size="30" textLength="124" lengthAdjust="spacingAndGlyphs">HARD</text>
+    <text x="12" y="153" class="t-val" font-size="30" textLength="124" lengthAdjust="spacingAndGlyphs">CALL</text>
+    <path d="M12 176 H138 M12 200 H138" class="s-navy nofill" stroke-width="1.6"/>
+    <text x="14" y="172" class="t-label">name</text><text x="46" y="172" class="t-val" font-size="11">the captain (you)</text>
+    <text x="14" y="196" class="t-label">via</text><text x="34" y="196" class="t-val" font-size="11">the honest route</text>
+    <text x="12" y="222" class="t-mustard-out" font-size="22">2B</text>
+    <text x="64" y="221" class="t-val" font-size="10">first officer</text>
+  </g>
+</svg></div><span class="stk-curl" aria-hidden="true"></span></div></div>
           <p>most of flying is routine, and most of a company is too. the work that earns trust is dull on purpose. from my <a class="pen-link p-mint" href="../thoughts/twenty-five-lessons/">own field notes</a>, &ldquo;trust accumulates inside dull routines,&rdquo; like returning calls promptly, surfacing risks before clients ask, and owning errors fast.</p>
           <p>it also means moving at the speed of the problem. at happy beginnings we stopped waiting on formal print samples and started <a class="pen-link p-gold" href="../thoughts/scissors-over-ego/">cutting paper mockups while watching cricket</a>. feedback came back over whatsapp in about two hours instead of two weeks, and mockup waste shrank close to zero.</p>
           <p>i&rsquo;ve also been inside, not outside. i spent nine months as head of brand at guvi. on <a class="pen-link p-amber" href="../thoughts/proof-over-ad-spend/">the second guinness world record run</a>, the numbers came out like this:</p>
-          <div class="essay-stats fo-reveal">
-            <div class="stat-cell"><strong data-count="350" data-suffix="K+">350K+</strong><span>registrations</span></div>
-            <div class="stat-cell"><strong data-count="40" data-suffix="K+">40K+</strong><span>eligible learners cleared the benchmark</span></div>
-            <div class="stat-cell"><strong data-count="50" data-suffix="M+">50M+</strong><span>organic impressions</span></div>
+          <div class="fo-board fo-reveal">
+            <div class="fo-tile"><span class="fo-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><strong data-count="350" data-suffix="K+">350K+</strong><span class="fo-tile-l">registrations</span></div>
+            <div class="fo-tile"><span class="fo-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><strong data-count="40" data-suffix="K+">40K+</strong><span class="fo-tile-l">eligible learners cleared the benchmark</span></div>
+            <div class="fo-tile"><span class="fo-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><strong data-count="1" data-suffix="B">1B</strong><span class="fo-tile-l">impressions across socials</span></div>
           </div>
         </section>
 
-        <section class="fo-mode fo-reveal" aria-labelledby="fo-m3">
+        <section class="fo-mode fo-m3 fo-reveal" aria-labelledby="fo-m3">
           <div class="fo-mode-head">
-            <div class="fo-dial" aria-hidden="true">
-              <svg viewBox="0 0 72 72" focusable="false">
-                <rect class="d-seat-you" x="12" y="14" width="18" height="30" rx="7" />
-                <rect class="d-seat-you" x="10" y="42" width="22" height="11" rx="5" />
-                <g class="d-seat-me">
-                  <rect x="42" y="14" width="18" height="30" rx="7" />
-                  <rect x="40" y="42" width="22" height="11" rx="5" />
-                </g>
-                <line class="d-link" x1="14" y1="62" x2="58" y2="62" />
-              </svg>
-            </div>
+            <div class="fo-dial" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><g class="ic-seat-you"><rect x="9" y="12" width="20" height="30" rx="8" class="f-cream s-navy" stroke-width="3.2"/><rect x="7" y="38" width="24" height="12" rx="5" class="f-cream s-navy" stroke-width="3.2"/></g><g class="ic-seat-me"><rect x="35" y="12" width="20" height="30" rx="8" class="f-orange s-navy" stroke-width="3.2"/><rect x="33" y="38" width="24" height="12" rx="5" class="f-orange s-navy" stroke-width="3.2"/></g><path d="M12 57 H52" class="s-navy nofill" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="1 5.5"/></svg></div>
             <div>
               <span class="fo-mode-meta">03</span>
               <h2 id="fo-m3">i take the hard decisions with you, and i&rsquo;ll be the bad guy</h2>
             </div>
           </div>
+          <div class="stk-wrap stk-float-l" style="--w:136px"><div class="stk stk-passport" role="group" aria-roledescription="sticker" aria-label="sticker: passport cover. i have your back, trust" tabindex="0" data-rot="-4" data-curl><div class="stk-body"><svg viewBox="0 0 150 212" aria-hidden="true" focusable="false">
+  <g class="stk-art">
+    <rect x="3" y="3" width="144" height="206" rx="12" class="f-navy s-navy" stroke-width="3"/>
+    <rect x="3" y="3" width="14" height="206" rx="12" class="f-navy2"/>
+    <rect x="22" y="12" width="118" height="188" rx="7" class="nofill s-mustard" stroke-width="1.4"/>
+    <text x="32" y="46" class="t-cream" font-size="25" textLength="98" lengthAdjust="spacingAndGlyphs">I HAVE</text>
+    <text x="32" y="74" class="t-cream" font-size="25" textLength="98" lengthAdjust="spacingAndGlyphs">YOUR BACK</text>
+    <g transform="translate(81 128)">
+      <circle r="38" class="nofill s-mustard" stroke-width="3"/>
+      <circle r="30" class="nofill s-mustard" stroke-width="1.2" stroke-dasharray="2 4"/>
+      <path d="M0 -24 L21 -16 V3 Q21 19 0 27 Q-21 19 -21 3 V-16 Z" class="f-cream"/><path d="M-9 1 L-2 8 L11 -9" class="s-navy nofill" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="32" y="188" class="t-mustard" font-size="12" textLength="98" lengthAdjust="spacing">TRUST · SN</text>
+  </g>
+</svg></div><span class="stk-curl" aria-hidden="true"></span></div></div>
           <p>every company has two or three decisions it keeps circling. the kind that get postponed, softened, or argued to death in a room where everyone has a reason to stay polite.</p>
           <p>those are the ones i want. i advise, i push, and when somebody has to say the thing nobody wants to say, i&rsquo;ll be the bad guy so you don&rsquo;t have to be. the goal is the best result for the business, not the most comfortable meeting.</p>
           <p>three months after one engagement, i asked the founder where the team kept the strategy deck. &ldquo;i don&rsquo;t know,&rdquo; he laughed. &ldquo;maybe somewhere in google drive?&rdquo; the work had still succeeded. they hadn&rsquo;t hired a document. they bought <a class="pen-link p-sky" href="../thoughts/the-product-is-the-possibility/">having one calm strategist in the room</a> backing them while making an uncomfortable call.</p>
         </section>
 
-        <h2 class="fo-reveal">what i say no to</h2>
-        <p class="fo-reveal">trust also comes from what i won&rsquo;t do. when i went independent, i turned away well-paid work that had nothing to do with this seat, including standalone logo refreshes, monthly social media management, and quick brochure builds. if something isn&rsquo;t what the business needs, i&rsquo;ll tell you, even when yes would be easier for both of us. this isn&rsquo;t for you if you want someone who agrees quickly. ai tools already reply &ldquo;sure, updated&rdquo; before lunch.</p>
+        <section class="fo-mode fo-no fo-reveal" aria-labelledby="fo-no">
+          <div class="fo-mode-head fo-mode-head-plain">
+            <h2 id="fo-no">what i say no to</h2>
+          </div>
+          <div class="stk-wrap stk-float" style="--w:138px"><div class="stk stk-tote" role="group" aria-roledescription="sticker" aria-label="sticker: tote bag. no yes-men aboard" tabindex="0" data-rot="4" data-curl><div class="stk-body"><svg viewBox="0 0 170 196" aria-hidden="true" focusable="false">
+  <g class="stk-art">
+    <path d="M52 66 V34 Q52 8 85 8 Q118 8 118 34 V66" class="s-navy nofill" stroke-width="11" stroke-linecap="round"/>
+    <path d="M52 66 V34 Q52 8 85 8 Q118 8 118 34 V66" class="s-mustard nofill" stroke-width="4" stroke-linecap="round"/>
+    <rect x="12" y="62" width="146" height="124" rx="10" class="f-sky s-navy" stroke-width="4"/>
+    <rect x="30" y="62" width="11" height="124" class="f-navy"/><rect x="33" y="62" width="5" height="124" class="f-mustard"/>
+    <rect x="129" y="62" width="11" height="124" class="f-navy"/><rect x="132" y="62" width="5" height="124" class="f-mustard"/>
+    <text x="85" y="106" class="t-navy" font-size="34" text-anchor="middle" textLength="46" lengthAdjust="spacingAndGlyphs">NO</text>
+    <text x="85" y="136" class="t-navy" font-size="28" text-anchor="middle" textLength="76" lengthAdjust="spacingAndGlyphs">YES-MEN</text>
+    <rect x="52" y="150" width="66" height="18" rx="3" class="f-navy"/>
+    <text x="85" y="163" class="t-mustard" font-size="11" text-anchor="middle" textLength="50" lengthAdjust="spacing">ABOARD</text>
+  </g>
+</svg></div><span class="stk-curl" aria-hidden="true"></span></div></div>
+          <p>trust also comes from what i won&rsquo;t do. when i went independent, i turned away well-paid work that had nothing to do with this seat, including <span class="fo-x">standalone logo refreshes</span>, <span class="fo-x">monthly social media management</span>, and <span class="fo-x">quick brochure builds</span>. if something isn&rsquo;t what the business needs, i&rsquo;ll tell you, even when yes would be easier for both of us. this isn&rsquo;t for you if you want someone who agrees quickly. ai tools already reply &ldquo;sure, updated&rdquo; before lunch.</p>
+        </section>
 
-        <h2 class="fo-reveal">check me, don&rsquo;t just believe me</h2>
-        <p class="fo-reveal">everything above is public. read the <a class="pen-link p-amber" href="../thoughts/">twelve essays</a>, including the ones where i was wrong. open the <a class="pen-link p-sky" href="../websites-and-apps/">seven products and sites</a> i&rsquo;ve designed or co-built, like <a class="pen-link p-mint" href="https://getellora.com" target="_blank" rel="noopener">ellora</a> and <a class="pen-link p-gold" href="https://sayabout.us" target="_blank" rel="noopener">say about us</a>. weigh the track record: thirteen ventures co-founded, a coffee brand built and sold, 100+ talks and 150+ teams advised.</p>
+        <section class="fo-close fo-reveal" aria-labelledby="fo-close">
+          <div class="stk-wrap stk-block stk-block-top" style="--w:400px"><div class="stk stk-air" role="group" aria-roledescription="sticker" aria-label="sticker: airliner with the words first officer" tabindex="0" data-rot="1.5" data-curl><div class="stk-body"><svg viewBox="0 0 400 160" aria-hidden="true" focusable="false">
+  <g class="stk-art">
+    <rect x="14" y="74" width="372" height="82" rx="4" class="f-sky"/>
+    <g transform="rotate(-4 200 50)"><use href="#stk-airliner" x="28" y="6" width="344" height="103"/></g>
+    <text x="284" y="84" class="t-navy" font-size="11">the other seat</text>
+    <text x="28" y="140" class="t-cream" font-size="40" textLength="236" lengthAdjust="spacingAndGlyphs">FIRST OFFICER</text>
+    <g data-barcode="284 90 90 34 3" class="f-navy"><rect x="284" y="90" width="90" height="34"/></g>
+    <text x="374" y="146" class="t-navy" font-size="9" text-anchor="end">shashanksn.xyz</text>
+  </g>
+</svg></div><span class="stk-curl" aria-hidden="true"></span></div></div>
+          <h2 id="fo-close">the other seat is open</h2>
+          <p>everything above is public, so check it. i&rsquo;ve co-founded thirteen ventures, built and sold a coffee brand, given 100+ talks and advised 150+ teams. none of that counts until the first hard call, so judge me there.</p>
+          <p>tell me what you&rsquo;re flying and where it&rsquo;s bumpy. if i&rsquo;m the right person for it, you&rsquo;ll know fast. if i&rsquo;m not, i&rsquo;ll say so.</p>
+          <p class="fo-close-cta"><a class="pen-link p-coral" href="mailto:human@shashanksn.xyz?subject=first%20officer">reach out: human@shashanksn.xyz &rarr;</a></p>
+        </section>
 
-        <div class="fo-cta fo-reveal">
-          <svg class="fo-cta-plane" viewBox="-24 -9 40 18" aria-hidden="true" focusable="false"><use href="#fo-jet" /></svg>
-          <p>if that&rsquo;s the seat you&rsquo;ve been missing, tell me what you&rsquo;re flying and where it&rsquo;s bumpy. we&rsquo;ll find out fast whether i&rsquo;m the right person for the other seat, and if i&rsquo;m not, i&rsquo;ll say so.</p>
-          <p><a class="pen-link p-coral" href="mailto:human@shashanksn.xyz?subject=first%20officer">reach out: human@shashanksn.xyz &rarr;</a></p>
-        </div>
+        <section class="stk-sheet fo-reveal" aria-labelledby="stk-title">
+          <h2 id="stk-title">peel one off</h2>
+          <p>everything on this page that looks like a sticker is one. drag it, stack it, turn it with the scroll wheel or the [ and ] keys. arrow keys move whichever one has focus.</p>
+          <div class="stk-pile">
+            <div class="stk-wrap stk-slot" style="--w:74px"><div class="stk stk-badge" role="group" aria-roledescription="sticker" aria-label="sticker: round badge, FO" tabindex="0" data-rot="-8"><div class="stk-body"><svg viewBox="0 0 76 76" aria-hidden="true" focusable="false"><g class="stk-art"><circle cx="38" cy="38" r="35" class="f-orange s-navy" stroke-width="3"/><circle cx="38" cy="38" r="28" class="nofill s-navy" stroke-width="1.4"/><text x="38" y="48" class="t-navy" font-size="28" text-anchor="middle" textLength="38" lengthAdjust="spacingAndGlyphs">FO</text></g></svg></div><span class="stk-curl" aria-hidden="true"></span></div></div><div class="stk-wrap stk-slot" style="--w:132px"><div class="stk stk-label" role="group" aria-roledescription="sticker" aria-label="sticker: seat label 2B right seat" tabindex="0" data-rot="4" data-curl><div class="stk-body"><svg viewBox="0 0 130 56" aria-hidden="true" focusable="false"><g class="stk-art"><rect x="3" y="3" width="124" height="50" rx="6" class="f-cream s-navy" stroke-width="3"/><rect x="3" y="3" width="40" height="50" rx="6" class="f-navy"/><text x="23" y="39" class="t-cream" font-size="26" text-anchor="middle" textLength="30" lengthAdjust="spacingAndGlyphs">2B</text><text x="52" y="23" class="t-label">seat</text><text x="52" y="43" class="t-val" font-size="15">right seat</text></g></svg></div><span class="stk-curl" aria-hidden="true"></span></div></div><div class="stk-wrap stk-slot" style="--w:74px"><div class="stk stk-badge" role="group" aria-roledescription="sticker" aria-label="sticker: round badge, trust" tabindex="0" data-rot="6"><div class="stk-body"><svg viewBox="0 0 76 76" aria-hidden="true" focusable="false"><g class="stk-art"><circle cx="38" cy="38" r="35" class="f-green s-navy" stroke-width="3"/><circle cx="38" cy="38" r="28" class="nofill s-cream" stroke-width="1.4"/><path d="M25 34 L34 43 L51 25" class="s-cream nofill" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><text x="38" y="60" class="t-cream" font-size="13" text-anchor="middle" textLength="40" lengthAdjust="spacing">TRUST</text></g></svg></div><span class="stk-curl" aria-hidden="true"></span></div></div><div class="stk-wrap stk-slot" style="--w:132px"><div class="stk stk-label" role="group" aria-roledescription="sticker" aria-label="sticker: cleared label" tabindex="0" data-rot="-5" data-curl><div class="stk-body"><svg viewBox="0 0 130 56" aria-hidden="true" focusable="false"><g class="stk-art"><rect x="3" y="3" width="124" height="50" rx="6" class="f-orange s-navy" stroke-width="3"/><path d="M10 12 H120 M10 44 H120" class="s-navy nofill" stroke-width="1.6" stroke-dasharray="5 4"/><text x="65" y="36" class="t-navy" font-size="22" text-anchor="middle" textLength="100" lengthAdjust="spacingAndGlyphs">CLEARED</text></g></svg></div><span class="stk-curl" aria-hidden="true"></span></div></div><div class="stk-wrap stk-slot" style="--w:74px"><div class="stk stk-badge" role="group" aria-roledescription="sticker" aria-label="sticker: round badge, SN" tabindex="0" data-rot="-3"><div class="stk-body"><svg viewBox="0 0 76 76" aria-hidden="true" focusable="false"><g class="stk-art"><circle cx="38" cy="38" r="35" class="f-mustard s-navy" stroke-width="3"/><circle cx="38" cy="38" r="28" class="nofill s-navy" stroke-width="1.4" stroke-dasharray="2 3.5"/><text x="38" y="48" class="t-navy" font-size="28" text-anchor="middle" textLength="40" lengthAdjust="spacingAndGlyphs">SN</text></g></svg></div><span class="stk-curl" aria-hidden="true"></span></div></div>
+          </div>
+          <button type="button" class="stk-reset" id="stkReset">put them all back</button>
+        </section>
       </div>
 
       <nav class="essay-pager" aria-label="receipts to read first">
@@ -251,6 +350,7 @@
   </main>
 
   <script src="../scroll-progress.js?v=1"></script>
-  <script src="first-officer.js?v=1"></script>
+  <script src="first-officer.js?v=2"></script>
+  <script src="stickers.js?v=1"></script>
 </body>
 </html>

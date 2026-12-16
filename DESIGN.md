@@ -38,7 +38,7 @@ These are inferred from the code and copy, not written down anywhere else.
 | `/thoughts/` | `styles.css` + `essay.css` | Archive. Cards defined in `essay.css` |
 | `/thoughts/<slug>/` (12 essays) | `styles.css` + `essay.css` | See `thoughts/posts.json` for the list |
 | `/websites-and-apps/` | `styles.css` + `work.css` | 7 product cards |
-| `/first-officer/` | `styles.css` + `essay.css` | Essay-style page, no new components |
+| `/first-officer/` | `styles.css` + `essay.css` + `first-officer.css` | Essay shell plus a sticker layer ([section 15](#15-sticker-layer-first-officer-page)). Uses `first-officer.js` and `stickers.js` |
 | `404.html` | `styles.css` + small inline block | Centered 404 |
 
 Live pages **outside** the system, each with its own inline `<style>`: `/cbo/`, `/ghost` (`ghost.html`), `/opensource/`, `/holdyourvoice/`, `/brand-engine/`, `/newsletter-engine/` (and `/community/`), `/signal-engine/`. See [section 11](#11-live-pages-outside-the-system).
@@ -501,3 +501,27 @@ If this system gets tidied, the lowest-risk order is:
 7. Write the copy in lowercase and end calls to action with an arrow.
 8. Add the route to `scripts/build-cloudflare-assets.mjs` (`publicPaths`) so the markdown twin, sitemap and `llms.txt` pick it up. Add an `_headers` or `_redirects` entry only if needed.
 9. Check reduced motion, keyboard focus and the 480px width before shipping.
+
+---
+
+## 15. Sticker layer (first officer page)
+
+`/first-officer/` is the one page with a second, intentional palette: a retro airline sticker sheet on top of the dark editorial base. The page itself stays `--bg` / Allo / lowercase. Stickers are the accent layer. The tokens are scoped to `first-officer/first-officer.css` and must not leak into other pages.
+
+| Token | Value | Use |
+|---|---|---|
+| `--stk-navy` / `--stk-navy-2` | `#12335c` / `#0c2340` | Sticker bodies, scoreboard tiles, outlines |
+| `--stk-orange` | `#f0892a` | Mode 01, sticker accents |
+| `--stk-cream` | `#f5eddc` | Die-cut edge, sticker paper, text on navy |
+| `--stk-sky` | `#86b8d8` | Mode 02, sticker accents |
+| `--stk-green` | `#62a642` | Small accents |
+| `--stk-mustard` | `#ecbb2e` | Mode 03, highlights |
+
+Rules:
+
+- Panels (`.fo-sect`, `.fo-mode`, `.fo-board`, `.fo-close`, `.stk-sheet`) are separated by space and tinted surfaces, never divider lines. Each mode sets `--mc` for its colour.
+- A sticker is `.stk` > `.stk-body` (+ `.stk-curl` flap) holding inline SVG. Placement uses `.stk-float`, `.stk-float-l` (wide screens, negative margins) or `.stk-block`. Floats become centred blocks at 600px and below.
+- Position and rotation use the individual CSS properties `translate` and `rotate`, so hover and entrance animations do not overwrite drag state. The peel corner is `--curl`, registered with `@property`.
+- Interaction: pointer drag (mouse and touch) with capture, edge auto-scroll, wheel rotates the lifted sticker, last-touched sticker stacks on top. Keyboard: Tab to focus, arrows move 10px (40px with Shift), `[` and `]` rotate 8 degrees, Enter or Space lifts or drops, Escape sends it home. The "put them all back" button resets the sheet.
+- Reduced motion: no slap-on entrance, no velocity tilt, no hover scale transitions, no hero flight. The page renders in its finished state. Motion classes (`fo-anim`) are added by JS only when motion is allowed.
+- Every sticker is original vector artwork with the person's own content. Dot-matrix lettering and barcodes are generated in `stickers.js` from `data-dots` and `data-barcode` attributes.
