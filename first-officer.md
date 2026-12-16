@@ -11,8 +11,6 @@ last updated: 2026-12-15
 
 [← back to the letter](https://shashanksn.xyz/)
 
-the other seat
-
 # first officer
 
 you’re flying the company. i’m the one in the other seat. i tell you the hard truth, work the everyday problems with you, and sit across from the decisions you’d rather avoid. you can trust me because i have your back.
@@ -31,8 +29,6 @@ founders usually call me when the product works, buyers still stall, and a heavy
 
 i learned this by [getting fired for the opposite](https://shashanksn.xyz/thoughts/fired-for-agreeing/). four months into a retainer we hit every deadline, and a calm voice note ended it: “it feels like you’re just doing what we ask, not telling us what we need.”
 
-01
-
 ## i tell you the hard truth
 
 the first job of a first officer is the one that makes the cockpit briefly uncomfortable. i call a weak premise out loud in the first meeting, before polite agreement hardens into four months of drift. after that voice note, every engagement runs on three commitments, written down in public so you can hold me to them:
@@ -47,8 +43,6 @@ the truth has to apply to me too. [i sold a profitable business out of fear](htt
 
 and some truths are plain observation: [confusing homepages leak buyers](https://shashanksn.xyz/thoughts/five-second-tax/) for months without a single objection. somebody has to read yours like a stranger would.
 
-02
-
 ## i work the everyday problems with you
 
 most of flying is routine, and most of a company is too. the work that earns trust is dull on purpose. from my [own field notes](https://shashanksn.xyz/thoughts/twenty-five-lessons/), “trust accumulates inside dull routines,” like returning calls promptly, surfacing risks before clients ask, and owning errors fast.
@@ -62,8 +56,6 @@ i’ve also been inside, not outside. i spent nine months as head of brand at gu
 - 40K+eligible learners cleared the benchmark
 
 - 1Bimpressions across socials
-
-03
 
 ## i take the hard decisions with you, and i’ll be the bad guy
 

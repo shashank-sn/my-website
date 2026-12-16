@@ -296,3 +296,22 @@
   width: min(var(--w), 88vw);
   filter: drop-shadow(0 26px 30px rgba(0, 0, 0, 0.6));
 }
+
+/* wings badge overlaps the title, tilted a little to the right */
+.fo-title-row {
+  position: relative;
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  font-size: clamp(56px, 11vw, 132px);
+}
+
+.fo-title-row .fo-title { font-size: 1em; }
+
+.fo-title-row .fo-wings {
+  position: absolute;
+  left: 1.95em;
+  top: 0.5em;
+  width: 2.75em;
+  margin: 0;
+}
