@@ -38,6 +38,7 @@ These are inferred from the code and copy, not written down anywhere else.
 | `/thoughts/` | `styles.css` + `essay.css` | Archive. Cards defined in `essay.css` |
 | `/thoughts/<slug>/` (12 essays) | `styles.css` + `essay.css` | See `thoughts/posts.json` for the list |
 | `/websites-and-apps/` | `styles.css` + `work.css` | 7 product cards |
+| `/first-officer/` | `styles.css` + `essay.css` | Essay-style page, no new components |
 | `404.html` | `styles.css` + small inline block | Centered 404 |
 
 Live pages **outside** the system, each with its own inline `<style>`: `/cbo/`, `/ghost` (`ghost.html`), `/opensource/`, `/holdyourvoice/`, `/brand-engine/`, `/newsletter-engine/` (and `/community/`), `/signal-engine/`. See [section 11](#11-live-pages-outside-the-system).

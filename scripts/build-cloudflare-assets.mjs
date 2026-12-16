@@ -17,6 +17,8 @@ const publicPaths = [
   "cbo",
   "cbo.md",
   "favicon.png",
+  "first-officer",
+  "first-officer.md",
   "favicon.svg",
   "fonts",
   "ghost.html",

@@ -8,6 +8,7 @@ Personal website, portfolio, and essay archive for [shashank sn](https://shashan
 |---|---|
 | `/` | Personal letter homepage with interactive badges, inline hover peeks, expandable essay previews, and stroke-by-stroke signature animation. |
 | `/websites-and-apps/` | Seven shipped products, websites, and interfaces across product design, brand, and engineering. |
+| `/first-officer/` | How shashank works as a trusted first officer for founders, with linked proof for each claim. |
 | `/thoughts/` | Archive of 12 rewritten essays, case studies, and field notes from the stupid corner. |
 | `/thoughts/<slug>/` | Long-form individual essay pages paired with clean agent-readable `.md` mirrors. |
 | `/cbo/` | Fractional Chief Brand Officer service page. |

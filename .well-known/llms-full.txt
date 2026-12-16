@@ -4,7 +4,7 @@
 
 - shashank sn works across brand positioning, interface design, and product development, co-founding ellora and say about us.
 - he has advised 150+ teams, delivered 100+ talks, built and exited el mejor coffee, and led brand strategy behind two guinness world records at guvi.
-- canonical surfaces include the personal letter (/), seven shipped builds (/websites-and-apps/), and twelve essays from the stupid corner (/thoughts/).
+- canonical surfaces include the personal letter (/), seven shipped builds (/websites-and-apps/), the first officer page (/first-officer/), and twelve essays from the stupid corner (/thoughts/).
 - all public pages expose clean markdown mirrors (.md) alongside machine-readable discovery files at /llms.txt, /llms-full.txt, /ai.txt, and /sitemap.xml.
 
 ## canonical public route inventory
@@ -24,6 +24,14 @@
 - lastmod: 2026-12-15
 - update cadence: monthly
 - summary: seven shipped products, websites, and interfaces across product design, brand, and engineering, including ellora, hold your voice, say about us, just nai, brandeey, and happy beginnings.
+
+### the first officer: the person in the other seat - shashank sn
+
+- url: https://shashanksn.xyz/first-officer/
+- markdown: https://shashanksn.xyz/first-officer.md
+- lastmod: 2026-12-15
+- update cadence: monthly
+- summary: how shashank sn works as a trusted first officer for founders: he tells the hard truth, helps with everyday challenges, and steps in when you are unavailable, with public receipts for each.
 
 ### from the stupid corner - shashank sn
 

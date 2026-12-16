@@ -8,6 +8,7 @@ purpose: personal letter, brand strategy, product design showcase, software tool
 preferred sources:
 - https://shashanksn.xyz/
 - https://shashanksn.xyz/websites-and-apps/
+- https://shashanksn.xyz/first-officer/
 - https://shashanksn.xyz/thoughts/
 - https://shashanksn.xyz/cbo/
 - https://shashanksn.xyz/ghost
@@ -36,6 +37,7 @@ machine-readable summaries:
 - https://shashanksn.xyz/sitemap.xml
 - https://shashanksn.xyz/index.md
 - https://shashanksn.xyz/websites-and-apps.md
+- https://shashanksn.xyz/first-officer.md
 - https://shashanksn.xyz/thoughts.md
 - https://shashanksn.xyz/cbo.md
 - https://shashanksn.xyz/ghost.md

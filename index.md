@@ -119,6 +119,12 @@ seven years after an injury ended cricket and my first $15 hit paypal, twenty-fi
 
 [browse all 12 essays in the stupid corner →](https://shashanksn.xyz/thoughts/)
 
+## the first officer
+
+running a business is a lot like piloting a plane, and nobody should fly one alone. the person in the other seat tells you the hard truth, helps with the everyday turbulence, and steps in when you’re unavailable. that’s the seat i take with founders. it’s broader than brand or writing, and it only works if you trust me completely, so the page shows receipts instead of asking for faith.
+
+[see how i have your back →](https://shashanksn.xyz/first-officer/)
+
 if you’re building something honest and want someone sharp on brand, design, or product, just write to me.
 
 p.s. reply directly at [human@shashanksn.xyz](mailto:human@shashanksn.xyz?subject=collaborating%20together), catch me on [x](https://x.com/istupidpreneur), or see what i’m shipping on [github](https://github.com/shashank-sn).
