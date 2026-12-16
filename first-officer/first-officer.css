@@ -315,3 +315,8 @@
   width: 2.75em;
   margin: 0;
 }
+
+/* stats spacing */
+.essay-body p + .fo-stats { margin-top: clamp(36px, 4.5vw, 52px); }
+.essay-body .fo-stats { gap: clamp(24px, 4vw, 48px); margin-bottom: 8px; }
+.fo-stats span { margin-top: 12px; max-width: 18ch; }
