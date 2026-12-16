@@ -11,21 +11,13 @@ last updated: 2026-12-15
 
 [← back to the letter](https://shashanksn.xyz/)
 
-first officer
-·
 the other seat
 
 # first officer
 
-- captain you
-
-- first officer shashank sn
-
-- cleared for the hard calls
-
-every pilot needs someone in the other seat.
-
 you’re flying the company. i’m the one in the other seat. i tell you the hard truth, work the everyday problems with you, and sit across from the decisions you’d rather avoid. you can trust me because i have your back.
+
+everything that looks like a sticker can be dragged, tossed and turned.
 
 running a business is a lot like flying a plane. your team watches the instruments, the market brings weather you didn’t order, and customers ask why it’s bumpy. nobody does it alone. the captain has a first officer: the one person cleared to say “i don’t think that’s right,” who works the flight with you hour after hour, and who steps in when the call gets hard.
 
@@ -67,11 +59,11 @@ it also means moving at the speed of the problem. at happy beginnings we stopped
 
 i’ve also been inside, not outside. i spent nine months as head of brand at guvi. on [the second guinness world record run](https://shashanksn.xyz/thoughts/proof-over-ad-spend/), the numbers came out like this:
 
-350K+registrations
+- 350K+registrations
 
-40K+eligible learners cleared the benchmark
+- 40K+eligible learners cleared the benchmark
 
-1Bimpressions across socials
+- 1Bimpressions across socials
 
 03
 
@@ -100,9 +92,10 @@ tell me what you’re flying and where it’s bumpy. if i’m the right person f
 
 say something obvious. then build it.
 
-[home](https://shashanksn.xyz/)
-[work](https://shashanksn.xyz/websites-and-apps/)
-[all essays](https://shashanksn.xyz/thoughts/)
-[ellora](https://getellora.com/)
-[x](https://x.com/istupidpreneur)
-[github](https://github.com/shashank-sn)
+[](https://getellora.com/)
+[](https://shashanksn.xyz/websites-and-apps/)
+[](https://shashanksn.xyz/thoughts/)
+[](https://x.com/istupidpreneur)
+[](https://www.linkedin.com/in/thestupidpreneur/)
+[](https://github.com/shashank-sn)
+[](mailto:human@shashanksn.xyz)

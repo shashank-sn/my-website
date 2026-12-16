@@ -1,139 +1,143 @@
+/* first officer: reveal, count-up and free-moving stickers (drag, toss, turn). */
 (() => {
-  const root = document.documentElement;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduced) document.documentElement.classList.add('fo-anim');
 
-  const hero = document.getElementById('foHero');
-  const path = document.getElementById('foPath');
-  const trail = document.getElementById('foTrail');
-  const plane = document.getElementById('foPlane');
-  let replay = null;
-
-  const length = path ? path.getTotalLength() : 0;
-
-  // park the plane at the end of the route: this is also the static state
-  function place(t) {
-    if (!path || !plane || !trail) return;
-    const p = path.getPointAtLength(length * t);
-    const q = path.getPointAtLength(Math.min(length, length * t + 1));
-    const back = path.getPointAtLength(Math.max(0, length * t - 1));
-    const angle = (Math.atan2(q.y - back.y, q.x - back.x) * 180) / Math.PI;
-    plane.setAttribute('transform', `translate(${p.x.toFixed(2)} ${p.y.toFixed(2)}) rotate(${angle.toFixed(2)})`);
-    trail.style.strokeDasharray = String(length);
-    trail.style.strokeDashoffset = String(length * (1 - t));
-  }
-
-  place(1);
-
-  if (reduced) return;
-
-  root.classList.add('fo-anim');
-
-  // split the title into letters so they can rise one by one
-  const title = document.getElementById('foTitle');
-  if (title) {
-    const text = title.textContent;
-    title.setAttribute('aria-label', text);
-    const wrap = document.createElement('span');
-    wrap.setAttribute('aria-hidden', 'true');
-    [...text].forEach((ch, i) => {
-      const s = document.createElement('span');
-      s.className = 'fo-letter';
-      s.style.setProperty('--i', String(i));
-      s.textContent = ch === ' ' ? '\u00a0' : ch;
-      wrap.appendChild(s);
-    });
-    title.textContent = '';
-    title.appendChild(wrap);
-  }
-
-  const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
-  let frame = 0;
-
-  function fly() {
-    if (!hero) return;
-    cancelAnimationFrame(frame);
-    hero.classList.remove('is-landed', 'is-flying');
-    void hero.offsetWidth;
-    hero.classList.add('is-flying');
-    place(0);
-    const duration = 3600;
-    const delay = 250;
-    const start = performance.now() + delay;
-    const step = (now) => {
-      const raw = Math.min(1, Math.max(0, (now - start) / duration));
-      place(ease(raw));
-      if (raw < 1) {
-        frame = requestAnimationFrame(step);
-      } else {
-        hero.classList.add('is-landed');
-      }
-    };
-    frame = requestAnimationFrame(step);
-  }
-
-  const top = hero && hero.querySelector('.fo-hero-text');
-  if (top) {
-    replay = document.createElement('button');
-    replay.type = 'button';
-    replay.className = 'fo-replay';
-    replay.textContent = 'fly it again';
-    replay.setAttribute('aria-label', 'replay the flight animation');
-    top.appendChild(replay);
-    replay.addEventListener('click', fly);
-  }
-
-  fly();
-
-  // plane that rides the reading-progress bar
-  const fly2 = document.getElementById('foFly');
-  if (fly2) {
-    const sync = () => {
-      const max = document.documentElement.scrollHeight - window.innerHeight;
-      const ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
-      const x = ratio * (window.innerWidth - 22);
-      fly2.style.transform = `translate3d(${x.toFixed(1)}px,0,0)`;
-    };
-    window.addEventListener('scroll', sync, { passive: true });
-    window.addEventListener('resize', sync);
-    sync();
-  }
-
-  // scroll reveal and dial animations
-  const targets = document.querySelectorAll('.fo-reveal');
-  const counters = document.querySelectorAll('[data-count]');
-
-  function count(el) {
-    const end = Number(el.dataset.count);
-    const suffix = el.dataset.suffix || '';
+  /* reveal + count-up */
+  const counters = [...document.querySelectorAll('[data-count]')];
+  const fmt = (el, v) => { el.textContent = Math.round(v) + (el.dataset.suffix || ''); };
+  function countUp(el) {
+    const end = parseFloat(el.dataset.count);
+    if (reduced) { fmt(el, end); return; }
     const t0 = performance.now();
-    const tick = (now) => {
-      const k = Math.min(1, (now - t0) / 1300);
-      const eased = 1 - Math.pow(1 - k, 3);
-      el.textContent = `${Math.round(end * eased)}${suffix}`;
-      if (k < 1) requestAnimationFrame(tick);
+    const step = (t) => {
+      const p = Math.min(1, (t - t0) / 1300);
+      fmt(el, end * (1 - Math.pow(1 - p, 3)));
+      if (p < 1) requestAnimationFrame(step);
     };
-    requestAnimationFrame(tick);
+    requestAnimationFrame(step);
   }
+  if (!reduced) counters.forEach((c) => fmt(c, 0));
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+    entries.forEach((en) => {
+      if (!en.isIntersecting) return;
+      const el = en.target;
+      el.classList.add('in', 'is-in');
+      el.querySelectorAll('[data-count]').forEach(countUp);
+      io.unobserve(el);
+    });
+  }, { threshold: 0.15 }) : null;
+  const watch = [...document.querySelectorAll('.fo-reveal, .fo-stk')];
+  if (io) watch.forEach((el) => io.observe(el));
+  else { watch.forEach((el) => el.classList.add('in', 'is-in')); counters.forEach(countUp); }
 
-  if (!('IntersectionObserver' in window)) {
-    targets.forEach((el) => el.classList.add('in'));
-    return;
-  }
-
-  const io = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add('in');
-        entry.target.querySelectorAll('[data-count]').forEach(count);
-        io.unobserve(entry.target);
-      });
-    },
-    { threshold: 0.18, rootMargin: '0px 0px -6% 0px' }
-  );
-
-  counters.forEach((el) => {
-    el.textContent = `0${el.dataset.suffix || ''}`;
+  /* stickers: drag, toss with momentum, turn */
+  const stickers = [...document.querySelectorAll('.fo-stk')];
+  const S = new WeakMap();
+  let z = 40;
+  const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+  const set = (el, s) => {
+    el.style.translate = `${s.x.toFixed(1)}px ${s.y.toFixed(1)}px`;
+    el.style.rotate = `${(s.r0 + s.r).toFixed(2)}deg`;
+  };
+  stickers.forEach((el) => {
+    const r0 = parseFloat(getComputedStyle(el).getPropertyValue('--r')) || 0;
+    S.set(el, { x: 0, y: 0, r: 0, r0, vx: 0, vy: 0, vr: 0, raf: 0 });
   });
-  targets.forEach((el) => io.observe(el));
+
+  function glide(el) {
+    const s = S.get(el);
+    cancelAnimationFrame(s.raf);
+    if (reduced) return;
+    const tick = () => {
+      s.vx *= 0.92; s.vy *= 0.92; s.vr *= 0.9;
+      s.x += s.vx; s.y += s.vy; s.r += s.vr;
+      // keep at least part of it on the page horizontally
+      const rect = el.getBoundingClientRect();
+      const vw = document.documentElement.clientWidth;
+      if (rect.right < 60) { s.x += 60 - rect.right; s.vx = Math.abs(s.vx) * 0.5; }
+      if (rect.left > vw - 60) { s.x -= rect.left - (vw - 60); s.vx = -Math.abs(s.vx) * 0.5; }
+      set(el, s);
+      if (Math.abs(s.vx) + Math.abs(s.vy) + Math.abs(s.vr) > 0.08) s.raf = requestAnimationFrame(tick);
+    };
+    s.raf = requestAnimationFrame(tick);
+  }
+
+  let drag = null;
+  function down(e) {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    const el = e.currentTarget;
+    const s = S.get(el);
+    cancelAnimationFrame(s.raf);
+    el.classList.remove('is-home');
+    el.setPointerCapture(e.pointerId);
+    el.classList.add('is-held');
+    el.style.zIndex = String(++z);
+    drag = { el, s, id: e.pointerId, px: e.clientX, py: e.clientY, sy: window.scrollY, t: performance.now(), hist: [] };
+    e.preventDefault();
+  }
+  function move(e) {
+    if (!drag || e.pointerId !== drag.id) return;
+    const { el, s } = drag;
+    const dx = e.clientX - drag.px;
+    const dy = e.clientY - drag.py + (window.scrollY - drag.sy);
+    drag.px = e.clientX; drag.py = e.clientY; drag.sy = window.scrollY;
+    s.x += dx; s.y += dy;
+    if (!reduced) s.r = clamp(s.r + dx * 0.06, -40, 40);
+    const now = performance.now();
+    drag.hist.push({ dx, dy, t: now });
+    drag.hist = drag.hist.filter((h) => now - h.t < 90);
+    set(el, s);
+  }
+  function up(e) {
+    if (!drag || e.pointerId !== drag.id) return;
+    const { el, s, hist } = drag;
+    drag = null;
+    el.classList.remove('is-held');
+    if (hist.length) {
+      const span = Math.max(16, performance.now() - hist[0].t);
+      const sx = hist.reduce((a, h) => a + h.dx, 0), sy = hist.reduce((a, h) => a + h.dy, 0);
+      s.vx = clamp((sx / span) * 16, -40, 40);
+      s.vy = clamp((sy / span) * 16, -40, 40);
+      s.vr = s.vx * 0.15;
+    }
+    glide(el);
+  }
+  function home(el) {
+    const s = S.get(el);
+    cancelAnimationFrame(s.raf);
+    s.x = s.y = s.r = s.vx = s.vy = s.vr = 0;
+    if (!reduced) el.classList.add('is-home');
+    set(el, s);
+  }
+
+  stickers.forEach((el) => {
+    el.addEventListener('pointerdown', down);
+    el.addEventListener('pointermove', move);
+    el.addEventListener('pointerup', up);
+    el.addEventListener('pointercancel', up);
+    el.addEventListener('dblclick', () => home(el));
+    el.addEventListener('wheel', (e) => {
+      if (document.activeElement !== el && !el.matches(':hover')) return;
+      if (!e.shiftKey) return;
+      e.preventDefault();
+      const s = S.get(el); s.r += e.deltaY > 0 ? 6 : -6; set(el, s);
+    }, { passive: false });
+    el.addEventListener('keydown', (e) => {
+      const s = S.get(el);
+      const step = e.shiftKey ? 40 : 10;
+      let used = true;
+      switch (e.key) {
+        case 'ArrowLeft': s.x -= step; break;
+        case 'ArrowRight': s.x += step; break;
+        case 'ArrowUp': s.y -= step; break;
+        case 'ArrowDown': s.y += step; break;
+        case '[': s.r -= 8; break;
+        case ']': s.r += 8; break;
+        case 'Escape': home(el); return;
+        default: used = false;
+      }
+      if (used) { e.preventDefault(); el.classList.remove('is-home'); el.style.zIndex = String(++z); set(el, s); }
+    });
+  });
 })();
