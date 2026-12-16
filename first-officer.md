@@ -3,7 +3,7 @@
 source: https://shashanksn.xyz/first-officer/
 canonical: https://shashanksn.xyz/first-officer/
 markdown: https://shashanksn.xyz/first-officer.md
-last updated: 2026-12-15
+last updated: 2026-12-16
 
 > every pilot needs someone in the other seat. shashank sn tells founders the hard truth, works the everyday problems with them, and sits across from the decisions they would rather avoid, with public receipts for each.
 

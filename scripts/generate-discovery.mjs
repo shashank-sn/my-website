@@ -14,8 +14,8 @@ const pages = [
     markdownPath: "/index.md",
     priority: "1.0",
     changefreq: "monthly",
-    updated,
-    summary: "personal letter from shashank sn in chennai covering brand positioning, product design, ellora, say about us, and writing from the stupid corner.",
+    updated: "2026-12-16",
+    summary: "personal letter from shashank sn in chennai covering brand positioning, product design, ellora, say about us, the first officer, and writing from the stupid corner.",
   },
   {
     title: "websites, apps & product design - shashank sn",
@@ -32,7 +32,7 @@ const pages = [
     markdownPath: "/first-officer.md",
     priority: "0.9",
     changefreq: "monthly",
-    updated,
+    updated: "2026-12-16",
     summary: "every pilot needs someone in the other seat. shashank sn tells founders the hard truth, works the everyday problems with them, and sits across from the decisions they would rather avoid, with public receipts for each.",
   },
   {
